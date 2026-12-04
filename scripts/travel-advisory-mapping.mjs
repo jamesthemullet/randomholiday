@@ -3,10 +3,16 @@
 
 // GOV.UK's foreign-travel-advice slug doesn't always match a plain kebab-case of the country
 // name sourced from Wikidata for destination-facts.json.
+// Checked against live GOV.UK responses: an outdated slug (e.g. `czech-republic`) still returns
+// 200, but as a `redirect` document with no `details.alert_status`, so it must be the current one.
 const SLUG_OVERRIDES = {
   "People's Republic of China": 'china',
-  'The Gambia': 'gambia',
-  'The Bahamas': 'bahamas',
+  'Czech Republic': 'czechia',
+  'Saint Kitts and Nevis': 'st-kitts-and-nevis',
+  'Saint Lucia': 'st-lucia',
+  'Saint Vincent and the Grenadines': 'st-vincent-and-the-grenadines',
+  'The Bahamas': 'the-bahamas',
+  'The Gambia': 'the-gambia',
   'United States': 'usa',
 }
 

@@ -10,8 +10,12 @@ describe('slugify', () => {
 describe('countrySlug', () => {
   it('overrides the known mismatches between Wikidata names and GOV.UK slugs', () => {
     expect(countrySlug("People's Republic of China")).toBe('china')
-    expect(countrySlug('The Gambia')).toBe('gambia')
-    expect(countrySlug('The Bahamas')).toBe('bahamas')
+    expect(countrySlug('Czech Republic')).toBe('czechia')
+    expect(countrySlug('Saint Kitts and Nevis')).toBe('st-kitts-and-nevis')
+    expect(countrySlug('Saint Lucia')).toBe('st-lucia')
+    expect(countrySlug('Saint Vincent and the Grenadines')).toBe('st-vincent-and-the-grenadines')
+    expect(countrySlug('The Bahamas')).toBe('the-bahamas')
+    expect(countrySlug('The Gambia')).toBe('the-gambia')
     expect(countrySlug('United States')).toBe('usa')
   })
 
