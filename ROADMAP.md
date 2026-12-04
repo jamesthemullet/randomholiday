@@ -156,12 +156,19 @@ outbreaks and entry bans, so call it a `travelAdvisory`, not anything war-specif
       banner with an FCDO link when `getSafetyStatus` is `exclude`; the page has no affiliate
       links to drop today — `lib/affiliateLinks.ts` is only used in the destination detail modal —
       tested in `tests/app/destination-page.test.tsx`)
-- [ ] **Infra (Mise en Place):** add a `yarn data:advisories` script that fetches each route-data
+- [x] **Infra (Mise en Place):** add a `yarn data:advisories` script that fetches each route-data
       country's alert status from the GOV.UK content API
       (`https://www.gov.uk/api/content/foreign-travel-advice/<country-slug>`) and writes
       `lib/data/travel-advisories.json`. The filter merges the overrides on top. Check the exact
       field names against a live response first. Store advice by country with a `source` field so
       a second source (e.g. France Diplomatie) can be added when non-UK departure cities go live.
+      (`scripts/fetch-travel-advisories.mjs`, `yarn data:advisories`; pure slug/status mapping
+      tested in `tests/scripts/fetch-travel-advisories.test.ts`. This sandbox's network policy
+      blocks `www.gov.uk`, so the exact `details.alert_status` field name could not be checked
+      against a live response — the script logs a warning and skips a country rather than
+      writing bad data if the shape doesn't match; verify against a real response before relying
+      on it. Not yet wired into `lib/travelAdvisory.ts`/`filterEngine.ts` — that's the next step,
+      once there's real data to merge.)
 - [ ] Run the script daily from the scheduled routine. It opens a PR only when a status changes,
       so every change to the excluded list gets reviewed in a diff, and the site never calls
       GOV.UK at runtime.

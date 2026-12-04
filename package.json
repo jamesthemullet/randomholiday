@@ -22,6 +22,7 @@
     "lighthouse": "lhci autorun",
     "data:routes": "node scripts/fetch-route-destinations.mjs",
     "data:photos": "node scripts/generate-destination-photos.mjs",
+    "data:advisories": "node scripts/fetch-travel-advisories.mjs",
     "prepare": "husky",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
