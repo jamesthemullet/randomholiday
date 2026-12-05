@@ -114,8 +114,46 @@ export function isPickable(entry: CatalogueEntry): entry is CatalogueEntry & Des
 
 export const catalogue = buildCatalogue(generatedDestinations, destinationDetails)
 
+/**
+ * Drops the `routes` field (per-origin airport/airline data) that every `CatalogueEntry`
+ * carries but nothing outside this file reads once pickability's been decided — keeping it off
+ * `Destination[]` stops it from being serialized into the client bundle for every destination.
+ */
+function toDestination(entry: CatalogueEntry & Destination): Destination {
+  const {
+    id,
+    name,
+    country,
+    countryCode,
+    coordinates,
+    continent,
+    description,
+    climate,
+    travelStyles,
+    bestMonths,
+    estimatedCosts,
+    activities,
+    currency,
+  } = entry
+  return {
+    id,
+    name,
+    country,
+    countryCode,
+    coordinates,
+    continent,
+    description,
+    climate,
+    travelStyles,
+    bestMonths,
+    estimatedCosts,
+    activities,
+    currency,
+  }
+}
+
 /** The destinations the engine may recommend, from at least one supported origin city. */
-export const pickableDestinations: Destination[] = catalogue.filter(isPickable)
+export const pickableDestinations: Destination[] = catalogue.filter(isPickable).map(toDestination)
 
 /**
  * The destinations the engine may recommend from this origin city specifically — pickable, and
@@ -124,8 +162,10 @@ export const pickableDestinations: Destination[] = catalogue.filter(isPickable)
  * destination's own route data never lists itself as an origin.
  */
 export function getPickableDestinations(originId: string): Destination[] {
-  return catalogue.filter(
-    (entry): entry is CatalogueEntry & Destination =>
-      isPickable(entry) && entry.routes[originId] !== undefined
-  )
+  return catalogue
+    .filter(
+      (entry): entry is CatalogueEntry & Destination =>
+        isPickable(entry) && entry.routes[originId] !== undefined
+    )
+    .map(toDestination)
 }
