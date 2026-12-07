@@ -30,7 +30,7 @@
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
   "resolutions": {
-    "@node-minify/core/glob": "^14.0.0"
+    "@node-minify/core/glob": "^15.0.0"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
