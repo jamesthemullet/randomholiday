@@ -169,9 +169,13 @@ outbreaks and entry bans, so call it a `travelAdvisory`, not anything war-specif
       writing bad data if the shape doesn't match; verify against a real response before relying
       on it. Not yet wired into `lib/travelAdvisory.ts`/`filterEngine.ts` — that's the next step,
       once there's real data to merge.)
-- [ ] Run the script daily from the scheduled routine. It opens a PR only when a status changes,
+- [x] Run the script daily from the scheduled routine. It opens a PR only when a status changes,
       so every change to the excluded list gets reviewed in a diff, and the site never calls
-      GOV.UK at runtime.
+      GOV.UK at runtime. (`.github/workflows/travel-advisories.yml` runs `yarn data:advisories`
+      daily and opens a PR via `peter-evans/create-pull-request` only when
+      `lib/data/travel-advisories.json` changes. Merging that data into
+      `lib/travelAdvisory.ts`/`filterEngine.ts` is still outstanding — see the note on the
+      `yarn data:advisories` step above.)
 
 No user override ("show me risky places anyway"). It invites trouble for no real gain.
 
