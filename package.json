@@ -22,15 +22,12 @@
     "lighthouse": "lhci autorun",
     "data:routes": "node scripts/fetch-route-destinations.mjs",
     "data:photos": "node scripts/generate-destination-photos.mjs",
+    "data:advisories": "node scripts/fetch-travel-advisories.mjs",
     "prepare": "husky",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
-  },
-  "resolutions": {
-    "undici": "^8.0.0",
-    "@node-minify/core/glob": "^14.0.0"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
@@ -42,7 +39,7 @@
     ]
   },
   "dependencies": {
-    "next": "16.4.2",
+    "next": "16.5.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "server-only": "^0.0.1",
@@ -50,11 +47,11 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
-    "@lhci/cli": "^0.15.1",
+    "@lhci/cli": "^0.16.1",
     "@opennextjs/cloudflare": "^1.20.12",
     "@playwright/test": "^1.61.1",
     "@testing-library/dom": "^10.4.1",
-    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^14.6.1",
     "@types/jest-axe": "^3.5.9",
@@ -64,7 +61,7 @@
     "@vitejs/plugin-react": "^6.0.3",
     "@vitest/coverage-v8": "^5.0.0",
     "eslint": "^9",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.5.0",
     "husky": "^9.1.7",
     "jest-axe": "^11.0.0",
     "jsdom": "^30.0.0",
@@ -74,7 +71,7 @@
     "typescript-eslint": "^8.46.0",
     "vite": "^8.0.0",
     "vitest": "^5.0.0",
-    "wrangler": "^4.151.1"
+    "wrangler": "^4.171.0"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }

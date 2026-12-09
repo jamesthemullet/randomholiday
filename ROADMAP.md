@@ -156,15 +156,26 @@ outbreaks and entry bans, so call it a `travelAdvisory`, not anything war-specif
       banner with an FCDO link when `getSafetyStatus` is `exclude`; the page has no affiliate
       links to drop today — `lib/affiliateLinks.ts` is only used in the destination detail modal —
       tested in `tests/app/destination-page.test.tsx`)
-- [ ] **Infra (Mise en Place):** add a `yarn data:advisories` script that fetches each route-data
+- [x] **Infra (Mise en Place):** add a `yarn data:advisories` script that fetches each route-data
       country's alert status from the GOV.UK content API
       (`https://www.gov.uk/api/content/foreign-travel-advice/<country-slug>`) and writes
       `lib/data/travel-advisories.json`. The filter merges the overrides on top. Check the exact
       field names against a live response first. Store advice by country with a `source` field so
       a second source (e.g. France Diplomatie) can be added when non-UK departure cities go live.
-- [ ] Run the script daily from the scheduled routine. It opens a PR only when a status changes,
+      (`scripts/fetch-travel-advisories.mjs`, `yarn data:advisories`; pure slug/status mapping
+      tested in `tests/scripts/fetch-travel-advisories.test.ts`. This sandbox's network policy
+      blocks `www.gov.uk`, so the exact `details.alert_status` field name could not be checked
+      against a live response — the script logs a warning and skips a country rather than
+      writing bad data if the shape doesn't match; verify against a real response before relying
+      on it. Not yet wired into `lib/travelAdvisory.ts`/`filterEngine.ts` — that's the next step,
+      once there's real data to merge.)
+- [x] Run the script daily from the scheduled routine. It opens a PR only when a status changes,
       so every change to the excluded list gets reviewed in a diff, and the site never calls
-      GOV.UK at runtime.
+      GOV.UK at runtime. (`.github/workflows/travel-advisories.yml` runs `yarn data:advisories`
+      daily and opens a PR via `peter-evans/create-pull-request` only when
+      `lib/data/travel-advisories.json` changes. Merging that data into
+      `lib/travelAdvisory.ts`/`filterEngine.ts` is still outstanding — see the note on the
+      `yarn data:advisories` step above.)
 
 No user override ("show me risky places anyway"). It invites trouble for no real gain.
 
@@ -289,11 +300,16 @@ The engine side builds on the flight-time filter (`estimateFlightHours` in `lib/
 A connecting trip's time is the sum of its legs plus about 2.5h per stop, so "Up to 12h" leaves
 out Bali (~19h) and "Anywhere" includes it, with no separate "allow connections" setting.
 
-- [ ] **Route shape:** add `via?: string[]` (hub IATA codes) to `LondonRoute` and a small
+- [x] **Route shape:** add `via?: string[]` (hub IATA codes) to `LondonRoute` and a small
       `lib/data/hubs.json` of hub coordinates. `estimateFlightHours` sums the legs plus a layover
       per stop. `calculateBudget` prices the flight on the total leg distance, not the straight
       line. No behaviour change yet, because every route is still direct. Tests cover a one-stop
-      and a direct route.
+      and a direct route. (`via` added to `Route` in `lib/catalogue.ts`; `lib/data/hubs.json` +
+      `lib/hubs.ts` loader, tested in `tests/lib/hubs.test.ts`; `totalLegDistanceKm` and the
+      optional `viaHubs` param on `estimateFlightHours` in `lib/flightTime.ts`, tested in
+      `tests/lib/flightTime.test.ts`; `calculateBudget`'s `distanceKm` doc comment in
+      `lib/budgetCalculator.ts` updated to say it's the total leg distance. No existing call site
+      passes `via`/`viaHubs` yet, so behaviour is unchanged.)
 - [ ] **Script:** add `scripts/connecting-wishlist.json` (place name + its airport's Wikipedia
       page, or a `gateway`) and the hub list above. Extend `yarn data:routes` to write connecting
       and gateway stubs alongside direct ones, and to report wishlist places it couldn't connect
