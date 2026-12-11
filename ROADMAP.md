@@ -179,6 +179,17 @@ outbreaks and entry bans, so call it a `travelAdvisory`, not anything war-specif
 
 No user override ("show me risky places anyway"). It invites trouble for no real gain.
 
+### 11. Destinations hub — _Acquisition_
+
+Feature 3 gave every pickable destination a `/destination/[slug]` page, but nothing on the site
+links to them. They're only reachable through `app/sitemap.ts` or a lucky spin. A hub page gives
+each one an internal link and gives "holiday ideas from the UK" searches somewhere to land.
+
+- [ ] **One PR.** A static `/destinations` page listing `pickableDestinations` (`lib/catalogue.ts`)
+      grouped by continent, each linking to its `/destination/[slug]` page. Add it to
+      `app/sitemap.ts`, link it from the site footer, and give it an `ItemList` JSON-LD block.
+      Excluded (FCDO) destinations aren't pickable, so they drop out on their own.
+
 ## Next (this quarter — moderate new build)
 
 ### 6. Saved trips — _Retention_
@@ -343,4 +354,5 @@ They'll need a two-leg search, so the script reports them as unreachable rather 
 ---
 
 _RandomHoliday — product roadmap, 2 September 2026 (feature 5 added 17 October 2026, feature 8
-added 18 October 2026, feature 9 added 6 November 2026, feature 10 added 16 November 2026)_
+added 18 October 2026, feature 9 added 6 November 2026, feature 10 added 16 November 2026,
+feature 11 added 11 December 2026)_
