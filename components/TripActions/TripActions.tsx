@@ -3,22 +3,56 @@
 import React, { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { UpgradePrompt } from '@/components/UpgradePrompt'
+import { isProUnlocked, type ProTierStatus } from '@/lib/proTier'
+import { isTripSaved, removeSavedTrip, saveTrip } from '@/lib/savedTrips'
+import { encodeShareableResult, type ShareableResult } from '@/lib/shareableResult'
 import styles from './TripActions.module.css'
 
 export interface TripActionsProps {
   destinationName: string
   /** Absolute or site-relative URL to share. Falls back to `window.location.href` when omitted. */
   shareUrl?: string
+  /** The exact result being shown, so Save trip can persist it. Save is a no-op without it. */
+  result?: ShareableResult
+  /** Pro tier status for the current user. Save trip is a Pro perk; defaults to 'free'. */
+  status?: ProTierStatus
   className?: string
 }
 
-export function TripActions({ destinationName, shareUrl, className }: TripActionsProps) {
+export function TripActions({
+  destinationName,
+  shareUrl,
+  result,
+  status = 'free',
+  className,
+}: TripActionsProps) {
   const router = useRouter()
   const [showUpsell, setShowUpsell] = useState(false)
   const [shareStatus, setShareStatus] = useState<string | null>(null)
+  const canSave = isProUnlocked(status) && result !== undefined
+  // TripActions unmounts and remounts whenever the modal showing a different result opens, so a
+  // lazy initial read is enough — no effect needed to keep it in sync with later prop changes.
+  const [saved, setSaved] = useState(
+    () => result !== undefined && isProUnlocked(status) && isTripSaved(result)
+  )
+  const [saveStatus, setSaveStatus] = useState<string | null>(null)
 
   const handleSave = () => {
-    setShowUpsell(true)
+    if (!isProUnlocked(status)) {
+      setShowUpsell(true)
+      return
+    }
+    if (!result) return
+
+    if (saved) {
+      removeSavedTrip(encodeShareableResult(result))
+      setSaved(false)
+      setSaveStatus('Trip removed from your saved trips.')
+    } else {
+      saveTrip(result)
+      setSaved(true)
+      setSaveStatus('Trip saved!')
+    }
   }
 
   const handleShare = async () => {
@@ -51,8 +85,13 @@ export function TripActions({ destinationName, shareUrl, className }: TripAction
   return (
     <div className={classes}>
       <div className={styles.buttons}>
-        <button type="button" className={styles.save} onClick={handleSave}>
-          Save trip
+        <button
+          type="button"
+          className={styles.save}
+          onClick={handleSave}
+          aria-pressed={canSave ? saved : undefined}
+        >
+          {canSave && saved ? 'Saved' : 'Save trip'}
         </button>
         <button type="button" className={styles.share} onClick={handleShare}>
           Share
@@ -66,6 +105,12 @@ export function TripActions({ destinationName, shareUrl, className }: TripAction
       {shareStatus && (
         <p className={styles.message} role="status">
           {shareStatus}
+        </p>
+      )}
+
+      {saveStatus && (
+        <p className={styles.message} role="status">
+          {saveStatus}
         </p>
       )}
     </div>

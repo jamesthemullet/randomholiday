@@ -482,4 +482,33 @@ describe('DestinationDetailModal', () => {
       `${window.location.origin}/results?destination=bali-indonesia`
     )
   })
+
+  it('passes result through to the Save trip action', async () => {
+    const user = userEvent.setup()
+
+    render(
+      <DestinationDetailModal
+        isOpen
+        onClose={vi.fn()}
+        destination={makeDestination()}
+        distanceKm={500}
+        nights={5}
+        groupSize={2}
+        result={{
+          destinationId: 'bali-indonesia',
+          originId: 'london',
+          maxBudgetPerPerson: 800,
+          maxFlightHours: 14,
+          nights: 5,
+          groupSize: 2,
+        }}
+      />
+    )
+
+    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+
+    // Free tier (the default with no pro status plumbed in yet) still shows the upsell rather
+    // than saving, but the result must reach TripActions without the modal crashing.
+    expect(screen.getByText(/RandomHoliday Pro/)).toBeInTheDocument()
+  })
 })

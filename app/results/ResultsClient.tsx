@@ -10,7 +10,7 @@ import { scoreDestination } from '@/lib/scoringEngine'
 import type { DestinationScore } from '@/lib/scoringEngine'
 import { calculateDistance } from '@/lib/distanceCalculator'
 import { calculateBudget } from '@/lib/budgetCalculator'
-import { encodeShareableResult } from '@/lib/shareableResult'
+import { encodeShareableResult, type ShareableResult } from '@/lib/shareableResult'
 import { parseMaxFlightHours, parseTravelStyles } from '@/lib/tripQuery'
 import { ResultsReveal } from '@/components/ResultsReveal'
 import { DestinationDetailModal } from '@/components/DestinationDetailModal'
@@ -133,14 +133,15 @@ export function ResultsClient() {
     [filterParams, recommendation, distanceKm]
   )
 
-  // Pins the exact destination shown so the Share button sends a link that reproduces this
-  // result, rather than the page's own URL which re-rolls on a shuffled pick.
-  const shareUrl = useMemo(() => {
+  // The destination shown plus the preferences that produced it — reused to pin the exact
+  // result for both the Share button and the Save trip action, rather than the page's own URL
+  // which re-rolls on a shuffled pick.
+  const shareableResult = useMemo<ShareableResult | undefined>(() => {
     if (!filterParams || !recommendation) return undefined
     const originId = searchParams.get('originId')
     if (!originId) return undefined
 
-    const query = encodeShareableResult({
+    return {
       destinationId: recommendation.destination.id,
       originId,
       maxBudgetPerPerson: filterParams.maxBudgetPerPerson,
@@ -149,9 +150,13 @@ export function ResultsClient() {
       groupSize: filterParams.groupSize,
       travelStyles: filterParams.travelStyles,
       travelMonth: filterParams.travelMonth,
-    })
-    return `/results?${query}`
+    }
   }, [filterParams, recommendation, searchParams])
+
+  const shareUrl = useMemo(
+    () => (shareableResult ? `/results?${encodeShareableResult(shareableResult)}` : undefined),
+    [shareableResult]
+  )
 
   if (!filterParams) {
     return (
@@ -193,6 +198,7 @@ export function ResultsClient() {
           month={filterParams.travelMonth}
           originName={filterParams.originName}
           shareUrl={shareUrl}
+          result={shareableResult}
         />
       </div>
     </main>

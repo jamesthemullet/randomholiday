@@ -189,7 +189,14 @@ Let a user save a result to come back to later — the first feature that needs 
       yet — could be as simple as `localStorage` for v1, or a real DB if accounts are wanted).
       (`lib/savedTrips.ts`, a `localStorage`-backed module keyed by the trip's encoded
       shareable-result query string, tested in `tests/lib/savedTrips.test.ts`)
-- [ ] Save/unsave action on `/results`, storing the result's encoded state from feature 1.
+- [x] Save/unsave action on `/results`, storing the result's encoded state from feature 1.
+      (`TripActions` now accepts a `result`/`status` pair; a Pro user toggles `saveTrip`/
+      `removeSavedTrip` from `lib/savedTrips.ts`, while a free user still sees the existing
+      Pro upsell — no caller sets `status="pro"` yet, same as `AdSlot`, pending the "Pro status"
+      Mise en Place item. `DestinationDetailModal` and `ResultsClient` forward the
+      `ShareableResult` already built for the Share button. Tested in
+      `tests/components/TripActions.test.tsx`,
+      `tests/components/DestinationDetailModal.test.tsx`.)
 - [ ] A "saved trips" list page.
 
 ### 8. More departure cities — _Acquisition_
