@@ -185,8 +185,10 @@ No user override ("show me risky places anyway"). It invites trouble for no real
 
 Let a user save a result to come back to later — the first feature that needs persistence.
 
-- [ ] **Infra (Mise en Place):** pick and wire a lightweight persistence layer (no DB/auth exists
+- [x] **Infra (Mise en Place):** pick and wire a lightweight persistence layer (no DB/auth exists
       yet — could be as simple as `localStorage` for v1, or a real DB if accounts are wanted).
+      (`lib/savedTrips.ts`, a `localStorage`-backed module keyed by the trip's encoded
+      shareable-result query string, tested in `tests/lib/savedTrips.test.ts`)
 - [ ] Save/unsave action on `/results`, storing the result's encoded state from feature 1.
 - [ ] A "saved trips" list page.
 
