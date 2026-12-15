@@ -43,6 +43,14 @@ describe('Header', () => {
     expect(screen.getByRole('link', { name: 'Pricing' })).toHaveAttribute('href', '/pricing')
   })
 
+  it('renders Saved trips nav link', () => {
+    render(<Header />)
+    expect(screen.getByRole('link', { name: 'Saved trips' })).toHaveAttribute(
+      'href',
+      '/saved-trips'
+    )
+  })
+
   it('renders nav links in a list', () => {
     render(<Header />)
     const nav = screen.getByRole('navigation', { name: 'Main navigation' })

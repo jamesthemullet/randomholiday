@@ -7,6 +7,7 @@ import styles from './Header.module.css'
 
 const NAV_LINKS = [
   { href: '/', label: 'Home' },
+  { href: '/saved-trips', label: 'Saved trips' },
   { href: '/pricing', label: 'Pricing' },
 ] as const
 
