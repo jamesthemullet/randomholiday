@@ -1,7 +1,9 @@
-import { describe, it, expect, vi, afterEach } from 'vitest'
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { TripActions } from '@/components/TripActions'
+import { saveTrip } from '@/lib/savedTrips'
+import type { ShareableResult } from '@/lib/shareableResult'
 
 const push = vi.fn()
 
@@ -9,7 +11,20 @@ vi.mock('next/navigation', () => ({
   useRouter: () => ({ push }),
 }))
 
+const result: ShareableResult = {
+  destinationId: 'bali-indonesia',
+  originId: 'london',
+  maxBudgetPerPerson: 800,
+  maxFlightHours: 14,
+  nights: 7,
+  groupSize: 2,
+}
+
 describe('TripActions', () => {
+  beforeEach(() => {
+    window.localStorage.clear()
+  })
+
   afterEach(() => {
     // @ts-expect-error -- cleaning up test-only navigator overrides
     delete navigator.share
@@ -49,6 +64,61 @@ describe('TripActions', () => {
     await user.click(screen.getByRole('button', { name: 'Upgrade to Pro' }))
 
     expect(push).toHaveBeenCalledWith('/pricing')
+  })
+
+  it('still shows the Pro upsell when a result is provided but the user is free', async () => {
+    const user = userEvent.setup()
+    render(<TripActions destinationName="Bali, Indonesia" result={result} />)
+
+    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+
+    expect(screen.getByText(/RandomHoliday Pro/)).toBeInTheDocument()
+    expect(window.localStorage.getItem('randomholiday:saved-trips')).toBeNull()
+  })
+
+  it('saves the result when Save trip is clicked and the user is Pro', async () => {
+    const user = userEvent.setup()
+    render(<TripActions destinationName="Bali, Indonesia" result={result} status="pro" />)
+
+    expect(screen.queryByText(/RandomHoliday Pro/)).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+
+    expect(screen.getByRole('button', { name: 'Saved' })).toHaveAttribute('aria-pressed', 'true')
+    expect(await screen.findByText('Trip saved!')).toBeInTheDocument()
+    expect(window.localStorage.getItem('randomholiday:saved-trips')).not.toBeNull()
+  })
+
+  it('unsaves the result when Saved is clicked again', async () => {
+    const user = userEvent.setup()
+    render(<TripActions destinationName="Bali, Indonesia" result={result} status="pro" />)
+
+    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+    await user.click(screen.getByRole('button', { name: 'Saved' }))
+
+    expect(screen.getByRole('button', { name: 'Save trip' })).toHaveAttribute(
+      'aria-pressed',
+      'false'
+    )
+    expect(await screen.findByText('Trip removed from your saved trips.')).toBeInTheDocument()
+  })
+
+  it('shows Save trip as already saved when the result was saved previously', () => {
+    saveTrip(result)
+
+    render(<TripActions destinationName="Bali, Indonesia" result={result} status="pro" />)
+
+    expect(screen.getByRole('button', { name: 'Saved' })).toHaveAttribute('aria-pressed', 'true')
+  })
+
+  it('does nothing when a Pro user clicks Save trip without a result', async () => {
+    const user = userEvent.setup()
+    render(<TripActions destinationName="Bali, Indonesia" status="pro" />)
+
+    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+
+    expect(screen.queryByText(/RandomHoliday Pro/)).not.toBeInTheDocument()
+    expect(screen.queryByText('Trip saved!')).not.toBeInTheDocument()
   })
 
   it('uses the native share sheet when available', async () => {

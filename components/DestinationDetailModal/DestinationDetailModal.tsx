@@ -8,6 +8,7 @@ import { formatGbp } from '@/lib/currency'
 import { getDestinationImagePath, getPosterTheme } from '@/lib/destinationImage'
 import { getBookingAffiliateUrl, getSkyscannerAffiliateUrl } from '@/lib/affiliateLinks'
 import { getMonthOptions } from '@/lib/tripQuery'
+import type { ShareableResult } from '@/lib/shareableResult'
 import { Modal } from '@/components/Modal'
 import { TripActions } from '@/components/TripActions'
 import styles from './DestinationDetailModal.module.css'
@@ -25,6 +26,8 @@ export interface DestinationDetailModalProps {
   originName?: string
   /** Deterministic link back to this exact result, passed through to the Share button. */
   shareUrl?: string
+  /** The exact result being shown, passed through to the Save trip action. */
+  result?: ShareableResult
 }
 
 type WeatherEstimate =
@@ -50,6 +53,7 @@ export function DestinationDetailModal({
   month,
   originName,
   shareUrl,
+  result,
 }: DestinationDetailModalProps) {
   const [imageFailed, setImageFailed] = useState(false)
   const [imageFailedForId, setImageFailedForId] = useState(destination?.id)
@@ -282,6 +286,7 @@ export function DestinationDetailModal({
           <TripActions
             destinationName={`${destination.name}, ${destination.country}`}
             shareUrl={shareUrl}
+            result={result}
             className={styles.tripActions}
           />
         </aside>
