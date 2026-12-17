@@ -197,7 +197,9 @@ Let a user save a result to come back to later — the first feature that needs 
       `ShareableResult` already built for the Share button. Tested in
       `tests/components/TripActions.test.tsx`,
       `tests/components/DestinationDetailModal.test.tsx`.)
-- [ ] A "saved trips" list page.
+- [x] A "saved trips" list page. (`app/saved-trips/page.tsx` + `app/saved-trips/SavedTripsClient.tsx`,
+      reading `lib/savedTrips.ts`'s `localStorage` list client-side with View/Remove actions per
+      trip, linked from the Header nav; tested in `tests/app/SavedTripsClient.test.tsx`.)
 
 ### 8. More departure cities — _Acquisition_
 
