@@ -1,0 +1,30 @@
+[
+  { "name": "Bali", "airport": "Ngurah Rai International Airport" },
+  { "name": "Chiang Mai", "airport": "Chiang Mai International Airport" },
+  { "name": "Kathmandu", "airport": "Tribhuvan International Airport" },
+  { "name": "Cusco", "airport": "Alejandro Velasco Astete International Airport" },
+  { "name": "Havana", "airport": "José Martí International Airport" },
+  { "name": "Patagonia", "airport": "El Calafate Airport" },
+  { "name": "Cartagena", "airport": "Rafael Núñez International Airport" },
+  { "name": "Medellín", "airport": "José María Córdova International Airport" },
+  { "name": "Queenstown", "airport": "Queenstown Airport (New Zealand)" },
+  { "name": "Fiji", "airport": "Nadi International Airport" },
+  { "name": "Luang Prabang", "airport": "Luang Prabang International Airport" },
+  { "name": "Seychelles", "airport": "Seychelles International Airport" },
+  { "name": "Bora Bora", "airport": "Bora Bora Airport" },
+  {
+    "name": "Petra",
+    "gateway": { "destinationId": "amman-jordan", "transfer": "~3h road" },
+    "coordinates": { "lat": 30.3285, "lng": 35.4444 }
+  },
+  {
+    "name": "Amalfi Coast",
+    "gateway": { "destinationId": "naples-italy", "transfer": "~1h 30m road" },
+    "coordinates": { "lat": 40.6333, "lng": 14.6029 }
+  },
+  {
+    "name": "Kyoto",
+    "gateway": { "destinationId": "tokyo-japan", "transfer": "~2h 15m Shinkansen" },
+    "coordinates": { "lat": 35.0116, "lng": 135.7681 }
+  }
+]

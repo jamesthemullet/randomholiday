@@ -15,10 +15,16 @@ export interface Route {
   seasonalOnly: boolean
   /**
    * Hub IATA codes (`lib/data/hubs.json`) a connecting route passes through, in order. Absent
-   * for a direct route. Added by ROADMAP.md feature 10; no generated route sets it yet, so every
-   * route today is still `direct: true` with no `via`.
+   * for a direct route.
    */
   via?: Airport[]
+  /**
+   * Set when this destination is actually flown to via another catalogue destination
+   * (`destinationId`), with an onward road/rail `transfer`, e.g. "~1h 30m road" (ROADMAP.md
+   * feature 10). The rest of the route (`direct`/`airports`/`airlines`/`seasonalOnly`) is that
+   * other destination's own route. Absent for a direct or hub-connecting route.
+   */
+  gateway?: { destinationId: string; transfer: string }
 }
 
 type FactKey = 'id' | 'name' | 'country' | 'countryCode' | 'coordinates' | 'continent' | 'currency'
@@ -70,9 +76,16 @@ export function joinFactsAndRoutes(
 ): GeneratedDestination[] {
   const routesById = new Map<string, RoutesByOrigin>()
   for (const [originId, cityRoutes] of Object.entries(routesByOriginCity)) {
-    for (const { id, direct, airports, airlines, seasonalOnly, via } of cityRoutes) {
+    for (const { id, direct, airports, airlines, seasonalOnly, via, gateway } of cityRoutes) {
       const existing = routesById.get(id) ?? {}
-      existing[originId] = { direct, airports, airlines, seasonalOnly, ...(via ? { via } : {}) }
+      existing[originId] = {
+        direct,
+        airports,
+        airlines,
+        seasonalOnly,
+        ...(via ? { via } : {}),
+        ...(gateway ? { gateway } : {}),
+      }
       routesById.set(id, existing)
     }
   }

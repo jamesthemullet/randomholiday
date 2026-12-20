@@ -4,6 +4,12 @@
 // shared lib/data/destination-facts.json, so a destination reachable from several cities is
 // stored once.
 //
+// For a city with coordinates in CITY_COORDINATES, also resolves scripts/connecting-wishlist.json
+// (ROADMAP.md feature 10): a connecting entry gets a one-stop stub via whichever configured hub
+// (HUB_AIRPORTS) reaches it directly with the shortest total distance; a gateway entry copies an
+// existing direct destination's route, tagged with the onward transfer. A wishlist place neither
+// a direct route nor any hub can reach is reported, not written.
+//
 // Routes come from each airport's "Airlines and destinations" table on English Wikipedia
 // (CC BY-SA); country, coordinates and currency come from Wikidata (CC0).
 //
@@ -13,8 +19,11 @@
 
 import { readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
+import { pickBestHub } from './connecting-hub-matching.mjs'
 
 const FACTS_OUTPUT = fileURLToPath(new URL('../lib/data/destination-facts.json', import.meta.url))
+const HUBS_INPUT = fileURLToPath(new URL('../lib/data/hubs.json', import.meta.url))
+const WISHLIST_INPUT = fileURLToPath(new URL('./connecting-wishlist.json', import.meta.url))
 const USER_AGENT =
   'RandomHolidayRouteResearch/0.1 (https://github.com/jamesthemullet/randomholiday)'
 
@@ -28,6 +37,36 @@ const CITY_AIRPORTS = {
     LCY: 'London City Airport',
     SEN: 'London Southend Airport',
   },
+}
+
+// A city's own coordinates, for picking the shortest one-stop hub for the connecting wishlist
+// below (ROADMAP.md feature 10). Only cities with an entry here get wishlist/gateway stubs;
+// the hub table in ROADMAP.md is scoped to what London itself can't reach directly.
+const CITY_COORDINATES = {
+  london: { lat: 51.5072, lng: -0.1276 },
+}
+
+// One-stop hubs (ROADMAP.md feature 10's table): IATA code → the hub airport's English Wikipedia
+// page, used to check whether it flies to a connecting-wishlist place directly.
+const HUB_AIRPORTS = {
+  DOH: 'Hamad International Airport',
+  DXB: 'Dubai International Airport',
+  IST: 'Istanbul Airport',
+  BKK: 'Suvarnabhumi Airport',
+  SIN: 'Singapore Changi Airport',
+  DEL: 'Indira Gandhi International Airport',
+  ADD: 'Bole International Airport',
+  NBO: 'Jomo Kenyatta International Airport',
+  JNB: 'O. R. Tambo International Airport',
+  MAD: 'Adolfo Suárez Madrid–Barajas Airport',
+  LIS: 'Lisbon Airport',
+  BOG: 'El Dorado International Airport',
+  LIM: 'Jorge Chávez International Airport',
+  MEX: 'Benito Juárez International Airport',
+  MIA: 'Miami International Airport',
+  JFK: 'John F. Kennedy International Airport',
+  LAX: 'Los Angeles International Airport',
+  HND: 'Haneda Airport',
 }
 
 const cityId = process.argv[2]
@@ -232,6 +271,105 @@ async function getEntities(ids) {
   return entities
 }
 
+/** Resolves a batch of Wikipedia article titles to their Wikidata item (QID), following
+ * normalisation and redirects so several requested titles can resolve to the same page. */
+async function resolveQids(articles) {
+  const qidByArticle = new Map()
+  for (const batch of chunk(articles, 50)) {
+    const data = await getJson(
+      `https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=${encodeURIComponent(batch.join('|'))}&format=json`
+    )
+    const normalized = new Map((data.query.normalized ?? []).map((n) => [n.from, n.to]))
+    const redirects = new Map((data.query.redirects ?? []).map((r) => [r.from, r.to]))
+    const qidByTitle = new Map(
+      Object.values(data.query.pages).map((page) => [page.title, page.pageprops?.wikibase_item])
+    )
+    for (const article of batch) {
+      const title = normalized.get(article) ?? article
+      const qid = qidByTitle.get(redirects.get(title) ?? title)
+      if (qid) qidByArticle.set(article, qid)
+    }
+  }
+  return qidByArticle
+}
+
+/**
+ * Resolves one place's own Wikipedia article (an airport for a connecting wishlist entry, or
+ * the place itself for a gateway) straight to its facts, for `connecting-wishlist.json`
+ * (ROADMAP.md feature 10). Returns `null` when Wikidata has no usable country/coordinates for
+ * it, the same bar the main pipeline below uses for its own destinations.
+ */
+async function resolvePlaceFacts(article) {
+  const qid = (await resolveQids([article])).get(article)
+  if (!qid) return null
+  const entity = (await getEntities([qid]))[qid]
+  if (!entity) return null
+  const countryIds = claimIds(entity, 'P17').map((v) => v.id)
+  const countries = await getEntities(countryIds)
+  const country = countryIds.map((id) => countries[id]).find((c) => c && isoCode(c))
+  const coords = claimIds(entity, 'P625')[0]
+  const countryCode = country && isoCode(country)
+  if (!country || !coords || !countryCode) return null
+
+  const continentNames = claimIds(country, 'P30')
+    .map((v) => CONTINENTS[v.id])
+    .filter(Boolean)
+  const continent = MIDDLE_EAST.has(countryCode)
+    ? 'Middle East'
+    : (CONTINENT_PRIORITY.find((c) => continentNames.includes(c)) ?? null)
+  const currencyId = claimIds(country, 'P38')[0]?.id
+  const currency =
+    CURRENCY_OVERRIDES[countryCode] ??
+    ((currencyId && claimIds((await getEntities([currencyId]))[currencyId] ?? {}, 'P498')[0]) ||
+      null)
+
+  return {
+    qid,
+    countryCode,
+    country: country.labels.en.value,
+    coordinates: {
+      lat: Math.round(coords.latitude * 1e4) / 1e4,
+      lng: Math.round(coords.longitude * 1e4) / 1e4,
+    },
+    continent,
+    currency,
+  }
+}
+
+/**
+ * Parses every configured hub's "Airlines and destinations" table and resolves each listed
+ * destination to a Wikidata item, so a connecting-wishlist place can be checked against each
+ * hub by QID rather than by exact article title (titles can differ by redirect).
+ * Returns a Map from hub IATA code to a Map from QID to that leg's `{ airline, seasonalOnly }`.
+ * A hub whose page can't be fetched or parsed is logged and left out, rather than failing the
+ * whole run.
+ */
+async function fetchHubDestinationIndex() {
+  const index = new Map()
+  for (const [code, page] of Object.entries(HUB_AIRPORTS)) {
+    try {
+      const data = await getJson(
+        `https://en.wikipedia.org/w/api.php?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json&redirects=1`
+      )
+      const routes = parseAirportRoutes(data.parse.wikitext['*'])
+      const qidByArticle = await resolveQids([...new Set(routes.map((r) => r.article))])
+      const byQid = new Map()
+      for (const route of routes) {
+        const qid = qidByArticle.get(route.article)
+        if (!qid) continue
+        const existing = byQid.get(qid)
+        if (!existing || (existing.seasonalOnly && !route.seasonal)) {
+          byQid.set(qid, { airline: route.airline, seasonalOnly: route.seasonal })
+        }
+      }
+      index.set(code, byQid)
+    } catch (error) {
+      console.log(`Hub ${code} (${page}): ${error.message}`)
+    }
+  }
+  return index
+}
+
 async function main() {
   // 1. Every route from every one of the city's airports, keyed by the destination's article.
   const byArticle = new Map()
@@ -258,24 +396,7 @@ async function main() {
 
   // 2. Resolve each destination airport's article to its Wikidata item.
   const articles = [...byArticle.keys()]
-  const qidByArticle = new Map()
-  for (const batch of chunk(articles, 50)) {
-    const data = await getJson(
-      `https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=${encodeURIComponent(batch.join('|'))}&format=json`
-    )
-    // Follows each requested title forwards (normalisation, then redirect) to its page, since
-    // several requested titles can redirect to the same page.
-    const normalized = new Map((data.query.normalized ?? []).map((n) => [n.from, n.to]))
-    const redirects = new Map((data.query.redirects ?? []).map((r) => [r.from, r.to]))
-    const qidByTitle = new Map(
-      Object.values(data.query.pages).map((page) => [page.title, page.pageprops?.wikibase_item])
-    )
-    for (const article of batch) {
-      const title = normalized.get(article) ?? article
-      const qid = qidByTitle.get(redirects.get(title) ?? title)
-      if (qid) qidByArticle.set(article, qid)
-    }
-  }
+  const qidByArticle = await resolveQids(articles)
 
   // 3. Airport → country + coordinates; country → ISO code, continent, currency.
   const airports = await getEntities([...qidByArticle.values()])
@@ -358,6 +479,104 @@ async function main() {
     seasonalOnly: d.route.seasonalOnly,
   }))
 
+  // 5. The connecting/gateway wishlist (ROADMAP.md feature 10), only for a city whose own
+  // coordinates are configured above — the hub table is scoped to what London can't reach
+  // directly, so this is a no-op for any other city until it gets its own hub table.
+  const wishlistFacts = []
+  const wishlistRoutes = []
+  const unreachable = []
+  const originCoordinates = CITY_COORDINATES[cityId]
+  if (originCoordinates) {
+    const wishlist = JSON.parse(await readFile(WISHLIST_INPUT, 'utf8'))
+    let hubCoordinatesByCode = {}
+    try {
+      hubCoordinatesByCode = JSON.parse(await readFile(HUBS_INPUT, 'utf8'))
+    } catch (error) {
+      if (error.code !== 'ENOENT') throw error
+    }
+    const hubIndex = await fetchHubDestinationIndex()
+
+    for (const entry of wishlist) {
+      if (entry.gateway) {
+        const gatewayDestination = resolved.find((d) => d.id === entry.gateway.destinationId)
+        if (!gatewayDestination) {
+          console.log(
+            `Gateway ${entry.name}: ${entry.gateway.destinationId} has no route from ${cityId} this run`
+          )
+          continue
+        }
+        const id = `${slugify(entry.name)}-${slugify(gatewayDestination.country)}`
+        if (destinations.has(id)) continue
+        wishlistFacts.push({
+          id,
+          name: entry.name,
+          country: gatewayDestination.country,
+          countryCode: gatewayDestination.countryCode,
+          coordinates: entry.coordinates,
+          continent: gatewayDestination.continent,
+          currency: gatewayDestination.currency,
+        })
+        wishlistRoutes.push({
+          id,
+          direct: true,
+          airports: [...gatewayDestination.route.airports].sort(),
+          airlines: [...gatewayDestination.route.airlines].sort(),
+          seasonalOnly: gatewayDestination.route.seasonalOnly,
+          gateway: entry.gateway,
+        })
+        continue
+      }
+
+      let facts
+      try {
+        facts = await resolvePlaceFacts(entry.airport)
+      } catch (error) {
+        console.log(`Wishlist ${entry.name} (${entry.airport}): ${error.message}`)
+        continue
+      }
+      if (!facts) {
+        unreachable.push(`${entry.name} (no Wikidata country/coordinates for ${entry.airport})`)
+        continue
+      }
+      const id = `${slugify(entry.name)}-${slugify(facts.country)}`
+      if (destinations.has(id)) continue
+
+      const servingHubs = [...hubIndex.entries()]
+        .filter(([, byQid]) => byQid.has(facts.qid))
+        .map(([code]) => code)
+      const hub = pickBestHub(
+        servingHubs,
+        hubCoordinatesByCode,
+        originCoordinates,
+        facts.coordinates
+      )
+      if (!hub) {
+        unreachable.push(entry.name)
+        continue
+      }
+      const leg = hubIndex.get(hub).get(facts.qid)
+      wishlistFacts.push({
+        id,
+        name: entry.name,
+        country: facts.country,
+        countryCode: facts.countryCode,
+        coordinates: facts.coordinates,
+        continent: facts.continent,
+        currency: facts.currency,
+      })
+      wishlistRoutes.push({
+        id,
+        direct: false,
+        airports: [],
+        airlines: [leg.airline],
+        seasonalOnly: leg.seasonalOnly,
+        via: [hub],
+      })
+    }
+  }
+
+  const allRoutes = [...routes, ...wishlistRoutes]
+
   // Facts are shared across cities, so merge into whatever's already on disk rather than
   // overwriting destinations another city's run resolved.
   let existingFacts = []
@@ -378,13 +597,19 @@ async function main() {
       currency: d.currency,
     })
   }
+  for (const f of wishlistFacts) factsById.set(f.id, f)
   const facts = [...factsById.values()].sort((a, b) => a.id.localeCompare(b.id))
 
   await writeFile(FACTS_OUTPUT, JSON.stringify(facts, null, 2) + '\n')
-  await writeFile(ROUTES_OUTPUT, JSON.stringify(routes, null, 2) + '\n')
+  await writeFile(ROUTES_OUTPUT, JSON.stringify(allRoutes, null, 2) + '\n')
   console.log(
-    `${byArticle.size} destination airports → ${routes.length} destinations written to ${ROUTES_OUTPUT} (${facts.length} facts total in ${FACTS_OUTPUT})`
+    `${byArticle.size} destination airports → ${allRoutes.length} destinations written to ${ROUTES_OUTPUT} (${facts.length} facts total in ${FACTS_OUTPUT})`
   )
+  if (wishlistRoutes.length)
+    console.log(
+      `Connecting/gateway wishlist stubs added: ${wishlistRoutes.map((r) => r.id).join(', ')}`
+    )
+  if (unreachable.length) console.log(`Wishlist unreachable in one stop: ${unreachable.join(', ')}`)
   if (skipped.length)
     console.log(`Skipped (no Wikidata country/coordinates): ${skipped.join(', ')}`)
   const noContinent = resolved.filter((d) => !d.continent).map((d) => d.name)

@@ -321,14 +321,26 @@ out Bali (~19h) and "Anywhere" includes it, with no separate "allow connections"
       `tests/lib/flightTime.test.ts`; `calculateBudget`'s `distanceKm` doc comment in
       `lib/budgetCalculator.ts` updated to say it's the total leg distance. No existing call site
       passes `via`/`viaHubs` yet, so behaviour is unchanged.)
-- [ ] **Script:** add `scripts/connecting-wishlist.json` (place name + its airport's Wikipedia
+- [x] **Script:** add `scripts/connecting-wishlist.json` (place name + its airport's Wikipedia
       page, or a `gateway`) and the hub list above. Extend `yarn data:routes` to write connecting
       and gateway stubs alongside direct ones, and to report wishlist places it couldn't connect
       with one stop. Seed the wishlist with the 16 destinations dropped when `lib/destinations.ts`
       was retired (Bali, Kyoto, Chiang Mai, Kathmandu, Cusco, Havana, Patagonia, Cartagena,
       Medellín, Queenstown, Fiji, Luang Prabang, Seychelles, Bora Bora, Petra, Amalfi), with
       Amalfi, Petra and Kyoto as gateways. Expect Queenstown and Bora Bora in the unreachable
-      report.
+      report. (`scripts/connecting-wishlist.json` seeded with the 16 places, 3 as `gateway`
+      entries with hand-seeded coordinates; `HUB_AIRPORTS`/`CITY_COORDINATES` and the
+      connecting/gateway stub logic added to `scripts/fetch-route-destinations.mjs`, picking the
+      hub with the shortest total origin→hub→place distance via the new pure
+      `scripts/connecting-hub-matching.mjs`, tested in
+      `tests/scripts/connecting-hub-matching.test.ts`; `gateway` added to `Route` in
+      `lib/catalogue.ts` and carried through `joinFactsAndRoutes`, tested in
+      `tests/lib/catalogue.test.ts`. This sandbox's network policy blocks `en.wikipedia.org`/
+      `www.wikidata.org`, so the script could not be run for real — a wrong hub/wishlist
+      Wikipedia page title just makes that hub or wishlist place log a warning and get skipped
+      (not written), matching the `yarn data:advisories` precedent above. Run
+      `yarn data:routes london` with network access and check the new stubs/unreachable report
+      before relying on this; expect to find and fix a few page-title mismatches.)
 - [ ] **Results label:** show "~19h · 1 stop via Doha" on the results card and in the destination
       modal; direct trips keep "~2h 10m".
 - [ ] **Routine:** update the destination-details routine to fill connecting stubs after direct

@@ -160,6 +160,21 @@ describe('joinFactsAndRoutes', () => {
     })
     expect(directJoined[0].routes[LONDON_ORIGIN]?.via).toBeUndefined()
   })
+
+  it("carries a gateway destination's route through, and omits gateway for a direct route", () => {
+    const facts: DestinationFacts[] = [stub()]
+    const gateway = { destinationId: 'naples-italy', transfer: '~1h 30m road' }
+    const gatewayRoute: Route = { ...route, gateway }
+    const joined = joinFactsAndRoutes(facts, {
+      [LONDON_ORIGIN]: [{ id: 'faro-portugal', ...gatewayRoute }],
+    })
+    expect(joined[0].routes[LONDON_ORIGIN]?.gateway).toEqual(gateway)
+
+    const directJoined = joinFactsAndRoutes(facts, {
+      [LONDON_ORIGIN]: [{ id: 'faro-portugal', ...route }],
+    })
+    expect(directJoined[0].routes[LONDON_ORIGIN]?.gateway).toBeUndefined()
+  })
 })
 
 describe('buildCatalogue', () => {
