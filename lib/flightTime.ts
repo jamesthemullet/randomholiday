@@ -1,5 +1,6 @@
 import type { Coordinates } from './types'
 import { calculateDistance } from './distanceCalculator'
+import { getHub, type HubCode } from './hubs'
 
 /** Taxi, climb and descent on every flight, in hours. */
 export const FLIGHT_OVERHEAD_HOURS = 0.5
@@ -67,4 +68,25 @@ export function formatFlightTimeLimit(hours: number): string {
 /** The form option a limit falls under: the shortest option at least as long as `hours`. */
 export function nearestFlightTimeOption(hours: number): number {
   return FLIGHT_TIME_OPTIONS.find((option) => option >= hours) ?? ANYWHERE_FLIGHT_HOURS
+}
+
+/**
+ * "~2h 10m" for a direct route, or "~19h · 1 stop via Doha" for one through one or more hubs
+ * (ROADMAP.md feature 10's one-stop destinations). A hub code with no entry in `lib/data/hubs.json`
+ * still counts as a stop, shown by its code rather than dropped.
+ */
+export function describeFlightTime(
+  origin: Coordinates,
+  destination: Coordinates,
+  via: HubCode[] = []
+): string {
+  const viaCoordinates = via
+    .map((code) => getHub(code)?.coordinates)
+    .filter((coordinates): coordinates is Coordinates => coordinates !== undefined)
+  const time = formatFlightTime(estimateFlightHours(origin, destination, viaCoordinates))
+  if (via.length === 0) return time
+
+  const hubNames = via.map((code) => getHub(code)?.name ?? code).join(', ')
+  const stopWord = via.length === 1 ? 'stop' : 'stops'
+  return `${time} · ${via.length} ${stopWord} via ${hubNames}`
 }

@@ -169,6 +169,15 @@ function toDestination(entry: CatalogueEntry & Destination): Destination {
 export const pickableDestinations: Destination[] = catalogue.filter(isPickable).map(toDestination)
 
 /**
+ * The route to a destination from a specific origin city, or `undefined` if there isn't one —
+ * used to describe a trip's flight time (ROADMAP.md feature 10), since `Destination` itself drops
+ * `routes` (see `toDestination`).
+ */
+export function getRoute(destinationId: string, originId: string): Route | undefined {
+  return catalogue.find((entry) => entry.id === destinationId)?.routes[originId]
+}
+
+/**
  * The destinations the engine may recommend from this origin city specifically — pickable, and
  * reachable from it. "Reachable" is a direct route today; feature 10 adds one-stop connections.
  * Also keeps a city from recommending itself once it has its own catalogue entry, since a

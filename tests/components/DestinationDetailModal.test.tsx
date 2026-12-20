@@ -421,6 +421,24 @@ describe('DestinationDetailModal', () => {
     )
   })
 
+  it('includes the flight time label in the flights note when provided', () => {
+    render(
+      <DestinationDetailModal
+        isOpen
+        onClose={vi.fn()}
+        destination={makeDestination()}
+        distanceKm={500}
+        nights={5}
+        groupSize={2}
+        originName="London"
+        flightTimeLabel="~19h · 1 stop via Doha"
+      />
+    )
+    expect(screen.getByRole('link', { name: /find flights on skyscanner/i })).toHaveAccessibleName(
+      'Find flights on Skyscanner From London · ~19h · 1 stop via Doha · est. £1,200'
+    )
+  })
+
   it('leaves the origin out of the flights note when it is unknown', () => {
     render(
       <DestinationDetailModal

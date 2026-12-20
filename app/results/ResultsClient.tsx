@@ -3,13 +3,14 @@
 import React, { useCallback, useMemo, useState, useSyncExternalStore } from 'react'
 import { useSearchParams } from 'next/navigation'
 import Link from 'next/link'
-import { getPickableDestinations } from '@/lib/catalogue'
+import { getPickableDestinations, getRoute } from '@/lib/catalogue'
 import { supportedDepartureCities } from '@/lib/departureCities'
 import { getRecommendations } from '@/lib/recommendationEngine'
 import { scoreDestination } from '@/lib/scoringEngine'
 import type { DestinationScore } from '@/lib/scoringEngine'
 import { calculateDistance } from '@/lib/distanceCalculator'
 import { calculateBudget } from '@/lib/budgetCalculator'
+import { describeFlightTime } from '@/lib/flightTime'
 import { encodeShareableResult, type ShareableResult } from '@/lib/shareableResult'
 import { parseMaxFlightHours, parseTravelStyles } from '@/lib/tripQuery'
 import { ResultsReveal } from '@/components/ResultsReveal'
@@ -120,6 +121,14 @@ export function ResultsClient() {
     [filterParams, recommendation]
   )
 
+  // Reflects a one-stop route's hub(s) (ROADMAP.md feature 10); undefined falls back to a direct
+  // flight time wherever the destination has no route data for this origin.
+  const flightTimeLabel = useMemo(() => {
+    if (!filterParams || !recommendation) return undefined
+    const route = getRoute(recommendation.destination.id, filterParams.originId)
+    return describeFlightTime(filterParams.origin, recommendation.destination.coordinates, route?.via)
+  }, [filterParams, recommendation])
+
   const perPersonCost = useMemo(
     () =>
       filterParams && recommendation
@@ -183,7 +192,7 @@ export function ResultsClient() {
           onSelect={handleSelect}
           changeSearchHref={`/?${searchParams.toString()}`}
           originName={filterParams.originName}
-          distanceKm={recommendation ? distanceKm : undefined}
+          flightTimeLabel={recommendation ? flightTimeLabel : undefined}
           nights={filterParams.nights}
           perPersonCost={perPersonCost}
         />
@@ -197,6 +206,7 @@ export function ResultsClient() {
           groupSize={filterParams.groupSize}
           month={filterParams.travelMonth}
           originName={filterParams.originName}
+          flightTimeLabel={flightTimeLabel}
           shareUrl={shareUrl}
           result={shareableResult}
         />

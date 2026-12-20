@@ -131,16 +131,26 @@ describe('ResultsReveal', () => {
         recommendation={makeScore()}
         onShuffle={vi.fn()}
         originName="London"
-        distanceKm={12_344}
+        flightTimeLabel="~15h 55m"
         nights={1}
         perPersonCost={1234.4}
       />
     )
     expect(screen.getByText('From').nextSibling).toHaveTextContent('London')
-    // 0.5h + 12,344 km at 800 km/h is about 15h 56m, shown to the nearest 5 minutes.
     expect(screen.getByText('~15h 55m')).toBeInTheDocument()
     expect(screen.getByText('1 night')).toBeInTheDocument()
     expect(screen.getByText('£1,234')).toBeInTheDocument()
+  })
+
+  it('shows a one-stop flight time label as given, without reformatting it', () => {
+    render(
+      <ResultsReveal
+        recommendation={makeScore()}
+        onShuffle={vi.fn()}
+        flightTimeLabel="~19h · 1 stop via Doha"
+      />
+    )
+    expect(screen.getByText('~19h · 1 stop via Doha')).toBeInTheDocument()
   })
 
   it('pluralises the trip length', () => {

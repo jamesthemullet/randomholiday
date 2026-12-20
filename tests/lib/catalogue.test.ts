@@ -6,6 +6,7 @@ import {
   buildCatalogue,
   catalogue,
   getPickableDestinations,
+  getRoute,
   isPickable,
   joinFactsAndRoutes,
   pickableDestinations,
@@ -233,6 +234,23 @@ describe('getPickableDestinations', () => {
 
   it('returns nothing for an origin with no route data', () => {
     expect(getPickableDestinations('manchester-uk')).toEqual([])
+  })
+})
+
+describe('getRoute', () => {
+  it('returns the route for a destination from a supported origin', () => {
+    const route = getRoute('lisbon-portugal', LONDON_ORIGIN)
+    expect(route).toBeDefined()
+    expect(route?.direct).toBe(true)
+    expect(route?.airports).toContain('LHR')
+  })
+
+  it('returns undefined for an origin with no route to that destination', () => {
+    expect(getRoute('lisbon-portugal', 'manchester-uk')).toBeUndefined()
+  })
+
+  it('returns undefined for an unknown destination id', () => {
+    expect(getRoute('nowhere', LONDON_ORIGIN)).toBeUndefined()
   })
 })
 
