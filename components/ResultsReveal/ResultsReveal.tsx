@@ -6,7 +6,6 @@ import Link from 'next/link'
 import type { DestinationScore } from '@/lib/scoringEngine'
 import { getDestinationImagePath, getPosterTheme } from '@/lib/destinationImage'
 import { formatGbp } from '@/lib/currency'
-import { flightHoursForDistance, formatFlightTime } from '@/lib/flightTime'
 import { getFcdoUrl, getSafetyStatus } from '@/lib/travelAdvisory'
 import { Badge } from '@/components/Badge'
 import styles from './ResultsReveal.module.css'
@@ -21,8 +20,12 @@ export interface ResultsRevealProps {
   changeSearchHref?: string
   /** Departure city name, shown on the departures board and the postcard. */
   originName?: string
-  /** Trip details for the postcard's stats row; each is only shown when provided. */
-  distanceKm?: number
+  /**
+   * Trip details for the postcard's stats row; each is only shown when provided.
+   * `flightTimeLabel` is a ready-made string from `lib/flightTime.ts`'s `describeFlightTime`, e.g.
+   * "~2h 10m" for a direct route or "~19h · 1 stop via Doha" for a connecting one.
+   */
+  flightTimeLabel?: string
   nights?: number
   perPersonCost?: number
 }
@@ -98,7 +101,7 @@ function Postcard({
   onSelect,
   changeSearchHref,
   originName,
-  distanceKm,
+  flightTimeLabel,
   nights,
   perPersonCost,
   focusShuffleRef,
@@ -126,10 +129,7 @@ function Postcard({
 
   const stats = [
     originName !== undefined && { label: 'From', value: originName },
-    distanceKm !== undefined && {
-      label: 'Flight',
-      value: formatFlightTime(flightHoursForDistance(distanceKm)),
-    },
+    flightTimeLabel !== undefined && { label: 'Flight', value: flightTimeLabel },
     nights !== undefined && {
       label: 'Trip',
       value: `${nights} ${nights === 1 ? 'night' : 'nights'}`,
@@ -249,7 +249,7 @@ export function ResultsReveal({
   onSelect,
   changeSearchHref,
   originName,
-  distanceKm,
+  flightTimeLabel,
   nights,
   perPersonCost,
 }: ResultsRevealProps) {
@@ -324,7 +324,7 @@ export function ResultsReveal({
           onSelect={onSelect}
           changeSearchHref={changeSearchHref}
           originName={originName}
-          distanceKm={distanceKm}
+          flightTimeLabel={flightTimeLabel}
           nights={nights}
           perPersonCost={perPersonCost}
           focusShuffleRef={focusShuffleRef}

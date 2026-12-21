@@ -24,6 +24,12 @@ export interface DestinationDetailModalProps {
   month?: number
   /** Departure city name, shown under the flights link. */
   originName?: string
+  /**
+   * Ready-made flight time string from `lib/flightTime.ts`'s `describeFlightTime`, shown under
+   * the flights link, e.g. "~2h 10m" for a direct route or "~19h · 1 stop via Doha" for a
+   * connecting one (ROADMAP.md feature 10).
+   */
+  flightTimeLabel?: string
   /** Deterministic link back to this exact result, passed through to the Share button. */
   shareUrl?: string
   /** The exact result being shown, passed through to the Save trip action. */
@@ -52,6 +58,7 @@ export function DestinationDetailModal({
   groupSize,
   month,
   originName,
+  flightTimeLabel,
   shareUrl,
   result,
 }: DestinationDetailModalProps) {
@@ -120,6 +127,7 @@ export function DestinationDetailModal({
     : `OFF-PEAK IN ${monthName}`
   const flightsNote = [
     originName && `From ${originName}`,
+    flightTimeLabel,
     `est. ${formatGbp(budget.totalFlightCost)}`,
   ]
     .filter(Boolean)

@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest'
 import {
   ANYWHERE_FLIGHT_HOURS,
   LAYOVER_HOURS,
+  describeFlightTime,
   estimateFlightHours,
   flightHoursForDistance,
   formatFlightTime,
@@ -93,6 +94,31 @@ describe('formatFlightTimeLimit', () => {
   it('labels a limit in hours, and the longest as Anywhere', () => {
     expect(formatFlightTimeLimit(5)).toBe('Up to 5h')
     expect(formatFlightTimeLimit(ANYWHERE_FLIGHT_HOURS)).toBe('Anywhere')
+  })
+})
+
+describe('describeFlightTime', () => {
+  it('matches formatFlightTime for a direct route (no via)', () => {
+    expect(describeFlightTime(LONDON, BALI)).toBe(formatFlightTime(estimateFlightHours(LONDON, BALI)))
+    expect(describeFlightTime(LONDON, BALI, [])).toBe(
+      formatFlightTime(estimateFlightHours(LONDON, BALI))
+    )
+  })
+
+  it('appends the stop count and hub name for a one-stop route', () => {
+    const label = describeFlightTime(LONDON, BALI, ['DOH'])
+    const time = formatFlightTime(estimateFlightHours(LONDON, BALI, [DOHA]))
+    expect(label).toBe(`${time} · 1 stop via Doha`)
+  })
+
+  it('pluralises "stops" and lists every hub for a multi-stop route', () => {
+    const label = describeFlightTime(LONDON, BALI, ['DOH', 'SIN'])
+    expect(label).toContain('2 stops via Doha, Singapore')
+  })
+
+  it('falls back to the IATA code for an unknown hub rather than dropping the stop', () => {
+    const label = describeFlightTime(LONDON, BALI, ['ZZZ'])
+    expect(label).toContain('1 stop via ZZZ')
   })
 })
 

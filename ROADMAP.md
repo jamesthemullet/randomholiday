@@ -341,8 +341,15 @@ out Bali (~19h) and "Anywhere" includes it, with no separate "allow connections"
       (not written), matching the `yarn data:advisories` precedent above. Run
       `yarn data:routes london` with network access and check the new stubs/unreachable report
       before relying on this; expect to find and fix a few page-title mismatches.)
-- [ ] **Results label:** show "~19h · 1 stop via Doha" on the results card and in the destination
-      modal; direct trips keep "~2h 10m".
+- [x] **Results label:** show "~19h · 1 stop via Doha" on the results card and in the destination
+      modal; direct trips keep "~2h 10m". (`describeFlightTime` in `lib/flightTime.ts` formats the
+      label from a route's `via` hubs, looked up via the new `getRoute` in `lib/catalogue.ts`;
+      computed once in `app/results/ResultsClient.tsx` and passed to `ResultsReveal`'s postcard
+      stats and `DestinationDetailModal`'s flights note. No route in `lib/data/routes/london.json`
+      has `via` yet — see issue #312 — so every result still shows a direct time like "~2h 10m"
+      today; the one-stop label will appear once that data lands. Tested in
+      `tests/lib/flightTime.test.ts`, `tests/lib/catalogue.test.ts`,
+      `tests/components/ResultsReveal.test.tsx`, `tests/components/DestinationDetailModal.test.tsx`.)
 - [ ] **Routine:** update the destination-details routine to fill connecting stubs after direct
       ones. Also drop its references to `lib/destinations.ts` and `HAND_WRITTEN_ALIASES`.
 - [ ] **Grow the wishlist** in small PRs: Siem Reap, Hoi An (via Da Nang), Galápagos,
