@@ -1,0 +1,498 @@
+[
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "andahuaylas-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["ATSA Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antofagasta-chile",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "arequipa-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aruba-aruba",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asuncion-paraguay",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Paraguay"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atalaya-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["ATSA Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Delta Air Lines", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ayacucho-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Level"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bogota-colombia",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Avianca", "LATAM Colombia", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brasilia-brazil",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": [
+      "Aerolíneas Argentinas",
+      "JetSmart Argentina",
+      "LATAM Ecuador",
+      "LATAM Perú",
+      "Sky Airline Peru"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cajamarca-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú", "Star Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "caracas-venezuela",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cartagena-colombia",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chachapoyas-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["ATSA Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chiclayo-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú", "Star Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cordoba-ar-argentina",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "curitiba-brazil",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cusco-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guayaquil-ecuador",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Ecuador", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "huanuco-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["ATSA Airlines", "Star Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "huaraz-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "iquitos-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru", "Star Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jaen-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["ATSA Airlines", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jauja-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "juliaca-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-paz-bolivia",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Boliviana de Aviación", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Chile", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Air Europa", "Iberia", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mazamari-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["ATSA Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "medellin-colombia",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mendoza-argentina",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexico-city-mexico",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Aeroméxico", "LATAM Perú", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miami-united-states",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["American Airlines", "LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montego-bay-jamaica",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montevideo-uruguay",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Air Canada", "Air Transat"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "panama-city-panama",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Copa Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Air France"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "piura-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "porto-alegre-brazil",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pucallpa-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru", "Star Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-maldonado-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "punta-cana-dominican-republic",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Arajet", "LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quito-ecuador",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Aeroregional", "JetSmart Perú", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rio-de-janeiro-brazil",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rosario-argentina",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "salt-lake-city-united-states",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "salta-argentina",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-cr-costa-rica",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-salvador-el-salvador",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Avianca El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-cruz-de-la-sierra-bolivia",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Boliviana de Aviación", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-chile-chile",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": [
+      "JetSmart Chile",
+      "JetSmart Perú",
+      "LATAM Chile",
+      "LATAM Perú",
+      "Sky Airline",
+      "Sky Airline Peru"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santo-domingo-dominican-republic",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Arajet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Brasil", "LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tacna-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "talara-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tarapoto-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú", "Sky Airline Peru", "Star Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tingo-maria-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["ATSA Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["Air Canada", "Air Transat"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "trujillo-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["JetSmart Perú", "LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tumbes-peru",
+    "direct": true,
+    "airports": ["LIM"],
+    "airlines": ["LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  }
+]

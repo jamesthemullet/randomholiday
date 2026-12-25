@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "abu-dhabi-united-arab-emirates",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express", "Etihad Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "addis-ababa-ethiopia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ahmedabad-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Akasa Air", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "almaty-kazakhstan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air Astana"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ambikapur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amman-jordan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Royal Jordanian"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amritsar-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ashgabat-turkmenistan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Turkmenistan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "athens-greece",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aurangabad-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ayodhya-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express", "Akasa Air", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "baghdad-iraq",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Iraqi Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bahrain-bahrain",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Gulf Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "baku-azerbaijan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Azerbaijan Airlines", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": [
+      "Air India",
+      "IndiGo",
+      "Thai AirAsia X",
+      "Thai Airways International",
+      "Thai Lion Air"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "basra-iraq",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Iraqi Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bathinda-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air China"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belgaum-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bengaluru-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Akasa Air", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bhopal-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bhubaneswar-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bhuj-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bikaner-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bilaspur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "birmingham-united-kingdom",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bishkek-kyrgyzstan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Aero Nomad Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Egyptair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chandigarh-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chennai-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "coimbatore-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "colombo-sri-lanka",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo", "SriLankan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "da-nang-vietnam",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["VietJet Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "daman-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dammam-saudi-arabia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "darbhanga-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Akasa Air", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dehradun-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Alliance Air", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "denpasar-indonesia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "deoghar-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dhaka-bangladesh",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dharamshala-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dibrugarh-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dimapur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo", "Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Emirates", "IndiGo", "flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "durgapur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dushanbe-tajikistan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Somon Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gaya-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "goa-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Akasa Air", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gorakhpur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Akasa Air", "Alliance Air", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["China Southern Airlines", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guwahati-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gwalior-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hanoi-vietnam",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo", "VietJet Air", "Vietnam Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Finnair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hisar-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ho-chi-minh-city-vietnam",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "VietJet Air", "Vietnam Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Cathay Pacific", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hubli-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hyderabad-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Akasa Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "imphal-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "indore-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "itanagar-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jabalpur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jaipur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jaisalmer-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jammu-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeddah-saudi-arabia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo", "Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jharsuguda-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jodhpur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kabul-afghanistan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Ariana Afghan Airlines", "Kam Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kannur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kanpur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kathmandu-nepal",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Bhutan Airlines", "IndiGo", "Nepal Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "khajuraho-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kochi-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kolkata-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Akasa Air", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "krabi-thailand",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuala-lumpur-malaysia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "AirAsia X", "Batik Air Malaysia", "IndiGo", "Malaysia Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kullu-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuwait-city-kuwait",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express", "IndiGo", "Jazeera Airways", "Kuwait Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "leh-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "British Airways", "IndiGo", "Virgin Atlantic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lucknow-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ludhiana-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "male-maldives",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manchester-united-kingdom",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mangaluru-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manila-philippines",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Philippine Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mauritius-mauritius",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air Mauritius"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "melbourne-australia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Qantas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "minsk-belarus",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Belavia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air Canada"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "moscow-russia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Aeroflot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mumbai-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Akasa Air", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "muscat-oman",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Oman Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nagpur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "namangan-uzbekistan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Uzbekistan Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nashik-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "osaka-japan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pantnagar-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air France", "Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paro-bhutan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Drukair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "patna-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phnom-penh-cambodia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air Cambodia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phuket-thailand",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pithoragarh-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-blair-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "prayagraj-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pune-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Akasa Air", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "purnea-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "raipur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rajkot-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ranchi-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riyadh-saudi-arabia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Flynas", "IndiGo", "Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "ITA Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Korean Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sharjah-united-arab-emirates",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air Arabia", "Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shillong-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shimla-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Alliance Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "siliguri-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express", "Akasa Air", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "srinagar-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "Akasa Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "surat-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sydney-australia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taipei-taiwan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["EVA Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tashkent-uzbekistan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Centrum Air", "FlyOne", "Uzbekistan Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tehran-iran",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Mahan Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tel-aviv-israel",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "thiruvananthapuram-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tiruchirappalli-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "All Nippon Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air Canada", "Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "udaipur-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ulaanbaatar-mongolia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Hunnu Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vadodara-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vancouver-canada",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "varanasi-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Air India Express", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vijayawada-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "visakhapatnam-india",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Akasa Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["LOT Polish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yangon-myanmar",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Myanmar Airways International"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yekaterinburg-russia",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Ural Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["DEL"],
+    "airlines": ["Air India", "Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]

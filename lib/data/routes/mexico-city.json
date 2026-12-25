@@ -1,0 +1,842 @@
+[
+  {
+    "id": "acapulco-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aguascalientes-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Delta Air Lines", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "austin-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bogota-colombia",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boston-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "calgary-canada",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["WestJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cali-colombia",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "campeche-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Turkish Airlines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "caracas-venezuela",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cartagena-colombia",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "charlotte-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chetumal-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "American Airlines", "United Airlines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chihuahua-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ciudad-del-carmen-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ciudad-juarez-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ciudad-obregon-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "colima-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cozumel-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "culiacan-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "American Airlines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "denver-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "United Airlines", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "detroit-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "durango-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fort-lauderdale-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guadalajara-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guatemala-city-guatemala",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Volaris", "Volaris Costa Rica"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "havana-cuba",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hermosillo-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "United Airlines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "huatulco-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ixtapa-zihuatanejo-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-paz-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "las-vegas-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "leon-el-bajio-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lima-peru",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "LATAM Perú", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "British Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "American Airlines", "Delta Air Lines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-mochis-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "managua-nicaragua",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manzanillo-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "matamoros-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mazatlan-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "medellin-colombia",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "merida-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexicali-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miami-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "American Airlines", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "minatitlan-coatzacoalcos-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "minneapolis-saint-paul-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montego-bay-jamaica",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monterrey-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Air Canada"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "morelia-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nashville-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nassau-the-bahamas",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-orleans-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "American Airlines", "Delta Air Lines", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "United Airlines", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nuevo-laredo-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oakland-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oaxaca-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "orange-county-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "orlando-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "panama-city-panama",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Copa Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Air France"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "philadelphia-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phoenix-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "American Airlines", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "portland-or-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-escondido-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-vallarta-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "punta-cana-dominican-republic",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "queretaro-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quito-ecuador",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "raleigh-durham-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "reynosa-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sacramento-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "salt-lake-city-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Delta Air Lines", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "saltillo-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-antonio-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-cr-costa-rica",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Avianca Costa Rica", "Volaris Costa Rica"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-del-cabo-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-juan-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-luis-potosi-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-pedro-sula-honduras",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-salvador-el-salvador",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Avianca El Salvador", "Volaris El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-chile-chile",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santo-domingo-dominican-republic",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "LATAM Brasil"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seattle-tacoma-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenzhen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tampa-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tampico-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tapachula-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tegucigalpa-comayagua-honduras",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tepic-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tijuana-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "China Southern Airlines", "Hainan Airlines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Air Canada", "Flair Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "torreon-gomez-palacio-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tuxtla-gutierrez-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vancouver-canada",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Air Canada", "Flair Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "veracruz-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "villahermosa-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "Aeroméxico Connect", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zacatecas-mexico",
+    "direct": true,
+    "airports": ["MEX"],
+    "airlines": ["Aeroméxico Connect"],
+    "seasonalOnly": false
+  }
+]
