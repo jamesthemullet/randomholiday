@@ -352,8 +352,24 @@ out Bali (~19h) and "Anywhere" includes it, with no separate "allow connections"
       `tests/components/ResultsReveal.test.tsx`, `tests/components/DestinationDetailModal.test.tsx`.)
 - [ ] **Routine:** update the destination-details routine to fill connecting stubs after direct
       ones. Also drop its references to `lib/destinations.ts` and `HAND_WRITTEN_ALIASES`.
-- [ ] **Grow the wishlist** in small PRs: Siem Reap, Hoi An (via Da Nang), Galápagos,
-      Easter Island, Tahiti, the Whitsundays, Ushuaia, Yogyakarta, Bhutan (Paro).
+- [ ] **Grow the wishlist** in small PRs:
+  - [x] Siem Reap. (`scripts/connecting-wishlist.json` now has a `Siem Reap Angkor International
+    Airport` entry, the airport that replaced the old city-centre one in October 2023; picked
+        up by whichever configured hub reaches it with the shortest total distance, same as the
+        other non-gateway entries. Not yet run against live Wikipedia/Wikidata data — this
+        sandbox's network policy blocks both hosts, so the exact article title couldn't be
+        checked against a live response; a mismatch just makes this entry log a warning and get
+        skipped, same as the `yarn data:advisories` and connecting-hub-matching precedents above.
+        Run `yarn data:routes london` with network access and check the new stub before relying
+        on it.)
+  - [ ] Hoi An (via Da Nang)
+  - [ ] Galápagos
+  - [ ] Easter Island
+  - [ ] Tahiti
+  - [ ] the Whitsundays
+  - [ ] Ushuaia
+  - [ ] Yogyakarta
+  - [ ] Bhutan (Paro)
 
 Out of scope for now: two-stop trips (Bora Bora via Papeete, Galápagos via Quito/Guayaquil).
 They'll need a two-leg search, so the script reports them as unreachable rather than guessing.

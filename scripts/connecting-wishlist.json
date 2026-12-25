@@ -12,6 +12,7 @@
   { "name": "Luang Prabang", "airport": "Luang Prabang International Airport" },
   { "name": "Seychelles", "airport": "Seychelles International Airport" },
   { "name": "Bora Bora", "airport": "Bora Bora Airport" },
+  { "name": "Siem Reap", "airport": "Siem Reap Angkor International Airport" },
   {
     "name": "Petra",
     "gateway": { "destinationId": "amman-jordan", "transfer": "~3h road" },
