@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "abha-saudi-arabia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Flynas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abidjan-ivory-coast",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abu-dhabi-united-arab-emirates",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "Etihad Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abuja-nigeria",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "accra-ghana",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aden-yemen",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Yemenia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "algiers-algeria",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Air Algérie"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amman-jordan",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antananarivo-madagascar",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "arba-minch-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asosa-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "athens-greece",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "awasa-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "axum-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bahir-dar-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bahrain-bahrain",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bamako-mali",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangui-central-african-republic",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beira-mozambique",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beirut-lebanon",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bengaluru-india",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "blantyre-malawi",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bosaso-somalia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brazzaville-republic-of-the-congo",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brussels-belgium",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bujumbura-burundi",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bulawayo-zimbabwe",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["EgyptAir", "Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cape-town-south-africa",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "changsha-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chengdu-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chennai-india",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "conakry-guinea",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cotonou-benin",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dakar-senegal",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dammam-saudi-arabia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dar-es-salaam-tanzania",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "debre-markos-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "delhi-india",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dembidolo-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dessie-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dhaka-bangladesh",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dire-dawa-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "djibouti-djibouti",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "douala-cameroon",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Emirates", "Ethiopian Airlines", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "durban-south-africa",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "entebbe-uganda",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "enugu-nigeria",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "freetown-sierra-leone",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gaborone-botswana",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gambella-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "garowe-somalia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "geneva-switzerland",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "goba-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gode-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "goma-democratic-republic-of-the-congo",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gondar-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gore-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["China Southern Airlines", "Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hanoi-vietnam",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "harare-zimbabwe",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hargeisa-somalia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "humera-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hyderabad-india",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jakarta-indonesia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeddah-saudi-arabia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "Flynas", "Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jijiga-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jimma-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jinka-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jizan-saudi-arabia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "johannesburg-south-africa",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "juba-south-sudan",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kano-nigeria",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "karachi-pakistan",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kigali-rwanda",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "RwandAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kilimanjaro-tanzania",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kinshasa-democratic-republic-of-the-congo",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuala-lumpur-malaysia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuwait-city-kuwait",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "Jazeera Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lagos-nigeria",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lalibela-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "libreville-gabon",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lilongwe-malawi",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "livingstone-zambia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lome-togo",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "luanda-angola",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lubumbashi-democratic-republic-of-the-congo",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lusaka-zambia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lyon-france",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mahe-seychelles",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malabo-equatorial-guinea",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manchester-united-kingdom",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manila-philippines",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "maputo-mozambique",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "marseille-france",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "maun-botswana",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mauritius-mauritius",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "mek-ele-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mizan-teferi-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mogadishu-somalia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mombasa-kenya",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monrovia-liberia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "moroni-comoros",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "moscow-russia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mumbai-india",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "muscat-oman",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "n-djamena-chad",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nairobi-kenya",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ndola-zambia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nekemte-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "niamey-niger",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nosy-be-madagascar",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oslo-norway",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ouagadougou-burkina-faso",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pointe-noire-republic-of-the-congo",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-harcourt-nigeria",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-sudan-sudan",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "porto-portugal",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riyadh-saudi-arabia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines", "Flynas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "semera-ethiopia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sharjah-united-arab-emirates",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Air Arabia", "Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "stockholm-sweden",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tel-aviv-israel",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "victoria-falls-zimbabwe",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "windhoek-namibia",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "xiamen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yaounde-cameroon",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zanzibar-tanzania",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["ADD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  }
+]

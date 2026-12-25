@@ -1,0 +1,449 @@
+[
+  {
+    "id": "abidjan-ivory-coast",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abu-dhabi-united-arab-emirates",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Etihad Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "accra-ghana",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "addis-ababa-ethiopia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Ethiopian Airlines", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["KLM", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antananarivo-madagascar",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bahrain-bahrain",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Gulf Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brussels-belgium",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Brussels Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bujumbura-burundi",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Egyptair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cape-town-south-africa",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "changsha-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dakar-senegal",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dar-es-salaam-tanzania",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Air Tanzania", "Kenya Airways", "Precision Air", "Zambia Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Emirates", "Flydubai", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dzaoudzi-france",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "eldoret-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Jambojet", "Skyward Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "entebbe-uganda",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Jambojet", "Kenya Airways", "Uganda Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "freetown-sierra-leone",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "garowe-somalia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Freedom Airline Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["China Southern Airlines", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "harare-zimbabwe",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeddah-saudi-arabia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "johannesburg-south-africa",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Airlink", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "juba-south-sudan",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kigali-rwanda",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways", "RwandAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kilimanjaro-tanzania",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Flightlink", "Kenya Airways", "Precision Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kinshasa-democratic-republic-of-the-congo",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kisumu-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Jambojet", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lagos-nigeria",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lamu-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Jambojet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lilongwe-malawi",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways", "Malawi Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "livingstone-zambia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lodwar-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Skyward Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lome-togo",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["ASKY Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["British Airways", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "luanda-angola",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["TAAG Angola Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lubumbashi-democratic-republic-of-the-congo",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lusaka-zambia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways", "Zambia Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mahe-seychelles",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malindi-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Jambojet", "Kenya Airways", "Skyward Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mandera-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Freedom Airline Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "maputo-mozambique",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mauritius-mauritius",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mogadishu-somalia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Daallo Airlines", "Jubba Airways", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mombasa-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": [
+      "748 Air",
+      "Freedom Airline Express",
+      "Jambojet",
+      "Kenya Airways",
+      "Skyward Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monrovia-liberia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "moroni-comoros",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mumbai-india",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["IndiGo", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "muscat-oman",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["SalamAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nampula-mozambique",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ndola-zambia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Air France", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riyadh-saudi-arabia",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Flynas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sharjah-united-arab-emirates",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Air Arabia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ukunda-diani-beach-kenya",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["748 Air", "Jambojet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "victoria-falls-zimbabwe",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zanzibar-tanzania",
+    "direct": true,
+    "airports": ["NBO"],
+    "airlines": ["Air Tanzania", "Flightlink", "Kenya Airways"],
+    "seasonalOnly": false
+  }
+]

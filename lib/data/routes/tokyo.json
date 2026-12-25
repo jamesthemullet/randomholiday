@@ -1,0 +1,700 @@
+[
+  {
+    "id": "akita-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amami-oshima-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aomori-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asahikawa-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air Do", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Thai Airways International"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": [
+      "Air China",
+      "All Nippon Airways",
+      "China Eastern Airlines",
+      "China Southern Airlines",
+      "Japan Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "busan-south-korea",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Trinity Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Scandinavian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dalian-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["American Airlines", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "delhi-india",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air India", "All Nippon Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "detroit-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines", "Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fukuoka-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Skymark Airlines", "StarFlyer"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guam-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "China Southern Airlines", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hachijojima-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hakodate-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air Do", "All Nippon Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hanoi-vietnam",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Vietnam Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Finnair", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hiroshima-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ho-chi-minh-city-vietnam",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "VietJet Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Cathay Pacific", "HK Express", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "honolulu-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Delta Air Lines", "Hawaiian Airlines", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ishigaki-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "iwakuni-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "izumo-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jakarta-indonesia",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Garuda Indonesia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kagoshima-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Skymark Airlines", "Solaseed Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kitakyushu-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines", "StarFlyer"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kobe-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Skymark Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kochi-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "komatsu-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuala-lumpur-malaysia",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["AirAsia X", "All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kumamoto-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Solaseed Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kushiro-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air Do", "All Nippon Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "British Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": [
+      "All Nippon Airways",
+      "American Airlines",
+      "Delta Air Lines",
+      "Japan Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manila-philippines",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Philippine Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "matsuyama-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "memanbetsu-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air Do", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "minneapolis-saint-paul-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "misawa-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miyazaki-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Solaseed Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monbetsu-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mumbai-india",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nagasaki-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Solaseed Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nagoya-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "naha-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Skymark Airlines", "Solaseed Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nakashibetsu-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "American Airlines", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "noto-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "obihiro-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air Do", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "odate-noshiro-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oita-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Solaseed Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "okayama-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "osaka-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "StarFlyer"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air France", "All Nippon Airways", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "qingdao-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["ITA Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "saga-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sapporo-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air Do", "All Nippon Airways", "Japan Airlines", "Skymark Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seattle-tacoma-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Korean Air", "Peach"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": [
+      "All Nippon Airways",
+      "China Eastern Airlines",
+      "Japan Airlines",
+      "Peach",
+      "Shanghai Airlines",
+      "Spring Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenzhen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shimojishima-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Skymark Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shirahama-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shonai-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "stockholm-sweden",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sydney-australia",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "Qantas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taipei-taiwan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": [
+      "All Nippon Airways",
+      "China Airlines",
+      "EVA Air",
+      "Japan Airlines",
+      "Peach",
+      "Tigerair Taiwan"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "takamatsu-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tianjin-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Tianjin Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tokushima-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Air Canada"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tottori-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toyama-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ube-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "Japan Airlines", "StarFlyer"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vancouver-canada",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wakkanai-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yamagata-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yonago-japan",
+    "direct": true,
+    "airports": ["HND"],
+    "airlines": ["All Nippon Airways"],
+    "seasonalOnly": false
+  }
+]
