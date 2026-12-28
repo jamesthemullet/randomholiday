@@ -33,6 +33,11 @@ export interface Destination {
   estimatedCosts: EstimatedCosts
   activities: string[]
   currency: string
+  /**
+   * Hub IATA codes the trip changes planes at, from the departure city the list was built for
+   * (`getPickableDestinations`). Absent when the flight is direct.
+   */
+  via?: string[]
 }
 
 /** All valid travel styles */

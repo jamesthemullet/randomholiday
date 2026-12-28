@@ -10,6 +10,8 @@ import styles from './TripScopeStep.module.css'
 export interface TripScopeStepProps {
   maxFlightHours: number
   onMaxFlightHoursChange: (value: number) => void
+  directOnly: boolean
+  onDirectOnlyChange: (value: boolean) => void
   groupSize: number
   onGroupSizeChange: (value: number) => void
   minGroupSize?: number
@@ -23,6 +25,8 @@ export function clampGroupSize(value: number, min: number, max: number): number 
 export function TripScopeStep({
   maxFlightHours,
   onMaxFlightHoursChange,
+  directOnly,
+  onDirectOnlyChange,
   groupSize,
   onGroupSizeChange,
   minGroupSize = 1,
@@ -48,6 +52,16 @@ export function TripScopeStep({
         onChange={(index) => onMaxFlightHoursChange(FLIGHT_TIME_OPTIONS[index])}
         formatValue={(index) => formatFlightTimeLimit(FLIGHT_TIME_OPTIONS[index])}
       />
+      <label className={styles.directOnly}>
+        <span className={styles.label}>Direct flights only</span>
+        <input
+          type="checkbox"
+          role="switch"
+          className={styles.switch}
+          checked={directOnly}
+          onChange={(e) => onDirectOnlyChange(e.target.checked)}
+        />
+      </label>
       <div className={styles.groupSize}>
         <span className={styles.label} id="group-size-label">
           Group size

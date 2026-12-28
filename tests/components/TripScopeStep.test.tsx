@@ -7,6 +7,8 @@ describe('TripScopeStep', () => {
   const defaultProps = {
     maxFlightHours: 5,
     onMaxFlightHoursChange: vi.fn(),
+    directOnly: true,
+    onDirectOnlyChange: vi.fn(),
     groupSize: 2,
     onGroupSizeChange: vi.fn(),
   }
@@ -42,6 +44,22 @@ describe('TripScopeStep', () => {
     expect(getFlightTimeSlider()).toHaveAttribute('max', '8')
     fireEvent.change(getFlightTimeSlider(), { target: { value: '6' } })
     expect(onMaxFlightHoursChange).toHaveBeenCalledWith(10)
+  })
+
+  it.each([true, false])('toggles the direct flights only switch from %s', async (directOnly) => {
+    const user = userEvent.setup()
+    const onDirectOnlyChange = vi.fn()
+    render(
+      <TripScopeStep
+        {...defaultProps}
+        directOnly={directOnly}
+        onDirectOnlyChange={onDirectOnlyChange}
+      />
+    )
+    const toggle = screen.getByRole<HTMLInputElement>('switch', { name: 'Direct flights only' })
+    expect(toggle.checked).toBe(directOnly)
+    await user.click(toggle)
+    expect(onDirectOnlyChange).toHaveBeenCalledWith(!directOnly)
   })
 
   it('displays the group size count with plural label', () => {

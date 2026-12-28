@@ -17,6 +17,8 @@ export interface ShareableResult {
   travelStyles?: TravelStyle[]
   /** Month (1–12) of travel, if one was selected */
   travelMonth?: number
+  /** False when the search allowed a change of flight; otherwise direct flights only */
+  directOnly?: boolean
 }
 
 /**
@@ -41,6 +43,10 @@ export function encodeShareableResult(result: ShareableResult): string {
   if (result.travelStyles && result.travelStyles.length > 0) {
     params.set('styles', result.travelStyles.join(','))
   }
+
+  // Only written when off: saved trips are matched on this string, so adding it to every result
+  // would stop trips saved before the option existed from being recognised.
+  if (result.directOnly === false) params.set('direct', '0')
 
   return params.toString()
 }

@@ -40,6 +40,7 @@ export function TripForm({ initialValues = {} }: TripFormProps) {
   const [maxFlightHours, setMaxFlightHours] = useState(
     initialValues.maxFlightHours ?? defaults.maxFlightHours
   )
+  const [directOnly, setDirectOnly] = useState(initialValues.directOnly ?? defaults.directOnly)
   const [groupSize, setGroupSize] = useState(initialValues.groupSize ?? defaults.groupSize)
   // Starts open when arriving from "Change my answers", so the previous choices are on show.
   const [isMoreOpen, setIsMoreOpen] = useState(Object.keys(initialValues).length > 0)
@@ -54,6 +55,7 @@ export function TripForm({ initialValues = {} }: TripFormProps) {
       nights,
       travelStyles,
       maxFlightHours,
+      directOnly,
       groupSize,
     })
     router.push(`/results?${query}`)
@@ -65,6 +67,7 @@ export function TripForm({ initialValues = {} }: TripFormProps) {
     TRAVEL_STYLE_OPTIONS.filter((o) => travelStyles.includes(o.value))
       .map((o) => o.label)
       .join(', '),
+    !directOnly && 'Stops OK',
   ]
     .filter(Boolean)
     .join(' · ')
@@ -146,6 +149,8 @@ export function TripForm({ initialValues = {} }: TripFormProps) {
               <TripScopeStep
                 maxFlightHours={maxFlightHours}
                 onMaxFlightHoursChange={setMaxFlightHours}
+                directOnly={directOnly}
+                onDirectOnlyChange={setDirectOnly}
                 groupSize={groupSize}
                 onGroupSizeChange={setGroupSize}
               />

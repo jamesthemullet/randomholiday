@@ -8,11 +8,10 @@ import { supportedDepartureCities } from '@/lib/departureCities'
 import { getRecommendations } from '@/lib/recommendationEngine'
 import { scoreDestination } from '@/lib/scoringEngine'
 import type { DestinationScore } from '@/lib/scoringEngine'
-import { calculateDistance } from '@/lib/distanceCalculator'
 import { calculateBudget } from '@/lib/budgetCalculator'
-import { describeFlightTime } from '@/lib/flightTime'
+import { describeFlightTime, tripDistanceKm } from '@/lib/flightTime'
 import { encodeShareableResult, type ShareableResult } from '@/lib/shareableResult'
-import { parseMaxFlightHours, parseTravelStyles } from '@/lib/tripQuery'
+import { parseDirectOnly, parseMaxFlightHours, parseTravelStyles } from '@/lib/tripQuery'
 import { ResultsReveal } from '@/components/ResultsReveal'
 import { DestinationDetailModal } from '@/components/DestinationDetailModal'
 import { AdSlot } from '@/components/AdSlot'
@@ -46,6 +45,7 @@ export function ResultsClient() {
       origin: city.coordinates,
       maxBudgetPerPerson: budget,
       maxFlightHours,
+      directOnly: parseDirectOnly(searchParams),
       nights,
       groupSize,
       travelStyles,
@@ -116,7 +116,7 @@ export function ResultsClient() {
   const distanceKm = useMemo(
     () =>
       filterParams && recommendation
-        ? calculateDistance(filterParams.origin, recommendation.destination.coordinates)
+        ? tripDistanceKm(filterParams.origin, recommendation.destination)
         : 0,
     [filterParams, recommendation]
   )
@@ -126,7 +126,11 @@ export function ResultsClient() {
   const flightTimeLabel = useMemo(() => {
     if (!filterParams || !recommendation) return undefined
     const route = getRoute(recommendation.destination.id, filterParams.originId)
-    return describeFlightTime(filterParams.origin, recommendation.destination.coordinates, route?.via)
+    return describeFlightTime(
+      filterParams.origin,
+      recommendation.destination.coordinates,
+      route?.via
+    )
   }, [filterParams, recommendation])
 
   const perPersonCost = useMemo(
@@ -155,6 +159,7 @@ export function ResultsClient() {
       originId,
       maxBudgetPerPerson: filterParams.maxBudgetPerPerson,
       maxFlightHours: filterParams.maxFlightHours,
+      directOnly: filterParams.directOnly,
       nights: filterParams.nights,
       groupSize: filterParams.groupSize,
       travelStyles: filterParams.travelStyles,
