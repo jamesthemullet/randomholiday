@@ -235,7 +235,7 @@ check the new stubs and the merges with existing destinations (watch for airport
 like Newark vs New York), then add the id to `SUPPORTED_DEPARTURE_CITY_IDS`.
 
 - [ ] Manchester (MAN)
-- [ ] Birmingham (BHX)
+- [x] Birmingham (BHX)
 - [ ] Edinburgh (EDI)
 - [ ] Glasgow (GLA, PIK)
 - [ ] Bristol (BRS)

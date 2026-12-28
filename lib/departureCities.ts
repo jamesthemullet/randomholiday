@@ -122,7 +122,7 @@ export const departureCities: DepartureCity[] = [
  * Departure cities whose routes are in the catalogue. Only these can be searched from; add a city
  * here once its route data has been generated.
  */
-export const SUPPORTED_DEPARTURE_CITY_IDS = ['london-uk']
+export const SUPPORTED_DEPARTURE_CITY_IDS = ['london-uk', 'birmingham-uk']
 
 export const supportedDepartureCities: DepartureCity[] = departureCities.filter((city) =>
   SUPPORTED_DEPARTURE_CITY_IDS.includes(city.id)

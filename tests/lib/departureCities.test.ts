@@ -26,14 +26,17 @@ describe('departureCities database', () => {
 })
 
 describe('supportedDepartureCities', () => {
-  it('is just London until other cities have route data', () => {
-    expect(supportedDepartureCities.map((c) => c.id)).toEqual(['london-uk'])
+  it('is London and Birmingham until other cities have route data', () => {
+    expect(supportedDepartureCities.map((c) => c.id)).toEqual(['london-uk', 'birmingham-uk'])
   })
 })
 
 describe('searchDepartureCities', () => {
   it('searches only supported cities by default', () => {
     expect(searchDepartureCities('')).toEqual(supportedDepartureCities)
+    expect(searchDepartureCities('Birmingham')).toEqual(
+      supportedDepartureCities.filter((c) => c.name === 'Birmingham')
+    )
     expect(searchDepartureCities('Manchester')).toEqual([])
   })
 

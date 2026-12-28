@@ -42,6 +42,9 @@ const CITY_AIRPORTS = {
     LCY: 'London City Airport',
     SEN: 'London Southend Airport',
   },
+  birmingham: {
+    BHX: 'Birmingham Airport',
+  },
 }
 
 // A city's own coordinates, for picking the shortest one-stop hub for the connecting wishlist
@@ -573,9 +576,10 @@ async function buildRoutes(cityId) {
   const existingFacts = await loadExistingFacts()
   const factsById = new Map(existingFacts.map((f) => [f.id, f]))
   for (const d of resolved) {
-    // A hub only adds places: it may use a different airport for a city we already have (JFK
-    // rather than Newark), which would move that city's coordinates.
-    if (isHub && factsById.has(d.id)) continue
+    // Any city here only adds places: it may use a different airport for a destination we
+    // already have (JFK rather than Newark for a hub, or Sabiha Gökçen rather than Istanbul
+    // Airport for a non-hub city), which would move that destination's stored coordinates.
+    if (factsById.has(d.id)) continue
     factsById.set(d.id, {
       id: d.id,
       name: d.name,
