@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "albany-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "anguilla-united-kingdom",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antigua-antigua-and-barbuda",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aruba-aruba",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asheville-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "austin-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "baltimore-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Frontier Airlines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barbados-barbados",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Level"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-ve-venezuela",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barranquilla-colombia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belem-brazil",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Gol Linhas Aéreas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belgrade-serbia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Air Serbia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belize-city-belize",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bermuda-united-kingdom",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "birmingham-al-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bogota-colombia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca", "Emirates", "LATAM Chile", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bonaire-netherlands",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boston-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brasilia-brazil",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Gol Linhas Aéreas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Aerolíneas Argentinas", "American Airlines", "LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buffalo-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cali-colombia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "camaguey-cuba",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Aeroméxico", "American Airlines", "LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cap-haitien-haiti",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Sunrise Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "caracas-venezuela",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "LASER Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cartagena-colombia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "casablanca-morocco",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Royal Air Maroc"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cayman-brac-cayman-islands",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Cayman Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cedar-rapids-iowa-city-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "charleston-sc-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "charlotte-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chattanooga-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Southwest Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cincinnati-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cleveland-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Frontier Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "columbia-sc-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "columbus-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Scandinavian Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "cordoba-ar-argentina",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Aerolíneas Argentinas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cozumel-mexico",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "curacao-curacao",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Surinam Airways", "World Atlantic Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "denver-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Frontier Airlines", "Southwest Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "des-moines-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "destin-fort-walton-beach-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "detroit-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dominica-dominica",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dublin-ireland",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Aer Lingus"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "eagle-vail-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "fayetteville-bentonville-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fort-de-france-france",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fortaleza-brazil",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Gol Linhas Aéreas", "LATAM Brasil"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Condor", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "freeport-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gainesville-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "george-town-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "georgetown-guyana",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Surinam Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "governor-s-harbour-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "grand-cayman-united-kingdom",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Cayman Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "grand-rapids-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "greensboro-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "greenville-spartanburg-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "grenada-grenada",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guadalajara-mexico",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Aeroméxico", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guatemala-city-guatemala",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca Costa Rica", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guayaquil-ecuador",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "harrisburg-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "hartford-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "havana-cuba",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines", "World Atlantic Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Finnair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "holguin-cuba",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Havana Air", "World Atlantic Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": [
+      "American Airlines",
+      "American Eagle",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "huntsville-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "indianapolis-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jackson-ms-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "jacksonville-fl-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kansas-city-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "key-west-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kingston-jamaica",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "knoxville-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-romana-dominican-republic",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "RED Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "las-vegas-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lexington-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "liberia-cr-costa-rica",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lima-peru",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "LATAM Perú", "Sky Airline Peru"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lisbon-portugal",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["TAP Air Portugal"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "little-rock-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "British Airways", "Virgin Atlantic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "louisville-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madison-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Air Europa", "American Airlines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "managua-nicaragua",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manaus-brazil",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Gol Linhas Aéreas"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "maracaibo-venezuela",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "marsh-harbour-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "medellin-colombia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "memphis-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "merida-mexico",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexico-city-mexico",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Aeroméxico", "American Airlines", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milwaukee-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle", "Southwest Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "minneapolis-saint-paul-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Sun Country Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montego-bay-jamaica",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monterrey-mexico",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Aeroméxico", "American Eagle", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montevideo-uruguay",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Air Canada Rouge", "American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "nashville-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nassau-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Bahamasair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-orleans-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "norfolk-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "north-eleuthera-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ocho-rios-jamaica",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oklahoma-city-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "omaha-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Southwest Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "orlando-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ottawa-canada",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Porter Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "panama-city-panama",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Copa Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paramaribo-suriname",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Surinam Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Air France", "French Bee"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pensacola-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "philadelphia-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phoenix-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pittsburgh-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pointe-a-pitre-france",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Air France", "American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-au-prince-haiti",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-of-spain-trinidad-and-tobago",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Caribbean Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "portland-or-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Alaska Airlines", "American Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "providenciales-united-kingdom",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-plata-dominican-republic",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "punta-cana-dominican-republic",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Arajet", "LATAM Chile", "Sky High"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quito-ecuador",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "LATAM Ecuador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "raleigh-durham-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "reykjavik-iceland",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Icelandair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "richmond-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rio-de-janeiro-brazil",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "roatan-honduras",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rochester-ny-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "ITA Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "salt-lake-city-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-antonio-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-diego-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-cr-costa-rica",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": [
+      "American Airlines",
+      "Avianca Costa Rica",
+      "Volaris Costa Rica",
+      "Volaris El Salvador"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-juan-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-pedro-sula-honduras",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Frontier Airlines", "Volaris El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-salvador-bahamas-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Bahamasair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-salvador-el-salvador",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Avianca El Salvador", "Volaris El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-clara-cuba",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-cruz-de-la-sierra-bolivia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Boliviana de Aviación"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-chile-chile",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-cuba-cuba",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-los-caballeros-dominican-republic",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Sky High"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santo-domingo-dominican-republic",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Arajet", "Sky High"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "LATAM Brasil"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sarasota-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "savannah-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seattle-tacoma-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Alaska Airlines", "American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "south-bimini-the-bahamas",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "south-caicos-united-kingdom",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "springfield-branson-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "st-croix-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-kitts-saint-kitts-and-nevis",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-louis-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-lucia-saint-lucia",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-maarten-sint-maarten",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-thomas-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-vincent-saint-vincent-and-the-grenadines",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "stockholm-sweden",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Scandinavian Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "syracuse-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tallahassee-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tampa-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tegucigalpa-comayagua-honduras",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tel-aviv-israel",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["El Al"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Air Canada", "Air Canada Rouge", "American Airlines", "Porter Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tortola-united-kingdom",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tulsa-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tulum-mexico",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vancouver-canada",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Air Canada"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "varadero-cuba",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["LOT Polish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Frontier Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "white-plains-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "wichita-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "wilmington-nc-united-states",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["American Airlines", "American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["MIA"],
+    "airlines": ["Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]

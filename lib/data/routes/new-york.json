@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "abidjan-ivory-coast",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abu-dhabi-united-arab-emirates",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Etihad Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "accra-ghana",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "addis-ababa-ethiopia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aguadilla-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "albuquerque-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "amman-jordan",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Royal Jordanian"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "anchorage-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "antigua-antigua-and-barbuda",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aruba-aruba",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "athens-greece",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "auckland-new-zealand",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Air New Zealand", "Qantas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "austin-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bahrain-bahrain",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Gulf Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangor-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barbados-barbados",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Level"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barranquilla-colombia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Air China"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belgrade-serbia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Air Serbia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "berlin-germany",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "bermuda-united-kingdom",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bogota-colombia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boston-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Air Lines", "Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bozeman-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "brussels-belgium",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Brussels Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bucharest-romania",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["HiSky"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buffalo-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "burbank-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "burlington-vt-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["EgyptAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "calgary-canada",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "WestJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cali-colombia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cap-haitien-haiti",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Sunrise Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cartagena-colombia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "casablanca-morocco",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Royal Air Maroc"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "catania-italy",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "charleston-sc-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "charlotte-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "American Eagle", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cincinnati-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cleveland-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "columbus-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "Scandinavian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "curacao-curacao",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dakar-senegal",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "delhi-india",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Air India", "American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "denver-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "destin-fort-walton-beach-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "detroit-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dublin-ireland",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Aer Lingus", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "eagle-vail-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "edinburgh-united-kingdom",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fort-lauderdale-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fort-myers-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Condor", "Delta Air Lines", "Lufthansa", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fuzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "geneva-switzerland",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Swiss International Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "georgetown-guyana",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Caribbean Airlines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "grand-cayman-united-kingdom",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "grenada-grenada",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guadalajara-mexico",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guatemala-city-guatemala",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guayaquil-ecuador",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca Ecuador", "JetBlue", "LATAM Ecuador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hartford-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Finnair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Cathay Pacific"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "honolulu-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "Hawaiian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hyannis-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Cape Air", "JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "indianapolis-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ithaca-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jackson-hole-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "jacksonville-fl-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeddah-saudi-arabia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kansas-city-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kingston-jamaica",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Caribbean Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuwait-city-kuwait",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Kuwait Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lagos-nigeria",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "las-vegas-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "liberia-cr-costa-rica",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lima-peru",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lisbon-portugal",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "TAP Air Portugal"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": [
+      "American Airlines",
+      "British Airways",
+      "Delta Air Lines",
+      "JetBlue",
+      "Virgin Atlantic"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Air Europa", "American Airlines", "Delta Air Lines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malta-malta",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "manchester-united-kingdom",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Virgin Atlantic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manila-philippines",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Philippine Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "martha-s-vineyard-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Cape Air", "Delta Connection", "JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "medellin-colombia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexico-city-mexico",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Aeroméxico", "American Airlines", "Delta Air Lines", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miami-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "minneapolis-saint-paul-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "Sun Country Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montego-bay-jamaica",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monterrey-mexico",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Aeroméxico", "Viva"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "mumbai-india",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nairobi-kenya",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nantucket-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Cape Air", "Delta Connection", "JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "naples-italy",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "nashville-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nassau-the-bahamas",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-orleans-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nice-france",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "norfolk-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "olbia-italy",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "ontario-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "orange-county-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "orlando-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oslo-norway",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Scandinavian Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "palm-springs-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "panama-city-panama",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Copa Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Air France", "American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pereira-colombia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "phoenix-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pittsburgh-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ponta-delgada-portugal",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Azores Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-au-prince-haiti",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-of-spain-trinidad-and-tobago",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Caribbean Airlines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "portland-me-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "portland-or-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Alaska Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "porto-portugal",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "prague-czech-republic",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "providence-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "providenciales-united-kingdom",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-plata-dominican-republic",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "punta-cana-dominican-republic",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quebec-city-canada",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "quito-ecuador",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca Ecuador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "raleigh-durham-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "reno-tahoe-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "reykjavik-iceland",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "Icelandair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "richmond-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rio-de-janeiro-brazil",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Gol Linhas Aéreas"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "riyadh-saudi-arabia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rochester-ny-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "ITA Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sacramento-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "salt-lake-city-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-antonio-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-diego-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Alaska Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Alaska Airlines", "American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-cr-costa-rica",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca Costa Rica", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-del-cabo-mexico",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-juan-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-pedro-sula-honduras",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca Costa Rica"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "san-salvador-el-salvador",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Avianca El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-chile-chile",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-los-caballeros-dominican-republic",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santo-domingo-dominican-republic",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "LATAM Brasil"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "saranac-lake-lake-placid-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Cape Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sarasota-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "savannah-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seattle-tacoma-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Alaska Airlines", "American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Korean Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shannon-ireland",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Aer Lingus", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-kitts-saint-kitts-and-nevis",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-lucia-saint-lucia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-maarten-sint-maarten",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-thomas-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-vincent-saint-vincent-and-the-grenadines",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Caribbean Airlines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "stockholm-sweden",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "sydney-australia",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Qantas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "syracuse-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taipei-taiwan",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["China Airlines", "EVA Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tampa-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tashkent-uzbekistan",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Uzbekistan Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tel-aviv-israel",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Airlines", "Arkia", "Delta Air Lines", "El Al", "Israir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tobago-trinidad-and-tobago",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Caribbean Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["All Nippon Airways", "American Airlines", "Japan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vancouver-canada",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "venice-italy",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Austrian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["LOT Polish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["American Eagle", "Delta Connection", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "west-palm-beach-united-states",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["JFK"],
+    "airlines": ["Delta Air Lines", "Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]

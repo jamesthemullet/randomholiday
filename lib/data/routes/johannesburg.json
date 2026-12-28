@@ -1,0 +1,633 @@
+[
+  {
+    "id": "abidjan-ivory-coast",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Côte d'Ivoire", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abu-dhabi-united-arab-emirates",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Etihad Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "accra-ghana",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "addis-ababa-ethiopia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "algiers-algeria",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Algerie"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antananarivo-madagascar",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air China"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beira-mozambique",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "LAM Mozambique Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "blantyre-malawi",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "Malawi Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bloemfontein-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir", "FlySafair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brazzaville-republic-of-the-congo",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["ASKY Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bulawayo-zimbabwe",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Zimbabwe", "Airlink", "Fastjet Zimbabwe"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Egyptair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cape-town-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir", "FlySafair", "LIFT", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dar-es-salaam-tanzania",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Tanzania", "Airlink", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "douala-cameroon",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["ASKY Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "durban-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir", "FlySafair", "LIFT", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "east-london-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir", "FlySafair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "entebbe-uganda",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Uganda Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "francistown-botswana",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Botswana"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Condor", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gaborone-botswana",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Botswana", "Airlink", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "george-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir", "FlySafair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gqeberha-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir", "FlySafair", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "harare-zimbabwe",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": [
+      "Air Zimbabwe",
+      "Airlink",
+      "CemAir",
+      "Fastjet Zimbabwe",
+      "FlySafair",
+      "South African Airways"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hoedspruit-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Cathay Pacific"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kasane-botswana",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Botswana", "Airlink", "CemAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kigali-rwanda",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["RwandAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kimberley-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kinshasa-democratic-republic-of-the-congo",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["ASKY Airlines", "Air Congo", "Airlink", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lagos-nigeria",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["ASKY Airlines", "Air Côte d'Ivoire", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "libreville-gabon",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["ASKY Airlines", "FlyGabon"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lilongwe-malawi",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "Ethiopian Airlines", "Malawi Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "livingstone-zambia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "FlySafair", "Zambia Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lome-togo",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["ASKY Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["British Airways", "Virgin Atlantic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "luanda-angola",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Algerie", "Airlink", "TAAG Angola Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lubumbashi-democratic-republic-of-the-congo",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lusaka-zambia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": [
+      "Airlink",
+      "CemAir",
+      "Proflight Zambia",
+      "Royal Zambian Airlines",
+      "RwandAir",
+      "South African Airways",
+      "Zambia Airways"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mahe-seychelles",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Seychelles"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manzini-eswatini",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "Eswatini Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "maputo-mozambique",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir", "LAM Mozambique Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "margate-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["CemAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "maseru-lesotho",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "maun-botswana",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Botswana", "Airlink", "CemAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mauritius-mauritius",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Mauritius", "FlySafair", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mbombela-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "FlySafair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mthatha-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nacala-mozambique",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nairobi-kenya",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nampula-mozambique",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "LAM Mozambique Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ndola-zambia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "Proflight Zambia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nelspruit-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nosy-be-madagascar",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air France"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pemba-mozambique",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "LAM Mozambique Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "perth-australia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Qantas", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phalaborwa-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pietermaritzburg-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "plettenberg-bay-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["CemAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "polokwane-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "richards-bay-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "CemAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "saint-denis-de-la-reunion-france",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air Austral"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "saint-helena-united-kingdom",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["LATAM Brasil", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenzhen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Air China"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sishen-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "skukuza-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sydney-australia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Qantas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tete-mozambique",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "LAM Mozambique Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "upington-south-africa",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "victoria-falls-zimbabwe",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": [
+      "Air Seychelles",
+      "Airlink",
+      "CemAir",
+      "Fastjet Zimbabwe",
+      "FlySafair",
+      "South African Airways"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vilanculos-mozambique",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "LAM Mozambique Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "walvis-bay-namibia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "windhoek-namibia",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "South African Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zanzibar-tanzania",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Airlink", "FlySafair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["JNB"],
+    "airlines": ["Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]

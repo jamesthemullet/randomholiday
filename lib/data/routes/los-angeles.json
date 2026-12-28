@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "aguascalientes-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "albuquerque-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle", "Delta Connection", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "anchorage-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aspen-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle", "Delta Connection", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "auckland-new-zealand",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air New Zealand", "Air Tahiti Nui", "American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "austin-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Airlines",
+      "Delta Air Lines",
+      "Southwest Airlines",
+      "United Airlines",
+      "United Express"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bakersfield-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "baltimore-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Southwest Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Level"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air China", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belize-city-belize",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boise-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "Delta Connection", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boston-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bozeman-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle", "Delta Connection", "United Airlines", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brisbane-australia",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "Qantas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buffalo-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "cabo-san-lucas-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["JSX"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["EgyptAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "calgary-canada",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["WestJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "casablanca-morocco",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Royal Air Maroc"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "charleston-sc-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "charlotte-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chengdu-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Sichuan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Airlines",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cincinnati-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cleveland-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "columbus-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Scandinavian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "denver-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Eagle",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "des-moines-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "detroit-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dublin-ireland",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Aer Lingus"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "eagle-vail-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle", "Delta Connection", "United Express"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "edmonton-canada",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["WestJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "el-paso-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "eugene-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "eureka-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "everett-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fayetteville-bentonville-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fort-lauderdale-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "JetBlue", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fort-myers-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Condor", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fresno-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Airlines", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "glacier-park-kalispell-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "grand-cayman-united-kingdom",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Cayman Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "greenville-spartanburg-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "guadalajara-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Aeroméxico", "Alaska Airlines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guatemala-city-guatemala",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "Avianca El Salvador", "United Airlines", "Volaris Costa Rica"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hayden-steamboat-springs-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Finnair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ho-chi-minh-city-vietnam",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Cathay Pacific", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "honolulu-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "Alaska Airlines",
+      "American Airlines",
+      "Delta Air Lines",
+      "Hawaiian Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Eagle",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "indianapolis-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ixtapa-zihuatanejo-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jackson-hole-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle", "Delta Connection", "United Airlines", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jacksonville-fl-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "kahului-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Airlines",
+      "Delta Air Lines",
+      "Hawaiian Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kailua-kona-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "Alaska Airlines",
+      "American Airlines",
+      "Delta Air Lines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kansas-city-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "Southwest Airlines", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-paz-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "las-vegas-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Airlines",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "JSX",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "leon-el-bajio-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "liberia-cr-costa-rica",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lihue-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Airlines",
+      "Delta Air Lines",
+      "Hawaiian Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lima-peru",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["LATAM Chile", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lisbon-portugal",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["TAP Air Portugal"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "British Airways", "United Airlines", "Virgin Atlantic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "loreto-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "louisville-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "madison-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manila-philippines",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "Philippine Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manzanillo-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mazatlan-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "medford-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "melbourne-australia",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "Qantas", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "memphis-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "merced-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Contour Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexico-city-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Aeroméxico", "American Airlines", "Delta Air Lines", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miami-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "minneapolis-saint-paul-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "Sun Country Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "missoula-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "monterey-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Connection", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monterrey-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Viva"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air Canada"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montrose-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "morelia-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nadi-fiji",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Fiji Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nashville-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-orleans-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways", "Delta Air Lines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "norfolk-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "oakland-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oaxaca-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oklahoma-city-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "omaha-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "orlando-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Airlines",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "osaka-japan",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Japan Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "palm-springs-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "panama-city-panama",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Copa Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "papeete-france",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air France", "Air Tahiti Nui"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air France", "Air Tahiti Nui", "Delta Air Lines", "French Bee"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "philadelphia-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phoenix-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Airlines",
+      "American Eagle",
+      "Delta Connection",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Airlines",
+      "United Express"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pittsburgh-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Breeze Airways", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "portland-me-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "portland-or-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "American Eagle", "Delta Air Lines", "Frontier Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "prescott-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "providence-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "puebla-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-vallarta-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "American Airlines", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "queretaro-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "raleigh-durham-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "redding-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "redmond-bend-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "reno-tahoe-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Connection", "Southwest Airlines", "United Airlines", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "richmond-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Breeze Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["ITA Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sacramento-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Eagle",
+      "Delta Connection",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Express"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "salt-lake-city-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "American Eagle",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Express"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-antonio-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "American Eagle", "Delta Air Lines", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-diego-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Connection", "United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "Alaska Airlines",
+      "American Airlines",
+      "American Eagle",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "Southwest Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-ca-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "Alaska Airlines",
+      "Delta Air Lines",
+      "Delta Connection",
+      "Frontier Airlines",
+      "Southwest Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-cr-costa-rica",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "Delta Air Lines", "United Airlines", "Volaris Costa Rica"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-del-cabo-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "American Airlines", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-luis-obispo-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-salvador-el-salvador",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Avianca El Salvador", "United Airlines", "Volaris El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-barbara-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-fe-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-rosa-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-chile-chile",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["LATAM Brasil"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seattle-tacoma-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "Alaska Airlines",
+      "American Eagle",
+      "Delta Air Lines",
+      "Frontier Airlines",
+      "United Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air Premia", "Korean Air", "Parata Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["China Eastern Airlines", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenzhen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air China"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "spokane-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "Delta Connection"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-george-ut-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "st-louis-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "American Eagle", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sun-valley-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Connection", "United Express"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "sydney-australia",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Airlines", "Delta Air Lines", "Qantas", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taipei-taiwan",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["China Airlines", "EVA Air", "Starlux Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tampa-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "Southwest Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tel-aviv-israel",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["El Al"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tepic-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "All Nippon Airways",
+      "American Airlines",
+      "Delta Air Lines",
+      "Japan Airlines",
+      "Singapore Airlines",
+      "United Airlines",
+      "Zipair Tokyo"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Air Canada", "Porter Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "traverse-city-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tri-cities-wa-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tucson-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle", "Delta Connection", "Southwest Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tulsa-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["American Eagle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "uruapan-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vancouver-canada",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": [
+      "Air Canada",
+      "American Airlines",
+      "American Eagle",
+      "Delta Air Lines",
+      "Flair Airlines",
+      "United Airlines",
+      "WestJet"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Austrian Airlines"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["LOT Polish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Alaska Airlines", "American Airlines", "Delta Air Lines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "west-palm-beach-united-states",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Delta Air Lines", "JetBlue"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "xiamen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zacatecas-mexico",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["LAX"],
+    "airlines": ["Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]

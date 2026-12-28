@@ -1,0 +1,766 @@
+[
+  {
+    "id": "aguachica-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "apartado-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "arauca-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "armenia-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Express", "Clic", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aruba-aruba",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Ecuador", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asuncion-paraguay",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-ve-venezuela",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avior Airlines", "LASER Airlines", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barrancabermeja-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Express", "Clic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barranquilla-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "JetSmart Colombia", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belem-brazil",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boston-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brasilia-brazil",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Gol Linhas Aéreas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bucaramanga-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "JetSmart Colombia", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenaventura-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Aerolíneas Argentinas", "Avianca", "Avianca Ecuador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cali-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "JetSmart Colombia", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Viva", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "caracas-venezuela",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": [
+      "Avianca",
+      "Avior Airlines",
+      "LASER Airlines",
+      "LATAM Colombia",
+      "RUTACA Airlines",
+      "Turpial Airlines",
+      "Wingo"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cartagena-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "JetSmart Colombia", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cordoba-ar-argentina",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cucuta-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "JetSmart Colombia", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "curacao-curacao",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cusco-peru",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["American Airlines", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "florencia-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Express", "Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fort-lauderdale-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "georgetown-guyana",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "girardot-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guadalajara-mexico",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guatemala-city-guatemala",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Guatemala", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guayaquil-ecuador",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Ecuador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "havana-cuba",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ibague-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca Express", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ipiales-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-macarena-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-paz-bolivia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "leticia-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lima-peru",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "LATAM Colombia", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Air Europa", "Avianca", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manaus-brazil",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manizales-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "maracaibo-venezuela",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "medellin-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "JetSmart Colombia", "LATAM Colombia", "SATENA", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexico-city-mexico",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Aeroméxico", "Avianca", "Viva", "Volaris"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miami-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["American Airlines", "Avianca", "Emirates", "LATAM Chile", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mitu-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montego-bay-jamaica",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Wingo"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "monteria-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "JetSmart Colombia", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monterrey-mexico",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Viva"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montevideo-uruguay",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Air Canada", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "neiva-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Express", "Clic", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "orlando-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Frontier Airlines", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paipa-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "panama-city-panama",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Ecuador", "Copa Airlines", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Air France", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pasto-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pereira-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "JetSmart Colombia", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pitalito-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "popayan-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Express", "Clic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "porlamar-venezuela",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Wingo"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "puerto-asis-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-carreno-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-inirida-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-leguizamo-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "puerto-plata-dominican-republic",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Wingo"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "punta-cana-dominican-republic",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Arajet", "Avianca", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quibdo-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quito-ecuador",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Ecuador", "LATAM Colombia", "LATAM Ecuador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rio-de-janeiro-brazil",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riohacha-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-andres-island-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "JetSmart Colombia", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-cr-costa-rica",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Costa Rica"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-jose-del-guaviare-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-juan-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-salvador-el-salvador",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca El Salvador"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-vicente-del-caguan-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-cruz-de-la-sierra-bolivia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-marta-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "JetSmart Colombia", "LATAM Colombia", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-chile-chile",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "JetSmart Chile", "LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santo-domingo-dominican-republic",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Arajet", "Avianca", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "LATAM Brasil", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "saravena-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sincelejo-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tame-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tampa-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tolu-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Air Canada", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tumaco-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "valencia-ve-venezuela",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "SATENA", "Turpial Airlines", "Wingo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "valledupar-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "villagarzon-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "villavicencio-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Express", "Clic", "SATENA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yopal-colombia",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Avianca", "Avianca Express", "Clic", "LATAM Colombia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["BOG"],
+    "airlines": ["Edelweiss Air"],
+    "seasonalOnly": true
+  }
+]

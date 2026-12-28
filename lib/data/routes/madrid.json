@@ -1,0 +1,1648 @@
+[
+  {
+    "id": "a-coruna-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abu-dhabi-united-arab-emirates",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Etihad Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "addis-ababa-ethiopia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "agadir-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "alghero-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "algiers-algeria",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Algérie", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "alicante-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "almeria-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amman-jordan",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Royal Jordanian"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ancona-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Volotea"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "andorra-la-seu-d-urgell-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ankara-turkey",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["AJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asturias-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Volotea", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asuncion-paraguay",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "athens-greece",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Aegean Airlines", "Air Europa", "Iberia", "Sky Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atlanta-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Delta Air Lines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bacau-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Dan Air"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "badajoz-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberojet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Volotea", "Vueling"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bari-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barranquilla-colombia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "basel-mulhouse-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air China"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beirut-lebanon",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["MEA"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belgrade-serbia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Serbia", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bergamo-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "berlin-germany",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bilbao-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "birmingham-united-kingdom",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bogota-colombia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Avianca", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bologna-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bordeaux-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boston-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Delta Air Lines", "Iberia", "JetBlue"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brasov-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brindisi-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "bristol-united-kingdom",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brussels-belgium",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Brussels Airlines", "Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brussels-charleroi-belgium",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bucharest-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "budapest-hungary",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Aerolíneas Argentinas", "Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cagliari-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Egyptair", "Iberia Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cali-colombia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Avianca", "World2Fly"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "campinas-brazil",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Azul Brazilian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberojet", "World2Fly"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "caracas-venezuela",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Aerolíneas Estelar", "Air Europa", "Iberia", "LASER Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cartagena-colombia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["World2Fly"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "casablanca-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Arabia", "Iberia", "Royal Air Maroc"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "castellon-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "catania-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "charlotte-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chengdu-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Sichuan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["American Airlines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chisinau-moldova",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["SkyUp Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chongqing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cluj-napoca-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cochabamba-bolivia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Boliviana de Aviación"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express", "Norwegian Air Shuttle", "Ryanair", "Scandinavian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cordoba-ar-argentina",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cordoba-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "corfu-greece",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "craiova-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dakar-senegal",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dakhla-western-sahara",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["American Airlines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dublin-ireland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Aer Lingus", "Iberia Express", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubrovnik-croatia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "dusseldorf-germany",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Eurowings", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "edinburgh-united-kingdom",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express", "Ryanair", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "eindhoven-netherlands",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "essaouira-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "faro-portugal",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fez-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "florence-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Vueling"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fortaleza-brazil",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fuerteventura-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "funchal-portugal",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gdansk-poland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "geneva-switzerland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "genoa-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gran-canaria-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Binter Canarias", "Iberia Express", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "granada-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guadalajara-mexico",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Aeroméxico"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guatemala-city-guatemala",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guayaquil-ecuador",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "haikou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hamburg-germany",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Beijing Capital Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "havana-cuba",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air China", "Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Finnair", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Cathay Pacific"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "iasi-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ibiza-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Iberia Express", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "innsbruck-austria",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Pegasus Airlines", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "izmir-turkey",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Pegasus Airlines", "SunExpress"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeddah-saudi-arabia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jerez-de-la-frontera-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "johannesburg-south-africa",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "katowice-poland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kaunas-lithuania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "kefalonia-greece",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "krakow-poland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["LOT Polish Airlines", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kutaisi-georgia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuwait-city-kuwait",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Kuwait Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-palma-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "la-romana-dominican-republic",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberojet", "World2Fly"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "lamezia-terme-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "lanzarote-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia Express", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "larnaca-cyprus",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lima-peru",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "LATAM Perú"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lisbon-portugal",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "TAP Air Portugal", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "liverpool-united-kingdom",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ljubljana-slovenia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "logrono-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": [
+      "Air Europa",
+      "British Airways",
+      "Iberia",
+      "Iberia Express",
+      "Ryanair",
+      "Wizz Air",
+      "easyJet"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "luxembourg-luxembourg",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Luxair", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "luxor-egypt",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Egyptair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lyon-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Iberia Express", "Volotea", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malaga-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Iberia Express", "Volotea", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malta-malta",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "KM Malta Airlines", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manchester-united-kingdom",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express", "Ryanair", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "marrakesh-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia Express", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "marseille-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mauritius-mauritius",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberojet", "World2Fly"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "medellin-colombia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Avianca"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "melilla-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "menorca-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Iberia Express", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexico-city-mexico",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Aeroméxico", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miami-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "American Airlines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "monterrey-mexico",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Aeroméxico", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montevideo-uruguay",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montpellier-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Transavia", "Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Canada", "Air Transat"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mykonos-greece",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "nador-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Royal Air Maroc", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nantes-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Volotea", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "naples-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "American Airlines", "Delta Air Lines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nice-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Iberia Express", "easyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "olbia-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Volotea"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "orlando-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oslo-norway",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Norwegian Air Shuttle"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "palermo-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "palma-de-mallorca-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Iberia Express", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pamplona-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "panama-city-panama",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-beauvais-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Air France", "Iberia", "Transavia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "philadelphia-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["American Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pisa-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ponta-delgada-portugal",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "porto-portugal",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Ethiopian Airlines", "Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "prague-czech-republic",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair", "Smartwings"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "punta-cana-dominican-republic",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberojet", "World2Fly"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "queretaro-mexico",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberojet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quito-ecuador",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rabat-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Royal Air Maroc", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "recife-brazil",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Azul Brazilian Airlines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "reykjavik-iceland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia Express"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "riga-latvia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["airBaltic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rio-de-janeiro-brazil",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riyadh-saudi-arabia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Riyadh Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "ITA Airways", "Iberia", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rosario-argentina",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["World2Fly"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rovaniemi-finland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "salvador-da-bahia-brazil",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "san-jose-cr-costa-rica",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Iberojet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-juan-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-pedro-sula-honduras",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-salvador-el-salvador",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Avianca El Salvador", "Iberojet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-sebastian-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santa-cruz-de-la-sierra-bolivia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Boliviana de Aviación"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santander-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-chile-chile",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "LATAM Chile"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-compostela-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santiago-de-los-caballeros-dominican-republic",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santo-domingo-dominican-republic",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "World2Fly"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santorini-greece",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air China", "Air Europa", "Iberia", "LATAM Brasil"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Korean Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seville-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Volotea", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shannon-ireland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenzhen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sibiu-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "skopje-north-macedonia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sofia-bulgaria",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Bulgaria Air", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "split-croatia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "stockholm-sweden",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Scandinavian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "strasbourg-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "stuttgart-germany",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Eurowings"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tangier-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Arabia", "Air Europa", "Iberia", "Royal Air Maroc", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tashkent-uzbekistan",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Uzbekistan Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tegucigalpa-comayagua-honduras",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberojet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tel-aviv-israel",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "El Al", "Iberia Express", "Israir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tenerife-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Binter Canarias", "Iberia Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tetouan-morocco",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Royal Air Maroc", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "timisoara-romania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tirana-albania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tivat-montenegro",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Canada", "Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "toulouse-france",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Volotea"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "treviso-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "troms-norway",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tunis-tunisia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "turin-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "urgench-uzbekistan",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Uzbekistan Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "valencia-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "venice-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "verona-italy",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vigo-spain",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["LOT Polish Airlines", "Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Iberia", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wenzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wroc-aw-poland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zagreb-croatia",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Croatia Airlines", "Iberia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zanzibar-tanzania",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["World2Fly"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["MAD"],
+    "airlines": ["Air Europa", "Iberia", "Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]

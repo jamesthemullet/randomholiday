@@ -352,8 +352,19 @@ out Bali (~19h) and "Anywhere" includes it, with no separate "allow connections"
       `tests/components/ResultsReveal.test.tsx`, `tests/components/DestinationDetailModal.test.tsx`.)
 - [ ] **Routine:** update the destination-details routine to fill connecting stubs after direct
       ones. Also drop its references to `lib/destinations.ts` and `HAND_WRITTEN_ALIASES`.
-- [ ] **Grow the wishlist** in small PRs: Siem Reap, Hoi An (via Da Nang), Galápagos,
-      Easter Island, Tahiti, the Whitsundays, Ushuaia, Yogyakarta, Bhutan (Paro).
+- [x] **Hub routes:** run `yarn data:routes` for each hub, the same way as for London, instead of
+      hand-adding places to the wishlist. (`HUB_CITIES` in `scripts/fetch-route-destinations.mjs`;
+      one `lib/data/routes/<hub>.json` per hub. The table parser moved to
+      `scripts/parse-airport-routes.mjs`, tested in `tests/scripts/parse-airport-routes.test.ts`.
+      Not read by the app yet.)
+- [ ] **Combine hub routes with London's:** a place is one stop away if London flies direct to a hub
+      that flies direct to it; use the shortest route. Leave out UK places and spare airports for
+      cities London already reaches (e.g. Paris Beauvais). Rename airport cities to the place people
+      know (Denpasar → Bali, Nadi → Fiji, Papeete → Tahiti, Mahé → Seychelles). Cut
+      `scripts/connecting-wishlist.json` down to the gateways (Kyoto, Petra, Amalfi). Don't add
+      more places to it.
+- [ ] **Fill in details** for one-stop stubs, starting with the original wishlist places, then those
+      served by the most hubs.
 
 Out of scope for now: two-stop trips (Bora Bora via Papeete, Galápagos via Quito/Guayaquil).
 They'll need a two-leg search, so the script reports them as unreachable rather than guessing.

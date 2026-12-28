@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "abu-dhabi-united-arab-emirates",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Etihad Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "addis-ababa-ethiopia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Ethiopian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "adelaide-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ahmedabad-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amritsar-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["KLM", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "athens-greece",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "auckland-new-zealand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air New Zealand", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bahrain-bahrain",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Gulf Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "balikpapan-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bandar-seri-begawan-brunei",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Royal Brunei Airlines", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bandung-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "Scoot",
+      "Singapore Airlines",
+      "Thai AirAsia",
+      "Thai Airways International",
+      "Thai Lion Air"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air China", "China Eastern Airlines", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bengaluru-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["IndiGo", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brisbane-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Qantas", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brussels-belgium",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "busan-south-korea",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Jeju Air", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairns-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cape-town-south-africa",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cebu-philippines",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Cebu Pacific", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "changchun-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "changsha-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chengdu-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air China", "Sichuan Airlines", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chennai-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air India Express", "IndiGo", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chiang-mai-thailand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chiang-rai-thailand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chongqing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air China", "Chongqing Airlines", "Singapore Airlines", "West Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "christchurch-new-zealand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air New Zealand", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "clark-philippines",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Cebu Pacific", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "coimbatore-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["IndiGo", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "colombo-sri-lanka",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines", "SriLankan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "da-nang-vietnam",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Singapore Airlines", "VietJet Air", "Vietnam Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "darwin-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Qantas", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "davao-philippines",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "delhi-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air India", "IndiGo", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "denpasar-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "Garuda Indonesia",
+      "Jetstar",
+      "KLM",
+      "Saudia",
+      "Scoot",
+      "Singapore Airlines",
+      "TransNusa"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dhaka-bangladesh",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Biman Bangladesh Airlines", "Singapore Airlines", "US-Bangla Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dili-timor-leste",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Aero Dili"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Emirates", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Lufthansa", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fuzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines", "Scoot", "XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "9 Air",
+      "China Southern Airlines",
+      "Scoot",
+      "Singapore Airlines",
+      "Spring Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guiyang-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Tianjin Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guwahati-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Drukair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "haikou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Hainan Airlines", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines", "Loong Air", "Scoot", "Singapore Airlines", "XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hanoi-vietnam",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Singapore Airlines", "VietJet Air", "Vietnam Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "harbin-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Shenzhen Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hat-yai-thailand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hefei-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Finnair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ho-chi-minh-city-vietnam",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Singapore Airlines", "VietJet Air", "Vietnam Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Cathay Pacific", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hyderabad-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["IndiGo", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "iloilo-philippines",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Cebu Pacific", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ipoh-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Batik Air Malaysia", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jakarta-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "Batik Air",
+      "Citilink",
+      "Garuda Indonesia",
+      "Pelita Air",
+      "Scoot",
+      "Singapore Airlines",
+      "TransNusa"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeddah-saudi-arabia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Saudia", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeju-south-korea",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Trinity Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jieyang-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jinan-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Shandong Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "johannesburg-south-africa",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kaohsiung-taiwan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kathmandu-nepal",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kochi-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "koh-samui-thailand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Bangkok Airways", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kolkata-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["IndiGo", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kota-bharu-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kota-kinabalu-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["AirAsia", "Batik Air Malaysia", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "krabi-thailand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuala-lumpur-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "AirAsia",
+      "Batik Air Malaysia",
+      "Ethiopian Airlines",
+      "Firefly",
+      "Gulf Air",
+      "Malaysia Airlines",
+      "Scoot",
+      "Singapore Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuantan-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuching-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["AirAsia", "AirBorneo", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kunming-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "labuan-bajo-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "langkawi-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["AirAsia", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lanzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lhasa-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["West Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lijiang-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Beijing Capital Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lombok-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["British Airways", "Qantas", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "macau-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air Macau", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "makassar-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malacca-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "male-maldives",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manado-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manchester-united-kingdom",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manila-philippines",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Cebu Pacific", "Philippine Airlines", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "medan-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Batik Air", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "melbourne-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Jetstar", "Qantas", "Scoot", "Singapore Airlines", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miri-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mumbai-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air India", "IndiGo", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Lufthansa", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "muscat-oman",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Oman Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nadi-fiji",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Fiji Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nagoya-japan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "naha-japan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nanchang-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nanjing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines", "Scoot", "XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nanning-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newcastle-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Jetstar"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nha-trang-vietnam",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "VietJet Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ningbo-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "noumea-france",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["AirCalin"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "osaka-japan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Peach", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "padang-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "palembang-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air France", "Qantas", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paro-bhutan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Drukair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pekanbaru-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "penang-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["AirAsia", "Batik Air Malaysia", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "perth-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Qantas", "Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phnom-penh-cambodia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Cambodia Airways", "Emirates", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phu-quoc-vietnam",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Sun PhuQuoc Airways", "VietJet Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phuket-thailand",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Singapore Airlines", "Thai Lion Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pontianak-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "port-moresby-papua-new-guinea",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air Niugini"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "qingdao-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riyadh-saudi-arabia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sanya-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Cambodia Airways", "SCAT Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sapporo-japan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seattle-tacoma-united-states",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "semarang-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Jeju Air", "Korean Air", "Scoot", "Singapore Airlines", "Trinity Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "Air China",
+      "China Eastern Airlines",
+      "Juneyao Air",
+      "Shanghai Airlines",
+      "Singapore Airlines",
+      "Spring Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenyang-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenzhen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Southern Airlines", "Shenzhen Airlines", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sibu-malaysia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "siem-reap-cambodia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sunshine-coast-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Jetstar"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "surabaya-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sydney-australia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["British Airways", "Qantas", "Scoot", "Singapore Airlines", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "symkent-kazakhstan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["SCAT Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taipei-taiwan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Airlines", "EVA Air", "Scoot", "Singapore Airlines", "Starlux Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taiyuan-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tanjung-pandan-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "thiruvananthapuram-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tianjin-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tiruchirappalli-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air India Express", "IndiGo", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "All Nippon Airways",
+      "Japan Airlines",
+      "Scoot",
+      "Singapore Airlines",
+      "Zipair Tokyo"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ulaanbaatar-mongolia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["MIAT Mongolian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vancouver-canada",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Air Canada"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vientiane-laos",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vijayawada-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "visakhapatnam-india",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wenzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Loong Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wuhan-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wuxi-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Juneyao Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "xi-an-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["China Eastern Airlines", "Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "xiamen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines", "XiamenAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yangon-myanmar",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": [
+      "Myanmar Airways International",
+      "Myanmar National Airlines",
+      "Singapore Airlines"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yichang-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yinchuan-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["9 Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yogyakarta-indonesia",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zhangjiajie-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Loong Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zhengzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Scoot"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["SIN"],
+    "airlines": ["Singapore Airlines", "Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]

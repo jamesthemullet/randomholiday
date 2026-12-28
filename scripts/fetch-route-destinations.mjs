@@ -13,13 +13,18 @@
 // Routes come from each airport's "Airlines and destinations" table on English Wikipedia
 // (CC BY-SA); country, coordinates and currency come from Wikidata (CC0).
 //
-// Usage: yarn data:routes <city-id>
+// A one-stop hub (HUB_CITIES) can be run the same way as a departure city, e.g.
+// `yarn data:routes doha`, to get everywhere that hub flies to directly. Several ids can be
+// given at once, which is much quicker than separate runs because lookups are shared.
+//
+// Usage: yarn data:routes <city-id> [<city-id>...]
 
 /* eslint-disable no-console -- a CLI script that reports its progress */
 
 import { readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
-import { pickBestHub } from './connecting-hub-matching.mjs'
+import { calculateDistance, pickBestHub } from './connecting-hub-matching.mjs'
+import { parseAirportRoutes } from './parse-airport-routes.mjs'
 
 const FACTS_OUTPUT = fileURLToPath(new URL('../lib/data/destination-facts.json', import.meta.url))
 const HUBS_INPUT = fileURLToPath(new URL('../lib/data/hubs.json', import.meta.url))
@@ -69,15 +74,44 @@ const HUB_AIRPORTS = {
   HND: 'Haneda Airport',
 }
 
-const cityId = process.argv[2]
-const airportsForCity = CITY_AIRPORTS[cityId]
-if (!airportsForCity) {
+// Each hub's id for `yarn data:routes <id>`, which writes lib/data/routes/<id>.json.
+const HUB_CITIES = {
+  doha: 'DOH',
+  dubai: 'DXB',
+  istanbul: 'IST',
+  bangkok: 'BKK',
+  singapore: 'SIN',
+  delhi: 'DEL',
+  'addis-ababa': 'ADD',
+  nairobi: 'NBO',
+  johannesburg: 'JNB',
+  madrid: 'MAD',
+  lisbon: 'LIS',
+  bogota: 'BOG',
+  lima: 'LIM',
+  'mexico-city': 'MEX',
+  miami: 'MIA',
+  'new-york': 'JFK',
+  'los-angeles': 'LAX',
+  tokyo: 'HND',
+}
+
+const AIRPORTS_BY_ID = {
+  ...CITY_AIRPORTS,
+  ...Object.fromEntries(
+    Object.entries(HUB_CITIES).map(([id, code]) => [id, { [code]: HUB_AIRPORTS[code] }])
+  ),
+}
+
+const cityIds = process.argv.slice(2)
+const unknownIds = cityIds.filter((id) => !Object.hasOwn(AIRPORTS_BY_ID, id))
+if (!cityIds.length || unknownIds.length) {
+  if (unknownIds.length) console.error(`Unknown city id: ${unknownIds.join(', ')}`)
   console.error(
-    `Usage: yarn data:routes <city-id>\nKnown city ids: ${Object.keys(CITY_AIRPORTS).join(', ')}`
+    `Usage: yarn data:routes <city-id> [<city-id>...]\nKnown city ids: ${Object.keys(AIRPORTS_BY_ID).join(', ')}`
   )
   process.exit(1)
 }
-const ROUTES_OUTPUT = fileURLToPath(new URL(`../lib/data/routes/${cityId}.json`, import.meta.url))
 
 // The app groups these countries as "Middle East" rather than by Wikidata's continent.
 const MIDDLE_EAST = new Set([
@@ -137,100 +171,6 @@ function chunk(items, size) {
   return out
 }
 
-function stripRefsAndComments(text) {
-  return text
-    .replace(/<ref[^>/]*\/>/g, '')
-    .replace(/<ref[^>]*>[\s\S]*?<\/ref>/g, '')
-    .replace(/<!--[\s\S]*?-->/g, '')
-}
-
-/** Returns the bodies of every {{name ...}} template, honouring nested braces. */
-function findTemplates(text, name) {
-  const bodies = []
-  let start = text.indexOf(`{{${name}`)
-  while (start >= 0) {
-    let depth = 0
-    let i = start
-    while (i < text.length) {
-      if (text.startsWith('{{', i)) {
-        depth++
-        i += 2
-      } else if (text.startsWith('}}', i)) {
-        depth--
-        i += 2
-        if (depth === 0) break
-      } else {
-        i++
-      }
-    }
-    bodies.push(text.slice(start + 2 + name.length, i - 2))
-    start = text.indexOf(`{{${name}`, i)
-  }
-  return bodies
-}
-
-/** Splits template parameters on top-level pipes (not those inside links or nested templates). */
-function splitTopLevel(text) {
-  const parts = []
-  let depth = 0
-  let current = ''
-  for (let i = 0; i < text.length; i++) {
-    const two = text.slice(i, i + 2)
-    if (two === '{{' || two === '[[') {
-      depth++
-      current += two
-      i++
-    } else if (two === '}}' || two === ']]') {
-      depth--
-      current += two
-      i++
-    } else if (text[i] === '|' && depth === 0) {
-      parts.push(current)
-      current = ''
-    } else {
-      current += text[i]
-    }
-  }
-  parts.push(current)
-  return parts.map((part) => part.trim()).filter(Boolean)
-}
-
-const LINK = /\[\[([^\]|]+)\|?([^\]]*)\]\]/g
-
-/** Returns route entries for one airport: { name, article, airline, seasonal } per destination link. */
-function parseAirportRoutes(wikitext) {
-  const start = wikitext.indexOf('Airlines and destinations==')
-  if (start < 0) throw new Error('No "Airlines and destinations" section')
-  const cargo = wikitext.indexOf('\n===Cargo', start)
-  const section = stripRefsAndComments(wikitext.slice(start, cargo > 0 ? cargo : undefined))
-
-  const routes = []
-  for (const body of findTemplates(section, 'Airport destination list')) {
-    // Named parameters (e.g. 3rdcoltitle=) aren't airline/destination cells.
-    const cells = splitTopLevel(body).filter((cell) => !/^[\w ]+=/.test(cell))
-    for (let i = 0; i + 1 < cells.length; i += 2) {
-      const airline = [...cells[i].matchAll(LINK)].map((m) => m[2] || m[1])[0] ?? cells[i]
-      // Bold labels split the cell into regular, "Seasonal:" and "Charter:" groups.
-      const segments = cells[i + 1].split(/'''\s*([^']+?)\s*:?\s*'''/)
-      const groups = [['regular', segments[0]]]
-      for (let s = 1; s + 1 < segments.length; s += 2) groups.push([segments[s], segments[s + 1]])
-      for (const [label, text] of groups) {
-        const kind = label.toLowerCase()
-        if (kind.includes('charter')) continue
-        for (const match of text.matchAll(LINK)) {
-          routes.push({
-            name: (match[2] || match[1]).trim(),
-            article: match[1].trim(),
-            airline: airline.trim(),
-            seasonal: kind !== 'regular',
-          })
-        }
-      }
-    }
-  }
-  return routes
-}
-
 function slugify(text) {
   return text
     .normalize('NFD')
@@ -258,17 +198,30 @@ function isoCode(country) {
     .value
 }
 
-async function getEntities(ids) {
-  const entities = {}
-  // Country entities are very large, so batches stay small to keep responses manageable.
-  for (const batch of chunk([...new Set(ids)], 10)) {
+// The only claims this script reads: country, coordinates, ISO code, continent, currency, and
+// currency code. Everything else is dropped so the cache below stays small.
+const USED_CLAIMS = ['P17', 'P625', 'P297', 'P30', 'P38', 'P498']
+const entityCache = new Map()
+
+/** Country entities are very large, so batches default to a small size; airports can use more. */
+async function getEntities(ids, batchSize = 10) {
+  const wanted = [...new Set(ids)]
+  for (const batch of chunk(
+    wanted.filter((id) => !entityCache.has(id)),
+    batchSize
+  )) {
     const data = await getJson(
       `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${batch.join('|')}&props=claims|labels&languages=en&format=json`
     )
     if (data.error) throw new Error(`Wikidata: ${data.error.info}`)
-    Object.assign(entities, data.entities)
+    for (const [id, entity] of Object.entries(data.entities)) {
+      const claims = Object.fromEntries(USED_CLAIMS.map((p) => [p, entity.claims?.[p] ?? []]))
+      entityCache.set(id, { labels: entity.labels, claims })
+    }
   }
-  return entities
+  return Object.fromEntries(
+    wanted.filter((id) => entityCache.has(id)).map((id) => [id, entityCache.get(id)])
+  )
 }
 
 /** Resolves a batch of Wikipedia article titles to their Wikidata item (QID), following
@@ -326,7 +279,7 @@ async function resolvePlaceFacts(article) {
   return {
     qid,
     countryCode,
-    country: country.labels.en.value,
+    country: (await loadCountryNames()).get(countryCode) ?? country.labels.en.value,
     coordinates: {
       lat: Math.round(coords.latitude * 1e4) / 1e4,
       lng: Math.round(coords.longitude * 1e4) / 1e4,
@@ -370,7 +323,34 @@ async function fetchHubDestinationIndex() {
   return index
 }
 
-async function main() {
+async function loadExistingFacts() {
+  try {
+    return JSON.parse(await readFile(FACTS_OUTPUT, 'utf8'))
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error
+    return []
+  }
+}
+
+/**
+ * Country names already in use, by ISO code. Ids are built from the country name, so when
+ * Wikidata renames one ("Ireland" → "Republic of Ireland") keeping ours avoids a duplicate Dublin.
+ */
+async function loadCountryNames() {
+  return new Map((await loadExistingFacts()).map((f) => [f.countryCode, f.country]))
+}
+
+// Two entries this close in the same country are the same airport.
+const SAME_AIRPORT_KM = 2
+
+async function buildRoutes(cityId) {
+  const airportsForCity = AIRPORTS_BY_ID[cityId]
+  const isHub = Object.hasOwn(HUB_CITIES, cityId)
+  const ROUTES_OUTPUT = fileURLToPath(new URL(`../lib/data/routes/${cityId}.json`, import.meta.url))
+
+  const countryNames = await loadCountryNames()
+  const knownFacts = await loadExistingFacts()
+
   // 1. Every route from every one of the city's airports, keyed by the destination's article.
   const byArticle = new Map()
   for (const [code, page] of Object.entries(airportsForCity)) {
@@ -378,6 +358,7 @@ async function main() {
       `https://en.wikipedia.org/w/api.php?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json&redirects=1`
     )
     const routes = parseAirportRoutes(data.parse.wikitext['*'])
+    if (!routes.length) throw new Error(`No destinations found on "${page}"`)
     console.log(`${code}: ${new Set(routes.map((r) => r.name)).size} destinations`)
     for (const route of routes) {
       const entry = byArticle.get(route.article) ?? {
@@ -399,7 +380,7 @@ async function main() {
   const qidByArticle = await resolveQids(articles)
 
   // 3. Airport → country + coordinates; country → ISO code, continent, currency.
-  const airports = await getEntities([...qidByArticle.values()])
+  const airports = await getEntities([...qidByArticle.values()], 50)
   const airportCountryIds = (airport) => claimIds(airport, 'P17').map((v) => v.id)
   const countries = await getEntities(Object.values(airports).flatMap(airportCountryIds))
   const currencyIds = Object.values(countries).flatMap((c) =>
@@ -440,8 +421,18 @@ async function main() {
       ((currencyId && claimIds(currencies[currencyId] ?? {}, 'P498')[0]) || null)
     const shortName = entry.name.split('–')[0].trim()
     const name = NAME_OVERRIDES[shortName] ?? shortName
-    const countryName = country.labels.en.value
-    const id = `${slugify(name)}-${slugify(countryName)}`
+    const countryName = countryNames.get(countryCode) ?? country.labels.en.value
+    // Airport pages spell cities differently ("Marrakech", "Marrakesh"), so a hub's destination
+    // takes the id of the one we already have at the same airport.
+    const airportCoordinates = { lat: coords.latitude, lng: coords.longitude }
+    const known =
+      isHub &&
+      knownFacts.find(
+        (f) =>
+          f.countryCode === countryCode &&
+          calculateDistance(f.coordinates, airportCoordinates) < SAME_AIRPORT_KM
+      )
+    const id = known ? known.id : `${slugify(name)}-${slugify(countryName)}`
 
     const existing = destinations.get(id)
     if (existing) {
@@ -579,14 +570,12 @@ async function main() {
 
   // Facts are shared across cities, so merge into whatever's already on disk rather than
   // overwriting destinations another city's run resolved.
-  let existingFacts = []
-  try {
-    existingFacts = JSON.parse(await readFile(FACTS_OUTPUT, 'utf8'))
-  } catch (error) {
-    if (error.code !== 'ENOENT') throw error
-  }
+  const existingFacts = await loadExistingFacts()
   const factsById = new Map(existingFacts.map((f) => [f.id, f]))
   for (const d of resolved) {
+    // A hub only adds places: it may use a different airport for a city we already have (JFK
+    // rather than Newark), which would move that city's coordinates.
+    if (isHub && factsById.has(d.id)) continue
     factsById.set(d.id, {
       id: d.id,
       name: d.name,
@@ -618,7 +607,12 @@ async function main() {
   if (noCurrency.length) console.log(`No currency: ${noCurrency.join(', ')}`)
 }
 
-main().catch((error) => {
-  console.error(error)
-  process.exit(1)
-})
+// One at a time: runs share the facts file, and Wikimedia rate-limits bursts.
+for (const cityId of cityIds) {
+  try {
+    await buildRoutes(cityId)
+  } catch (error) {
+    console.error(`${cityId}: failed, nothing written`, error)
+    process.exitCode = 1
+  }
+}

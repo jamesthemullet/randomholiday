@@ -1,0 +1,2089 @@
+[
+  {
+    "id": "abha-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "abidjan-ivory-coast",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "accra-ghana",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "addis-ababa-ethiopia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Ethiopian Airlines", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "adelaide-australia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ahmedabad-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "al-ula-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "alexandria-egypt",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "algiers-algeria",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air Algérie", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "almaty-kazakhstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air Astana", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amman-jordan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Jordan Aviation", "Royal Jordanian"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amritsar-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "KLM", "Transavia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ankara-turkey",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["AJet", "Flydubai", "Pegasus Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antalya-turkey",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "SunExpress"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antananarivo-madagascar",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aqtau-kazakhstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["FlyArystan", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "aqtobe-kazakhstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["FlyArystan"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ashgabat-turkmenistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Turkmenistan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "asmara-eritrea",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "astana-kazakhstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air Astana", "FlyArystan", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "athens-greece",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Aegean Airlines", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "atyrau-kazakhstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air Astana", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "auckland-new-zealand",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "baghdad-iraq",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Fly Baghdad", "Flydubai", "Iraqi Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bahrain-bahrain",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Gulf Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "baku-azerbaijan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Azerbaijan Airlines", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bandar-abbas-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bandar-seri-begawan-brunei",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Royal Brunei Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bangkok-thailand",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "basel-mulhouse-france",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "basra-iraq",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Iraqi Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "batumi-georgia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "beijing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air China", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beirut-lebanon",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Middle East Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belgrade-serbia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bengaluru-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "benghazi-libya",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Berniq Airways", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bergamo-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "berlin-germany",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Condor", "Eurowings"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bhubaneswar-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "birmingham-united-kingdom",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bishkek-kyrgyzstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bodrum-turkey",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "bogota-colombia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bologna-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bosaso-somalia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Daallo Airlines", "Jubba Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boston-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brisbane-australia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "brussels-belgium",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bucharest-romania",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "budapest-hungary",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "buenos-aires-argentina",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bushehr-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cagliari-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Egyptair", "Emirates", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cape-town-south-africa",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "casablanca-morocco",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Royal Air Maroc"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "catania-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cebu-philippines",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chandigarh-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chattogram-bangladesh",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Biman Bangladesh Airlines", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chengdu-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Sichuan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chennai-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chicago-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chisinau-moldova",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["FlyOne", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "chongqing-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air China"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "christchurch-new-zealand",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "clark-philippines",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "colombo-sri-lanka",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "FitsAir", "Flydubai", "SriLankan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "conakry-guinea",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "corfu-greece",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "da-nang-vietnam",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dakar-senegal",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dallas-fort-worth-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "damascus-syria",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Fly Cham", "Flydubai", "Syrian Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dammam-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Flynas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dar-es-salaam-tanzania",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air Tanzania", "Emirates", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "delhi-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India", "Emirates", "Flydubai", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "denpasar-indonesia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dhaka-bangladesh",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Biman Bangladesh Airlines", "Emirates", "Flydubai", "US-Bangla Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "djibouti-djibouti",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dublin-ireland",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubrovnik-croatia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "durban-south-africa",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dushanbe-tajikistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Somon Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dusseldorf-germany",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "edinburgh-united-kingdom",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "el-alamein-egypt",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "entebbe-uganda",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Uganda Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "erbil-iraq",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Iraqi Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "faisalabad-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Pakistan International Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fergana-uzbekistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Uzbekistan Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "garowe-somalia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Daallo Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gassim-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "geneva-switzerland",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "giza-egypt",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "glasgow-united-kingdom",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "goa-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "grozny-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Southern Airlines", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "guwahati-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ha-il-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "haikou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Hainan Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hamburg-germany",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hangzhou-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air China", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hanoi-vietnam",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "harare-zimbabwe",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hargeisa-somalia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Daallo Airlines", "Flydubai", "Jubba Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "helsinki-finland",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ho-chi-minh-city-vietnam",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hofuf-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hong-kong-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Cathay Pacific", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "houston-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "hyderabad-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "iasi-romania",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "isfahan-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "islamabad-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": [
+      "AirSial",
+      "Airblue",
+      "Emirates",
+      "Flydubai",
+      "Pakistan International Airlines",
+      "SereneAir"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["AJet", "Emirates", "Flydubai", "Pegasus Airlines", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "izmir-turkey",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["SunExpress"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "jaipur-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jakarta-indonesia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jeddah-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Flynas", "Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "jizan-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "johannesburg-south-africa",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "juba-south-sudan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kabul-afghanistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Ariana Afghan Airlines", "Flydubai", "Kam Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kannur-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "karachi-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Airblue", "Emirates", "Flydubai", "Pakistan International Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kathmandu-nepal",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Himalayan Airlines", "Nepal Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kazan-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "kerman-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "khost-afghanistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Kam Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "khujand-tajikistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Somon Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kigali-rwanda",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["RwandAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kilimanjaro-tanzania",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kish-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kochi-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "Emirates", "Flydubai", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kolkata-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kozhikode-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "Flydubai", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "krabi-thailand",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "krakow-poland",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "krasnodar-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Aeroflot", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuala-lumpur-malaysia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Batik Air Malaysia", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kunming-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kutaisi-georgia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "kuwait-city-kuwait",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Jazeera Airways", "Kuwait Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lagos-nigeria",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lahore-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": [
+      "AirSial",
+      "Airblue",
+      "Emirates",
+      "Fly Jinnah",
+      "Flydubai",
+      "Pakistan International Airlines",
+      "SereneAir"
+    ],
+    "seasonalOnly": false
+  },
+  {
+    "id": "langkawi-malaysia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lar-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "larnaca-cyprus",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Cyprus Airways", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lisbon-portugal",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ljubljana-slovenia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "london-united-kingdom",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["British Airways", "Emirates", "Royal Brunei Airlines", "Virgin Atlantic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "los-angeles-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "luanda-angola",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lucknow-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "lusaka-zambia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "luxembourg-luxembourg",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Luxair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "lyon-france",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madurai-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mahe-seychelles",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "makhachkala-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "male-maldives",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malta-malta",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manchester-united-kingdom",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mangaluru-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "manila-philippines",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Cebu Pacific", "Emirates", "Philippine Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mashhad-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mauritius-mauritius",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "medina-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Flynas"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "melbourne-australia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mexico-city-mexico",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "miami-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mineralnye-vody-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "minsk-belarus",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Belavia", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mogadishu-somalia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Daallo Airlines", "Jubba Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mombasa-kenya",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montreal-canada",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "moscow-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Aeroflot", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "multan-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Airblue", "Flydubai", "Pakistan International Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mumbai-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India", "Emirates", "Flydubai", "IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "muscat-oman",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Oman Air", "SalamAir"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mykonos-greece",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "nairobi-kenya",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Kenya Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "najaf-iraq",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Iraqi Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "najran-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "namangan-uzbekistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "naples-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "neom-bay-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "new-york-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newark-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "United Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "newcastle-upon-tyne-united-kingdom",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "nice-france",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "novosibirsk-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "S7 Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "olbia-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "oral-kazakhstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["FlyArystan"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "orlando-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "osaka-japan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "oslo-norway",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air France", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paro-bhutan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Drukair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pattaya-thailand",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "penang-malaysia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "perm-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "perth-australia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "peshawar-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Pakistan International Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phnom-penh-cambodia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "phuket-thailand",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pisa-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pokhara-nepal",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "poznan-poland",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "prague-czech-republic",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Smartwings"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "pune-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["IndiGo", "SpiceJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "qaisumah-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "qeshm-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "qingdao-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "quetta-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "red-sea-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riga-latvia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "airBaltic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rio-de-janeiro-brazil",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "riyadh-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flyadeal", "Flydubai", "Flynas", "Riyadh Air", "Saudia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "ITA Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "saint-petersburg-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Aeroflot", "Emirates", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "salalah-oman",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "salzburg-austria",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "samara-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "samarqand-uzbekistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Centrum Air", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "san-francisco-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "santorini-greece",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "sao-paulo-brazil",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sarajevo-bosnia-and-herzegovina",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seattle-tacoma-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "seoul-south-korea",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shanghai-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Eastern Airlines", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenyang-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shenzhen-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Southern Airlines", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shiraz-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sialkot-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "Pakistan International Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "siddharthanagar-nepal",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "siem-reap-cambodia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "singapore-singapore",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Singapore Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "skardu-pakistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Pakistan International Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "skopje-north-macedonia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sochi-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sofia-bulgaria",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sohar-oman",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "stockholm-sweden",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "stuttgart-germany",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Condor", "Eurowings"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sulaymaniah-iraq",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "surat-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "IndiGo"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sydney-australia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sylhet-bangladesh",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Biman Bangladesh Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "symkent-kazakhstan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["FlyArystan", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tabriz-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tabuk-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taif-saudi-arabia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "taipei-taiwan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tashkent-uzbekistan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Centrum Air", "Flydubai", "Uzbekistan Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tbilisi-georgia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tehran-iran",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tel-aviv-israel",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["El Al", "Flydubai", "Israir Airlines", "arkia"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "thiruvananthapuram-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tirana-albania",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tiruchirappalli-india",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air India Express"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tivat-montenegro",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tokyo-japan",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air Canada", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "trabzon-turkey",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tripoli-libya",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Fly Oya"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tunis-tunisia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tyumen-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ufa-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "urumqi-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "venice-italy",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Austrian Airlines", "Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vilnius-lithuania",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "airBaltic"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "volgograd-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Flydubai", "LOT Polish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "washington-united-states",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wuhan-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Southern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "xi-an-people-s-republic-of-china",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["China Eastern Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yangon-myanmar",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai", "Myanmar Airways International"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yekaterinburg-russia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "yerevan-armenia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["FlyOne", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zagreb-croatia",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zanzibar-tanzania",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Air Tanzania", "Flydubai"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["DXB"],
+    "airlines": ["Emirates", "Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]
