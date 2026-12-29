@@ -201,6 +201,35 @@ Let a user save a result to come back to later — the first feature that needs 
       reading `lib/savedTrips.ts`'s `localStorage` list client-side with View/Remove actions per
       trip, linked from the Header nav; tested in `tests/app/SavedTripsClient.test.tsx`.)
 
+The steps above keep trips on one device, and only for Pro users, which nobody can be yet. The
+steps below open saving to everyone and move it to a real database.
+
+**Decided (#300):** Cloudflare D1 for storage, because the app already runs on Cloudflare
+Workers, and Better Auth with Google sign-in, storing users in the same D1 database. Everyone can
+save 5 trips for free; Pro makes it unlimited. Email magic links can come later, as they need an
+email provider.
+
+**Blocked on #348:** "D1 setup" needs the database IDs from that issue, and every step after it
+needs D1. Until they are posted there, skip to the next feature.
+
+- [ ] **5 free saves.** Let free users save up to 5 trips with the existing `lib/savedTrips.ts`,
+      and show `UpgradePrompt` only when they try to save a sixth. Change the `save-trip` label in
+      `lib/proTier.ts` and any matching `/pricing` copy to "Unlimited saved trips". Not blocked.
+- [ ] **D1 setup.** Add the D1 binding to `wrangler.jsonc`, with the separate preview database
+      under `previews`, plus a migrations folder and a typed `lib/db.ts`. No user-facing change.
+- [ ] **Accounts.** Add Better Auth with its D1 tables, Google sign-in and sign-out, and a header
+      button. The site must keep working signed out, and when the auth secrets are missing.
+- [ ] **Saved trips in D1.** Add a `saved_trips` table (user id, destination id, encoded result,
+      saved date) and an API to list, save and remove trips. Users can only reach their own trips,
+      and the 5-trip limit is enforced on the server.
+- [ ] **Use D1 when signed in.** `TripActions` and `/saved-trips` use the API for signed-in users
+      and stay on `localStorage` for signed-out ones. On first sign-in, copy the device's trips to
+      the account without duplicates.
+- [ ] **Account deletion and privacy notice.** Let users delete their account and its trips, and
+      add a page saying what is stored and why. Ship this before announcing accounts.
+- [ ] **Pro status.** Link checkout to the signed-in user, have the Stripe webhook store their
+      status in D1, and pass it to the components that take `status`. Needs the keys in #108.
+
 ### 8. More departure cities — _Acquisition_
 
 Only London can be chosen today. It's the only city in `SUPPORTED_DEPARTURE_CITY_IDS`
@@ -373,15 +402,16 @@ They'll need a two-leg search, so the script reports them as unreachable rather 
 
 | Investment                                      | Unlocks                                                                       |
 | :---------------------------------------------- | :---------------------------------------------------------------------------- |
-| **Persistence layer** (Saved Trips step 1)      | Saved Trips, and any future accounts/history feature.                         |
+| **D1 + accounts** (feature 6)                   | Saved Trips, and any future accounts/history feature.                         |
 | **Destination pages** (feature 3)               | SEO acquisition and a linkable target for Shareable Result.                   |
 | **Engine diagnostics test** (feature 5 step 1)  | A before/after measure for every change to filtering, scoring or sampling.    |
 | **Per-city route script** (feature 8 step 1)    | Every departure city after London, one `yarn data:routes <city-id>` each.     |
-| **Pro status** (Stripe webhook → stored status) | Any Pro gate actually unlocking after checkout; needs the persistence layer.  |
+| **Pro status** (Stripe webhook → stored status) | Any Pro gate actually unlocking after checkout; feature 6's last step.        |
 | **Advisory sync** (feature 9 step 5)            | Exclusions that track FCDO advice without hand-editing; reviewed via PRs.     |
 | **Multi-leg routes** (feature 10 step 1)        | One-stop destinations, and a fairer "reachable" rule for smaller UK airports. |
 
 ---
 
 _RandomHoliday — product roadmap, 2 September 2026 (feature 5 added 17 October 2026, feature 8
-added 18 October 2026, feature 9 added 6 November 2026, feature 10 added 16 November 2026)_
+added 18 October 2026, feature 9 added 6 November 2026, feature 10 added 16 November 2026,
+feature 6 extended with D1 and accounts 29 December 2026)_
