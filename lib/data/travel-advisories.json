@@ -1,10 +1,19 @@
 {
+  "Afghanistan": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "afghanistan",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
   "Albania": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "albania",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Algeria": {
     "status": "warn",
@@ -13,21 +22,30 @@
     ],
     "countrySlug": "algeria",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Angola": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "angola",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Antigua and Barbuda": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "antigua-and-barbuda",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Argentina": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "argentina",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Armenia": {
     "status": "warn",
@@ -36,21 +54,28 @@
     ],
     "countrySlug": "armenia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Aruba": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "aruba",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Australia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "australia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Austria": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "austria",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Azerbaijan": {
     "status": "warn",
@@ -60,14 +85,14 @@
     ],
     "countrySlug": "azerbaijan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Bahrain": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "bahrain",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Bangladesh": {
     "status": "warn",
@@ -76,28 +101,77 @@
     ],
     "countrySlug": "bangladesh",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Barbados": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "barbados",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Belarus": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "belarus",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Belgium": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "belgium",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Belize": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "belize",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Benin": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "benin",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Bhutan": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "bhutan",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Bolivia": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "bolivia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Bosnia and Herzegovina": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "bosnia-and-herzegovina",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Botswana": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "botswana",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Brazil": {
     "status": "warn",
@@ -106,42 +180,105 @@
     ],
     "countrySlug": "brazil",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Brunei": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "brunei",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Bulgaria": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "bulgaria",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Burkina Faso": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "burkina-faso",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Burundi": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "burundi",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Cambodia": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "cambodia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Cameroon": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "cameroon",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Canada": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "canada",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Cape Verde": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "cape-verde",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Cayman Islands": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "cayman-islands",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Central African Republic": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "central-african-republic",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Chad": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "chad",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Chile": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "chile",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Colombia": {
     "status": "warn",
@@ -151,49 +288,107 @@
     ],
     "countrySlug": "colombia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Comoros": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "comoros",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Costa Rica": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "costa-rica",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Croatia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "croatia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Cuba": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "cuba",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Curaçao": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "curacao",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Cyprus": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "cyprus",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Czech Republic": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "czechia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Democratic Republic of the Congo": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "democratic-republic-of-the-congo",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Denmark": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "denmark",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Djibouti": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "djibouti",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Dominica": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "dominica",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Dominican Republic": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "dominican-republic",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Ecuador": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "ecuador",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Egypt": {
     "status": "warn",
@@ -203,14 +398,45 @@
     ],
     "countrySlug": "egypt",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "El Salvador": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "el-salvador",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Equatorial Guinea": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "equatorial-guinea",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Eritrea": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "eritrea",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Estonia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "estonia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Eswatini": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "eswatini",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Ethiopia": {
     "status": "warn",
@@ -220,21 +446,35 @@
     ],
     "countrySlug": "ethiopia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Fiji": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "fiji",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Finland": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "finland",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "France": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "france",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Gabon": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "gabon",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Georgia": {
     "status": "warn",
@@ -243,14 +483,14 @@
     ],
     "countrySlug": "georgia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Germany": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "germany",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Ghana": {
     "status": "warn",
@@ -259,42 +499,81 @@
     ],
     "countrySlug": "ghana",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Greece": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "greece",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Grenada": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "grenada",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Guatemala": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "guatemala",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Guinea": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "guinea",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Guinea-Bissau": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "guinea-bissau",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Guyana": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "guyana",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Haiti": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "haiti",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Honduras": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "honduras",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Hungary": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "hungary",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Iceland": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "iceland",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "India": {
     "status": "warn",
@@ -303,7 +582,23 @@
     ],
     "countrySlug": "india",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Indonesia": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "indonesia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Iran": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "iran",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Iraq": {
     "status": "warn",
@@ -313,14 +608,14 @@
     ],
     "countrySlug": "iraq",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Ireland": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "ireland",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Israel": {
     "status": "warn",
@@ -330,28 +625,28 @@
     ],
     "countrySlug": "israel",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Italy": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "italy",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Jamaica": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "jamaica",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Japan": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "japan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Jordan": {
     "status": "warn",
@@ -360,14 +655,14 @@
     ],
     "countrySlug": "jordan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Kazakhstan": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "kazakhstan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Kenya": {
     "status": "warn",
@@ -377,28 +672,44 @@
     ],
     "countrySlug": "kenya",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Kosovo": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "kosovo",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Kuwait": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "kuwait",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Kyrgyzstan": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "kyrgyzstan",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Laos": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "laos",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Latvia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "latvia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Lebanon": {
     "status": "warn",
@@ -408,21 +719,59 @@
     ],
     "countrySlug": "lebanon",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Lesotho": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "lesotho",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Liberia": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "liberia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Libya": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "libya",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Lithuania": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "lithuania",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Luxembourg": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "luxembourg",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Madagascar": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "madagascar",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Malawi": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "malawi",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Malaysia": {
     "status": "warn",
@@ -431,28 +780,46 @@
     ],
     "countrySlug": "malaysia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Maldives": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "maldives",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Mali": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "mali",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Malta": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "malta",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Mauritania": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "mauritania",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Mauritius": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "mauritius",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Mexico": {
     "status": "warn",
@@ -461,7 +828,7 @@
     ],
     "countrySlug": "mexico",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Moldova": {
     "status": "warn",
@@ -470,28 +837,92 @@
     ],
     "countrySlug": "moldova",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Mongolia": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "mongolia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Montenegro": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "montenegro",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Morocco": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "morocco",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Mozambique": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "mozambique",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Myanmar": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "myanmar",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Namibia": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "namibia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Nepal": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "nepal",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Netherlands": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "netherlands",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "New Zealand": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "new-zealand",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Nicaragua": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "nicaragua",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Niger": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "niger",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Nigeria": {
     "status": "warn",
@@ -501,28 +932,28 @@
     ],
     "countrySlug": "nigeria",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "North Macedonia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "north-macedonia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Norway": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "norway",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Oman": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "oman",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Pakistan": {
     "status": "warn",
@@ -532,42 +963,92 @@
     ],
     "countrySlug": "pakistan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Panama": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "panama",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Papua New Guinea": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "papua-new-guinea",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Paraguay": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "paraguay",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "People's Republic of China": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "china",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Peru": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "peru",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Philippines": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "philippines",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Poland": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "poland",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Portugal": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "portugal",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Qatar": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "qatar",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Romania": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "romania",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Russia": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "russia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Rwanda": {
     "status": "warn",
@@ -576,28 +1057,35 @@
     ],
     "countrySlug": "rwanda",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Saint Kitts and Nevis": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "st-kitts-and-nevis",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Saint Lucia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "st-lucia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Saint Vincent and the Grenadines": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "st-vincent-and-the-grenadines",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "São Tomé and Príncipe": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "sao-tome-and-principe",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Saudi Arabia": {
     "status": "warn",
@@ -607,98 +1095,162 @@
     ],
     "countrySlug": "saudi-arabia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Senegal": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "senegal",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Serbia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "serbia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Seychelles": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "seychelles",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Sierra Leone": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "sierra-leone",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Singapore": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "singapore",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Sint Maarten": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "sint-maarten",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Slovakia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "slovakia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Slovenia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "slovenia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Somalia": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "somalia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "South Africa": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "south-africa",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "South Korea": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "south-korea",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "South Sudan": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "south-sudan",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Spain": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "spain",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Sri Lanka": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "sri-lanka",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Sudan": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "sudan",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Suriname": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "suriname",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Sweden": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "sweden",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Switzerland": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "switzerland",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Syria": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "syria",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Taiwan": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "taiwan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Tajikistan": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "tajikistan",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Tanzania": {
     "status": "warn",
@@ -707,7 +1259,7 @@
     ],
     "countrySlug": "tanzania",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Thailand": {
     "status": "warn",
@@ -716,28 +1268,45 @@
     ],
     "countrySlug": "thailand",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "The Bahamas": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "the-bahamas",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "The Gambia": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "the-gambia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Timor-Leste": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "timor-leste",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Togo": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "togo",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Trinidad and Tobago": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "trinidad-and-tobago",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Tunisia": {
     "status": "warn",
@@ -746,7 +1315,7 @@
     ],
     "countrySlug": "tunisia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Turkey": {
     "status": "warn",
@@ -755,55 +1324,97 @@
     ],
     "countrySlug": "turkey",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Turkmenistan": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "turkmenistan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "Uganda": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "uganda",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "United Arab Emirates": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "united-arab-emirates",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   },
   "United States": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "usa",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Uruguay": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "uruguay",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Uzbekistan": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "uzbekistan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Venezuela": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_parts"
+    ],
+    "countrySlug": "venezuela",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Vietnam": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "vietnam",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
+  },
+  "Western Sahara": {
+    "status": "warn",
+    "alertStatus": [
+      "avoid_all_travel_to_parts"
+    ],
+    "countrySlug": "western-sahara",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Yemen": {
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_travel_to_whole_country"
+    ],
+    "countrySlug": "yemen",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
+  },
+  "Zambia": {
+    "status": "ok",
+    "alertStatus": [],
+    "countrySlug": "zambia",
+    "source": "gov.uk",
+    "fetchedAt": "2026-12-29"
   },
   "Zimbabwe": {
     "status": "ok",
     "alertStatus": [],
     "countrySlug": "zimbabwe",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-28"
+    "fetchedAt": "2026-12-29"
   }
 }
