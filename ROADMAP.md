@@ -212,9 +212,15 @@ email provider.
 **Blocked on #348:** "D1 setup" needs the database IDs from that issue, and every step after it
 needs D1. Until they are posted there, skip to the next feature.
 
-- [ ] **5 free saves.** Let free users save up to 5 trips with the existing `lib/savedTrips.ts`,
+- [x] **5 free saves.** Let free users save up to 5 trips with the existing `lib/savedTrips.ts`,
       and show `UpgradePrompt` only when they try to save a sixth. Change the `save-trip` label in
       `lib/proTier.ts` and any matching `/pricing` copy to "Unlimited saved trips". Not blocked.
+      (`FREE_SAVED_TRIPS_LIMIT` in `lib/savedTrips.ts`; `TripActions`'s `handleSave` now saves
+      directly for a free user under the limit and only shows `UpgradePrompt` at the limit;
+      `save-trip` label updated and a matching "Save up to 5 trips" bullet added to
+      `PricingPlans`'s free-plan copy. Tested in `tests/components/TripActions.test.tsx`,
+      `tests/lib/proTier.test.ts`, `tests/components/PricingPlans.test.tsx`,
+      `tests/components/UpgradePrompt.test.tsx`.)
 - [ ] **D1 setup.** Add the D1 binding to `wrangler.jsonc`, with the separate preview database
       under `previews`, plus a migrations folder and a typed `lib/db.ts`. No user-facing change.
 - [ ] **Accounts.** Add Better Auth with its D1 tables, Google sign-in and sign-out, and a header

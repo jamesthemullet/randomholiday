@@ -12,7 +12,11 @@ const PRO_FEATURES: ProFeature[] = [
   'priority-support',
 ]
 
-const FREE_FEATURES = ['Unlimited destination discovery', 'Shuffle to find your match']
+const FREE_FEATURES = [
+  'Unlimited destination discovery',
+  'Shuffle to find your match',
+  'Save up to 5 trips',
+]
 
 export interface PricingPlansProps {
   onUpgrade?: () => void

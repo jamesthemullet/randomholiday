@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { TripActions } from '@/components/TripActions'
-import { saveTrip } from '@/lib/savedTrips'
+import { FREE_SAVED_TRIPS_LIMIT, saveTrip } from '@/lib/savedTrips'
 import type { ShareableResult } from '@/lib/shareableResult'
 
 const push = vi.fn()
@@ -44,21 +44,51 @@ describe('TripActions', () => {
     expect(container.firstElementChild).toHaveClass('extra')
   })
 
-  it('shows a Pro upsell prompt when Save trip is clicked', async () => {
+  it('does nothing when a free user clicks Save trip without a result', async () => {
     const user = userEvent.setup()
     render(<TripActions destinationName="Bali, Indonesia" />)
 
+    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+
     expect(screen.queryByText(/RandomHoliday Pro/)).not.toBeInTheDocument()
+    expect(window.localStorage.getItem('randomholiday:saved-trips')).toBeNull()
+  })
+
+  it('lets a free user save a trip while under the free save limit', async () => {
+    const user = userEvent.setup()
+    render(<TripActions destinationName="Bali, Indonesia" result={result} />)
+
+    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+
+    expect(screen.queryByText(/RandomHoliday Pro/)).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Saved' })).toHaveAttribute('aria-pressed', 'true')
+    expect(await screen.findByText('Trip saved!')).toBeInTheDocument()
+  })
+
+  it('shows a Pro upsell prompt when a free user is at the free save limit', async () => {
+    const user = userEvent.setup()
+    for (let i = 0; i < FREE_SAVED_TRIPS_LIMIT; i++) {
+      saveTrip({ ...result, destinationId: `other-destination-${i}` })
+    }
+
+    render(<TripActions destinationName="Bali, Indonesia" result={result} />)
 
     await user.click(screen.getByRole('button', { name: 'Save trip' }))
 
     expect(screen.getByText(/RandomHoliday Pro/)).toBeInTheDocument()
     expect(screen.getByText('Pro')).toBeInTheDocument()
+    expect(
+      JSON.parse(window.localStorage.getItem('randomholiday:saved-trips') ?? '[]')
+    ).toHaveLength(FREE_SAVED_TRIPS_LIMIT)
   })
 
   it('navigates to the pricing page when the upsell prompt is upgraded', async () => {
     const user = userEvent.setup()
-    render(<TripActions destinationName="Bali, Indonesia" />)
+    for (let i = 0; i < FREE_SAVED_TRIPS_LIMIT; i++) {
+      saveTrip({ ...result, destinationId: `other-destination-${i}` })
+    }
+
+    render(<TripActions destinationName="Bali, Indonesia" result={result} />)
 
     await user.click(screen.getByRole('button', { name: 'Save trip' }))
     await user.click(screen.getByRole('button', { name: 'Upgrade to Pro' }))
@@ -66,14 +96,22 @@ describe('TripActions', () => {
     expect(push).toHaveBeenCalledWith('/pricing')
   })
 
-  it('still shows the Pro upsell when a result is provided but the user is free', async () => {
+  it('still lets a free user unsave an already-saved trip while at the free save limit', async () => {
     const user = userEvent.setup()
+    for (let i = 0; i < FREE_SAVED_TRIPS_LIMIT; i++) {
+      saveTrip({ ...result, destinationId: `other-destination-${i}` })
+    }
+    saveTrip(result)
+
     render(<TripActions destinationName="Bali, Indonesia" result={result} />)
 
-    await user.click(screen.getByRole('button', { name: 'Save trip' }))
+    await user.click(screen.getByRole('button', { name: 'Saved' }))
 
-    expect(screen.getByText(/RandomHoliday Pro/)).toBeInTheDocument()
-    expect(window.localStorage.getItem('randomholiday:saved-trips')).toBeNull()
+    expect(screen.queryByText(/RandomHoliday Pro/)).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Save trip' })).toHaveAttribute(
+      'aria-pressed',
+      'false'
+    )
   })
 
   it('saves the result when Save trip is clicked and the user is Pro', async () => {

@@ -4,7 +4,13 @@ import React, { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { UpgradePrompt } from '@/components/UpgradePrompt'
 import { isProUnlocked, type ProTierStatus } from '@/lib/proTier'
-import { isTripSaved, removeSavedTrip, saveTrip } from '@/lib/savedTrips'
+import {
+  FREE_SAVED_TRIPS_LIMIT,
+  isTripSaved,
+  listSavedTrips,
+  removeSavedTrip,
+  saveTrip,
+} from '@/lib/savedTrips'
 import { encodeShareableResult, type ShareableResult } from '@/lib/shareableResult'
 import styles from './TripActions.module.css'
 
@@ -29,34 +35,36 @@ export function TripActions({
   const router = useRouter()
   const [showUpsell, setShowUpsell] = useState(false)
   const [shareStatus, setShareStatus] = useState<string | null>(null)
-  const canSave = isProUnlocked(status) && result !== undefined
+  const canSave = result !== undefined
   // TripActions unmounts and remounts whenever the modal showing a different result opens, so a
   // lazy initial read is enough — no effect needed to keep it in sync with later prop changes.
-  const [saved, setSaved] = useState(
-    () => result !== undefined && isProUnlocked(status) && isTripSaved(result)
-  )
+  const [saved, setSaved] = useState(() => result !== undefined && isTripSaved(result))
   const [saveStatus, setSaveStatus] = useState<string | null>(null)
 
   const handleSave = () => {
-    if (!isProUnlocked(status)) {
-      setShowUpsell(true)
-      return
-    }
     if (!result) return
 
     if (saved) {
       removeSavedTrip(encodeShareableResult(result))
       setSaved(false)
       setSaveStatus('Trip removed from your saved trips.')
-    } else {
-      saveTrip(result)
-      setSaved(true)
-      setSaveStatus('Trip saved!')
+      return
     }
+
+    if (!isProUnlocked(status) && listSavedTrips().length >= FREE_SAVED_TRIPS_LIMIT) {
+      setShowUpsell(true)
+      return
+    }
+
+    saveTrip(result)
+    setSaved(true)
+    setSaveStatus('Trip saved!')
   }
 
   const handleShare = async () => {
-    const url = shareUrl ? new URL(shareUrl, window.location.origin).toString() : window.location.href
+    const url = shareUrl
+      ? new URL(shareUrl, window.location.origin).toString()
+      : window.location.href
     setShareStatus(null)
 
     if (typeof navigator.share === 'function') {

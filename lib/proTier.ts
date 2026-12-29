@@ -3,7 +3,7 @@ export type ProTierStatus = 'free' | 'pro'
 export type ProFeature = 'save-trip' | 'unlimited-shuffles' | 'ad-free' | 'priority-support'
 
 const PRO_FEATURE_LABELS: Record<ProFeature, string> = {
-  'save-trip': 'Save your favourite trips',
+  'save-trip': 'Unlimited saved trips',
   'unlimited-shuffles': 'Unlimited destination shuffles',
   'ad-free': 'Ad-free browsing',
   'priority-support': 'Priority support',

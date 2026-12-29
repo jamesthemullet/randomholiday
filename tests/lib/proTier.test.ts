@@ -13,7 +13,7 @@ describe('isProUnlocked', () => {
 
 describe('getProFeatureLabel', () => {
   it('returns a human-readable label for save-trip', () => {
-    expect(getProFeatureLabel('save-trip')).toBe('Save your favourite trips')
+    expect(getProFeatureLabel('save-trip')).toBe('Unlimited saved trips')
   })
 
   it('returns a human-readable label for unlimited-shuffles', () => {

@@ -525,8 +525,8 @@ describe('DestinationDetailModal', () => {
 
     await user.click(screen.getByRole('button', { name: 'Save trip' }))
 
-    // Free tier (the default with no pro status plumbed in yet) still shows the upsell rather
-    // than saving, but the result must reach TripActions without the modal crashing.
-    expect(screen.getByText(/RandomHoliday Pro/)).toBeInTheDocument()
+    // Free tier users can save up to the free limit, so the result must reach TripActions
+    // and save successfully without the modal crashing.
+    expect(await screen.findByText('Trip saved!')).toBeInTheDocument()
   })
 })

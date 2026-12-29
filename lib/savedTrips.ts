@@ -2,6 +2,9 @@ import { encodeShareableResult, type ShareableResult } from './shareableResult'
 
 const STORAGE_KEY = 'randomholiday:saved-trips'
 
+/** How many trips a free user may save before Pro's "Unlimited saved trips" gates further saves. */
+export const FREE_SAVED_TRIPS_LIMIT = 5
+
 export interface SavedTrip {
   /** Unique within storage; the trip's encoded query string, since that already identifies a unique destination + preferences combination. */
   id: string
