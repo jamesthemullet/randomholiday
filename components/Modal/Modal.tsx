@@ -41,10 +41,8 @@ export function Modal({
 
     const triggerElement = document.activeElement as HTMLElement | null
 
-    const focusable = Array.from(modal.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR))
-    const first = focusable[0]
-    const last = focusable[focusable.length - 1]
-    first?.focus()
+    const initialFocusable = modal.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR)[0]
+    initialFocusable?.focus()
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -52,6 +50,11 @@ export function Modal({
         return
       }
       if (e.key !== 'Tab') return
+
+      const focusable = Array.from(modal.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR))
+      const first = focusable[0]
+      const last = focusable[focusable.length - 1]
+      if (!first || !last) return
 
       if (e.shiftKey && document.activeElement === first) {
         e.preventDefault()
