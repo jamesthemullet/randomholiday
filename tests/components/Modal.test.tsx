@@ -188,6 +188,29 @@ describe('Modal', () => {
     expect(preventSpy).not.toHaveBeenCalled()
   })
 
+  it('includes an element added to the modal after it opens in the focus trap', () => {
+    function Harness() {
+      const [showExtra, setShowExtra] = useState(false)
+      return (
+        <Modal isOpen onClose={vi.fn()} title="Test">
+          <button onClick={() => setShowExtra(true)}>Reveal</button>
+          {showExtra && <button>Upsell</button>}
+        </Modal>
+      )
+    }
+
+    render(<Harness />)
+    const closeBtn = screen.getByRole('button', { name: 'Close dialog' })
+    fireEvent.click(screen.getByRole('button', { name: 'Reveal' }))
+    const upsellBtn = screen.getByRole('button', { name: 'Upsell' })
+
+    upsellBtn.focus()
+    expect(document.activeElement).toBe(upsellBtn)
+
+    fireEvent.keyDown(document, { key: 'Tab', shiftKey: false })
+    expect(document.activeElement).toBe(closeBtn)
+  })
+
   it('ignores non-Tab key in handler', () => {
     const onClose = vi.fn()
     render(
