@@ -1344,6 +1344,18 @@
     "currency": "GEL"
   },
   {
+    "id": "beauvais-france",
+    "name": "Beauvais",
+    "country": "France",
+    "countryCode": "FR",
+    "coordinates": {
+      "lat": 49.4544,
+      "lng": 2.1128
+    },
+    "continent": "Europe",
+    "currency": "EUR"
+  },
+  {
     "id": "beijing-people-s-republic-of-china",
     "name": "Beijing",
     "country": "People's Republic of China",
@@ -1846,6 +1858,18 @@
     },
     "continent": "Americas",
     "currency": "USD"
+  },
+  {
+    "id": "bournemouth-united-kingdom",
+    "name": "Bournemouth",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 50.78,
+      "lng": -1.8425
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "bozeman-united-states",
@@ -2563,6 +2587,18 @@
     "coordinates": {
       "lat": 35.5317,
       "lng": 24.1497
+    },
+    "continent": "Europe",
+    "currency": "EUR"
+  },
+  {
+    "id": "charleroi-belgium",
+    "name": "Charleroi",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "coordinates": {
+      "lat": 50.4592,
+      "lng": 4.4538
     },
     "continent": "Europe",
     "currency": "EUR"
@@ -4006,6 +4042,18 @@
     },
     "continent": "Americas",
     "currency": "USD"
+  },
+  {
+    "id": "exeter-united-kingdom",
+    "name": "Exeter",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 50.7344,
+      "lng": -3.4139
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "faisalabad-pakistan",
@@ -11436,6 +11484,18 @@
     "currency": "EUR"
   },
   {
+    "id": "rome-fiumicino-italy",
+    "name": "Rome-Fiumicino",
+    "country": "Italy",
+    "countryCode": "IT",
+    "coordinates": {
+      "lat": 41.7956,
+      "lng": 12.2499
+    },
+    "continent": "Europe",
+    "currency": "EUR"
+  },
+  {
     "id": "rome-italy",
     "name": "Rome",
     "country": "Italy",
@@ -12708,6 +12768,18 @@
     "currency": "GBP"
   },
   {
+    "id": "southampton-united-kingdom",
+    "name": "Southampton",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 50.9503,
+      "lng": -1.3567
+    },
+    "continent": "Europe",
+    "currency": "GBP"
+  },
+  {
     "id": "split-croatia",
     "name": "Split",
     "country": "Croatia",
@@ -12898,6 +12970,18 @@
     },
     "continent": "Europe",
     "currency": "SEK"
+  },
+  {
+    "id": "stornoway-united-kingdom",
+    "name": "Stornoway",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 58.2156,
+      "lng": -6.3311
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "strasbourg-france",
@@ -14460,6 +14544,18 @@
     "currency": "USD"
   },
   {
+    "id": "weeze-germany",
+    "name": "Weeze",
+    "country": "Germany",
+    "countryCode": "DE",
+    "coordinates": {
+      "lat": 51.6024,
+      "lng": 6.1422
+    },
+    "continent": "Europe",
+    "currency": "EUR"
+  },
+  {
     "id": "wenzhou-people-s-republic-of-china",
     "name": "Wenzhou",
     "country": "People's Republic of China",
@@ -14534,6 +14630,18 @@
   {
     "id": "wroc-aw-poland",
     "name": "Wrocław",
+    "country": "Poland",
+    "countryCode": "PL",
+    "coordinates": {
+      "lat": 51.1028,
+      "lng": 16.8858
+    },
+    "continent": "Europe",
+    "currency": "PLN"
+  },
+  {
+    "id": "wroclaw-poland",
+    "name": "Wroclaw",
     "country": "Poland",
     "countryCode": "PL",
     "coordinates": {

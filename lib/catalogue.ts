@@ -1,5 +1,6 @@
 import destinationFactsData from './data/destination-facts.json'
 import londonRoutesData from './data/routes/london.json'
+import edinburghRoutesData from './data/routes/edinburgh.json'
 import detailsData from './data/destination-details.json'
 import type { Destination } from './types'
 
@@ -64,6 +65,7 @@ const destinationDetails = detailsData as Record<string, Partial<DestinationDeta
  */
 const ROUTES_BY_ORIGIN_CITY: Record<string, GeneratedRoute[]> = {
   'london-uk': londonRoutesData as GeneratedRoute[],
+  'edinburgh-uk': edinburghRoutesData as GeneratedRoute[],
 }
 
 /**
