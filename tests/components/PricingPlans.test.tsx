@@ -24,9 +24,16 @@ describe('PricingPlans', () => {
     expect(screen.getByText('£4.99')).toBeInTheDocument()
   })
 
+  it('renders the free plan feature labels', () => {
+    render(<PricingPlans />)
+    expect(screen.getByText('Unlimited destination discovery')).toBeInTheDocument()
+    expect(screen.getByText('Shuffle to find your match')).toBeInTheDocument()
+    expect(screen.getByText('Save up to 5 trips')).toBeInTheDocument()
+  })
+
   it('renders all pro feature labels', () => {
     render(<PricingPlans />)
-    expect(screen.getByText('Save your favourite trips')).toBeInTheDocument()
+    expect(screen.getByText('Unlimited saved trips')).toBeInTheDocument()
     expect(screen.getByText('Unlimited destination shuffles')).toBeInTheDocument()
     expect(screen.getByText('Ad-free browsing')).toBeInTheDocument()
     expect(screen.getByText('Priority support')).toBeInTheDocument()

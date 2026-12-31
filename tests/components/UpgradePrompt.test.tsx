@@ -5,7 +5,7 @@ import { UpgradePrompt } from '@/components/UpgradePrompt'
 describe('UpgradePrompt', () => {
   it('renders the feature label', () => {
     render(<UpgradePrompt feature="save-trip" />)
-    expect(screen.getByText(/Save your favourite trips/)).toBeInTheDocument()
+    expect(screen.getByText(/Unlimited saved trips/)).toBeInTheDocument()
   })
 
   it('renders a Pro badge', () => {
