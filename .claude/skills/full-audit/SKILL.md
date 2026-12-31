@@ -5,14 +5,13 @@ description: Run a full audit of the RandomHoliday app (Next.js App Router + Typ
 
 # Full site audit
 
-Produces a holistic health report for RandomHoliday: a single Next.js 15 (App Router) +
-TypeScript app — no separate backend service, business logic lives in `/lib`, and
+Produces a holistic health report for RandomHoliday: a single Next.js 16 (App Router) +
+TypeScript app, deployed to Cloudflare Workers through OpenNext (`wrangler.jsonc`) — no separate backend service, business logic lives in `/lib`, and
 `/app/api/*/route.ts` handlers are the only server-side surface. This is NOT a PR/diff review —
 lint, type-check, and unit test coverage are already enforced as CI gates on every PR (see
 `.github/workflows/ci.yml`), so **do not re-check whether the app lints/type-checks/builds — it
 already does**. This audit looks at things no single PR's gates catch: coverage gaps outside
-what a PR touched, real e2e/integration coverage (a Playwright config exists but there is
-currently no `e2e/` directory for it to run — verify, don't assume this has been fixed),
+what a PR touched, real e2e/integration coverage (Playwright specs live in `e2e/`),
 cross-cutting site quality (a11y, perf, SEO, security, UX), and code quality that a passing
 type-check doesn't guarantee (e.g. loose typing and lint-suppressions still compile cleanly —
 see category 8).
@@ -30,7 +29,7 @@ one-off report — it's a living checklist that accumulates across runs. Each ru
 never replaces:
 
 - `AUDIT.md` has one `## <n>. <Category>` section per category below, in the same order, each
-  containing a flat markdown checklist (`- [ ] finding text (found: YYYY-MM-DD)`).
+  containing a flat markdown checklist (`- [ ] **[severity]** finding text (found: YYYY-MM-DD)`).
 - **Before writing anything**, read the current `AUDIT.md` in full (create it from the template
   below if it doesn't exist yet).
 - For each category, compare this run's findings against what's already listed in that section:
@@ -101,17 +100,14 @@ already running it.
   as a 100%-on-touched-files gate here, so list every file in `/lib`, `/components`, and
   `/app` sitting meaningfully below full coverage, especially the API route handlers under
   `app/api/*/route.ts`.
-- **E2e coverage**: `playwright.config.ts` points `testDir` at `./e2e`, but that directory does
-  not currently exist (re-verify, don't assume this has been fixed) — `yarn e2e` currently runs
-  zero specs even though CI has an `e2e-tests` job for it. Treat "e2e configured but no specs
-  exist" itself as a finding, then assess actual coverage of key user flows by walking them in
-  the browser via `claude-in-chrome` as a manual substitute:
+- **E2e coverage**: read the specs in `e2e/`, then walk the key user flows in the browser via
+  `claude-in-chrome` and note which have no spec:
   - Landing page → "Discover" wizard: departure city autocomplete → budget slider → travel
     timing → travel style → trip scope, through to submission
   - `/results` rendering from wizard query params, the Shuffle button re-rolling recommendations
   - Destination detail modal: cost breakdown, seasonal weather fetch, affiliate links
     (Booking.com / Skyscanner), Save trip (Pro upsell) and Share button
-  - Dark mode toggle persistence, and the `/api/flight-price` and `/api/weather` route handlers'
+  - Dark mode toggle persistence, and the `/api/weather` route handler's
     fallback behaviour when the upstream API is slow/unavailable
     For each flow, report whether it currently has automated coverage (component-level RTL tests
     don't count as e2e), and recommend concrete Playwright specs under `e2e/` that would cover the
@@ -134,8 +130,7 @@ already running it.
   that could be server components
 - `framer-motion` animation cost (destination card flip, results reveal) on lower-end/mobile
   simulation
-- Response time and timeout behaviour of `/api/flight-price` and `/api/weather` under a simple
-  manual check
+- Response time and timeout behaviour of `/api/weather` under a simple manual check
 
 ### 4. SEO / metadata
 
@@ -154,18 +149,18 @@ already running it.
 
 ### 6. Security
 
-- API route review: input validation on `app/api/flight-price/route.ts` and
+- API route review: input validation on `app/api/checkout/route.ts` and
   `app/api/weather/route.ts` (unvalidated query/body params reaching upstream calls), API keys
   from `.env` (`OPENWEATHER_API_KEY`, `SKYSCANNER_API_KEY`, `STRIPE_SECRET_KEY`) never leaking
   into client bundles — cross-check anything using `NEXT_PUBLIC_` prefixes is actually meant to
   be public
-- Since Stripe checkout is planned (PLAN.md Phase 6): if any Stripe code exists yet, confirm
-  webhook signature verification and that `STRIPE_SECRET_KEY` is never referenced from a client
+- Stripe (`app/api/checkout/route.ts`, `app/api/webhooks/stripe/route.ts`): confirm webhook
+  signature verification, that prices aren't trusted from the client, and that `STRIPE_SECRET_KEY` is never referenced from a client
   component
 - Dependency vulnerabilities: `yarn npm audit --all --recursive` (or check Renovate's open PR backlog per
   `renovate.json`)
-- Basic response headers (CSP, HSTS, X-Content-Type-Options) — check `next.config.mjs` for
-  header config, since Vercel deployment config (`vercel.json`) doesn't exist yet per PLAN.md
+- Basic response headers (CSP, HSTS, X-Content-Type-Options) — set in `next.config.mjs`,
+  where the CSP is report-only. Check the live site serves them, and whether the CSP can be enforced
 
 ### 7. Roadmap alignment
 
@@ -203,6 +198,17 @@ typed, non-duplicated, or free of dead weight — that's what this category cove
 - This is a personal/small project — keep findings proportionate. Don't recommend enterprise-
   scale tooling (e.g. a full CI a11y pipeline) as a "blocker"; note it as a "nice to have" instead
   unless it's actually broken for a real user.
+- **Start every new finding with a severity**, straight after the checkbox: `**[blocker]**`,
+  `**[high]**`, `**[medium]**` or `**[low]**`.
+  - `[blocker]`: exploitable now, loses or leaks data, or breaks a main user flow in production.
+  - `[high]`: a real security, accessibility or functional problem that real users will hit.
+  - `[medium]`: worth fixing, but limited in effect or easy to work around.
+  - `[low]`: tidy-ups, nice-to-haves and extra test coverage of low-risk code.
+  When unsure between two, pick the lower one and say why. Give the count per severity in the
+  run-log line. Don't add severities to lines from earlier audits.
+- When you finish, check for open "AUDIT.md complete – re-run" issues
+  (`gh issue list --state open --search "AUDIT.md complete in:title"`). This run makes them out of
+  date, so list them in your summary for the user to close. Don't close them yourself.
 - Cite every finding with a route, file:line, or screenshot — no vague "could be improved"
   entries.
 - **Every checklist item must be independently reviewable as one small PR** — same spirit as
