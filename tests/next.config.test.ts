@@ -29,6 +29,14 @@ describe('next.config redirects', () => {
 })
 
 describe('next.config headers', () => {
+  it('keeps every route out of search results until launch', async () => {
+    if (!nextConfig.headers) throw new Error('nextConfig.headers is not defined')
+    const rules = await nextConfig.headers()
+
+    expect(rules[0].source).toBe('/:path*')
+    expect(rules[0].headers).toContainEqual({ key: 'X-Robots-Tag', value: 'noindex' })
+  })
+
   it('applies baseline security headers to every route', async () => {
     if (!nextConfig.headers) throw new Error('nextConfig.headers is not defined')
     const rules = await nextConfig.headers()

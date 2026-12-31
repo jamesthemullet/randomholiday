@@ -116,6 +116,13 @@ adapter settings in [`open-next.config.ts`](./open-next.config.ts).
    absolute URLs correctly.
 4. Attach your domain under the Worker's **Settings → Domains & Routes**, then point the Stripe
    webhook at `https://<your-domain>/api/webhooks/stripe`.
+5. The site is hidden from search engines until launch. To let it be indexed, remove the
+   `X-Robots-Tag` header from `next.config.mjs` (and its test), and the `is-crawlable` skip from
+   `lighthouserc.js`.
+   At the same time, add Cloudflare Web Analytics: create the site in the Cloudflare dashboard, add
+   the beacon script to `app/layout.tsx`, and allow `https://static.cloudflareinsights.com`
+   (`script-src`) and `https://cloudflareinsights.com` (`connect-src`) in the CSP in
+   `next.config.mjs`.
 
 To test locally in the Workers runtime, copy `.dev.vars.example` to `.dev.vars`, fill it in and
 run `yarn preview`. On Windows, if preview fails with "Couldn't find the binary wrangler", run

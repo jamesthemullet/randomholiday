@@ -3,9 +3,15 @@ module.exports = {
     collect: {
       startServerCommand: 'yarn start',
       startServerReadyPattern: 'Ready in',
-      url: ['http://localhost:3000/', 'http://localhost:3000/pricing'],
+      url: [
+        'http://localhost:3000/',
+        'http://localhost:3000/pricing',
+        'http://localhost:3000/destination/barcelona-spain',
+      ],
       numberOfRuns: 3,
       settings: {
+        // The site is deliberately noindex until launch (X-Robots-Tag in next.config.mjs).
+        skipAudits: ['is-crawlable'],
         chromeFlags: '--no-sandbox --disable-gpu --disable-dev-shm-usage',
       },
     },
