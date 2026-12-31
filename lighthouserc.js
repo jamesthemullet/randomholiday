@@ -10,6 +10,8 @@ module.exports = {
       ],
       numberOfRuns: 3,
       settings: {
+        // The site is deliberately noindex until launch (X-Robots-Tag in next.config.mjs).
+        skipAudits: ['is-crawlable'],
         chromeFlags: '--no-sandbox --disable-gpu --disable-dev-shm-usage',
       },
     },

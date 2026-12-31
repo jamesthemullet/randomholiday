@@ -35,6 +35,9 @@ const nextConfig = {
       {
         source: '/:path*',
         headers: [
+          // Keeps the site out of search results until launch. Remove this, and the
+          // is-crawlable skip in lighthouserc.js, when the site should be indexed.
+          { key: 'X-Robots-Tag', value: 'noindex' },
           { key: 'X-Content-Type-Options', value: 'nosniff' },
           { key: 'X-Frame-Options', value: 'DENY' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
