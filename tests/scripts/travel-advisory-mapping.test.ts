@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'vitest'
-import { countrySlug, mapAlertStatus, slugify } from '../../scripts/travel-advisory-mapping.mjs'
+import {
+  countrySlug,
+  keepDateIfUnchanged,
+  mapAlertStatus,
+  slugify,
+} from '../../scripts/travel-advisory-mapping.mjs'
 
 describe('slugify', () => {
   it('kebab-cases a plain country name', () => {
@@ -43,5 +48,34 @@ describe('mapAlertStatus', () => {
 
   it('treats an unrecognised code as warn rather than silently dropping it', () => {
     expect(mapAlertStatus(['some_future_fcdo_code'])).toBe('warn')
+  })
+})
+
+describe('keepDateIfUnchanged', () => {
+  const previous = {
+    status: 'warn',
+    alertStatus: ['avoid_all_travel_to_parts'],
+    countrySlug: 'egypt',
+    source: 'gov.uk',
+    fetchedAt: '2026-12-29',
+  }
+
+  it('keeps the old date when only the date differs', () => {
+    expect(keepDateIfUnchanged(previous, { ...previous, fetchedAt: '2026-12-31' })).toEqual(
+      previous
+    )
+  })
+
+  it('takes the new entry when the advice changed, even if the status did not', () => {
+    const next = {
+      ...previous,
+      alertStatus: ['avoid_all_but_essential_travel_to_parts'],
+      fetchedAt: '2026-12-31',
+    }
+    expect(keepDateIfUnchanged(previous, next)).toEqual(next)
+  })
+
+  it('takes the new entry for a country not seen before', () => {
+    expect(keepDateIfUnchanged(undefined, previous)).toEqual(previous)
   })
 })

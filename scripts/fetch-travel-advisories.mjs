@@ -17,7 +17,7 @@
 
 import { readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
-import { countrySlug, mapAlertStatus } from './travel-advisory-mapping.mjs'
+import { countrySlug, keepDateIfUnchanged, mapAlertStatus } from './travel-advisory-mapping.mjs'
 
 const FACTS_INPUT = fileURLToPath(new URL('../lib/data/destination-facts.json', import.meta.url))
 const OUTPUT = fileURLToPath(new URL('../lib/data/travel-advisories.json', import.meta.url))
@@ -43,6 +43,7 @@ async function fetchAdvisory(slug, attempt = 1) {
 
 async function main() {
   const facts = JSON.parse(await readFile(FACTS_INPUT, 'utf8'))
+  const previous = JSON.parse(await readFile(OUTPUT, 'utf8'))
   const countries = [...new Set(facts.map((fact) => fact.country))].sort()
 
   const advisories = {}
@@ -62,13 +63,13 @@ async function main() {
         unexpectedShape.push(country)
         continue
       }
-      advisories[country] = {
+      advisories[country] = keepDateIfUnchanged(previous[country], {
         status: mapAlertStatus(alertStatus),
         alertStatus,
         countrySlug: slug,
         source: SOURCE,
         fetchedAt: new Date().toISOString().slice(0, 10),
-      }
+      })
     } catch (error) {
       failed.push(`${country}: ${error.message}`)
     }
