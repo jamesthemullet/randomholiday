@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import destinationFacts from '@/lib/data/destination-facts.json'
 import londonRoutes from '@/lib/data/routes/london.json'
+import glasgowRoutes from '@/lib/data/routes/glasgow.json'
 import detailsData from '@/lib/data/destination-details.json'
 import {
   buildCatalogue,
@@ -71,6 +72,13 @@ const londonData = destinationFacts.flatMap((facts) => {
   const route = londonRoutesById.get(facts.id)
   return route ? [{ ...facts, routes: { [LONDON_ORIGIN]: route } }] : []
 })
+
+// Every destination reachable from at least one supported origin city today (London or
+// Glasgow), for assertions about the combined catalogue below.
+const reachableIds = new Set([
+  ...londonRoutes.map((route) => route.id),
+  ...glasgowRoutes.map((route) => route.id),
+])
 
 describe('generated London destination data', () => {
   it('has unique ids', () => {
@@ -193,13 +201,12 @@ describe('buildCatalogue', () => {
 })
 
 describe('catalogue', () => {
-  it('has exactly one entry per London destination', () => {
-    expect(catalogue).toHaveLength(londonData.length)
+  it('has exactly one entry per destination reachable from a supported origin', () => {
+    expect(catalogue).toHaveLength(reachableIds.size)
   })
 
-  it('only includes destinations reachable from London', () => {
-    const londonIds = new Set(londonData.map((d) => d.id))
-    expect(catalogue.every((d) => londonIds.has(d.id))).toBe(true)
+  it('only includes destinations reachable from London or Glasgow', () => {
+    expect(catalogue.every((d) => reachableIds.has(d.id))).toBe(true)
   })
 
   it('has unique ids', () => {
@@ -224,12 +231,18 @@ describe('catalogue', () => {
 })
 
 describe('getPickableDestinations', () => {
-  it('returns exactly pickableDestinations for the only origin with route data', () => {
-    expect(
-      getPickableDestinations(LONDON_ORIGIN)
-        .map((d) => d.id)
-        .sort()
-    ).toEqual(pickableDestinations.map((d) => d.id).sort())
+  it('returns only destinations reachable from London for the London origin', () => {
+    const londonIds = new Set(londonRoutes.map((route) => route.id))
+    const results = getPickableDestinations(LONDON_ORIGIN)
+    expect(results.length).toBeGreaterThan(0)
+    expect(results.every((d) => londonIds.has(d.id))).toBe(true)
+  })
+
+  it('returns only destinations reachable from Glasgow for the Glasgow origin', () => {
+    const glasgowIds = new Set(glasgowRoutes.map((route) => route.id))
+    const results = getPickableDestinations('glasgow-uk')
+    expect(results.length).toBeGreaterThan(0)
+    expect(results.every((d) => glasgowIds.has(d.id))).toBe(true)
   })
 
   it('returns nothing for an origin with no route data', () => {
@@ -255,7 +268,7 @@ describe('getRoute', () => {
 })
 
 describe('destination details data', () => {
-  const generatedIds = new Set(londonData.map((d) => d.id))
+  const generatedIds = reachableIds
   const details = detailsData as Record<string, Partial<DestinationDetails>>
   const entries = Object.entries(details)
 

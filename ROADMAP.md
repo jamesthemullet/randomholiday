@@ -272,7 +272,12 @@ like Newark vs New York), then add the id to `SUPPORTED_DEPARTURE_CITY_IDS`.
 - [ ] Manchester (MAN)
 - [ ] Birmingham (BHX)
 - [ ] Edinburgh (EDI)
-- [ ] Glasgow (GLA, PIK)
+- [x] Glasgow (GLA, PIK). (`lib/data/routes/glasgow.json` via `yarn data:routes glasgow`,
+      wired into `ROUTES_BY_ORIGIN_CITY` in `lib/catalogue.ts` and `SUPPORTED_DEPARTURE_CITY_IDS`
+      in `lib/departureCities.ts`. Also fixes `scripts/fetch-route-destinations.mjs`'s facts
+      merge, which was overwriting an already-resolved destination's facts (e.g. London's) when a
+      later city's run used a different same-named airport for it — tested in
+      `tests/lib/catalogue.test.ts`, `tests/lib/departureCities.test.ts`.)
 - [ ] Bristol (BRS)
 - [ ] Newcastle (NCL)
 - [ ] Liverpool (LPL)

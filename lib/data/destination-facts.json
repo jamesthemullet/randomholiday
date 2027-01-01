@@ -1248,6 +1248,18 @@
     "currency": "EUR"
   },
   {
+    "id": "barra-united-kingdom",
+    "name": "Barra",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 57.0236,
+      "lng": -7.4417
+    },
+    "continent": "Europe",
+    "currency": "GBP"
+  },
+  {
     "id": "barrancabermeja-colombia",
     "name": "Barrancabermeja",
     "country": "Colombia",
@@ -1450,6 +1462,18 @@
     },
     "continent": "Americas",
     "currency": "BRL"
+  },
+  {
+    "id": "benbecula-united-kingdom",
+    "name": "Benbecula",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 57.4811,
+      "lng": -7.3628
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "bengaluru-india",
@@ -2302,6 +2326,18 @@
     },
     "continent": "Americas",
     "currency": "CUP"
+  },
+  {
+    "id": "campbeltown-united-kingdom",
+    "name": "Campbeltown",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 55.4372,
+      "lng": -5.6864
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "campeche-mexico",
@@ -3610,6 +3646,18 @@
     },
     "continent": "Americas",
     "currency": "XCD"
+  },
+  {
+    "id": "donegal-ireland",
+    "name": "Donegal",
+    "country": "Ireland",
+    "countryCode": "IE",
+    "coordinates": {
+      "lat": 55.0442,
+      "lng": -8.341
+    },
+    "continent": "Europe",
+    "currency": "EUR"
   },
   {
     "id": "dortmund-germany",
@@ -5004,6 +5052,18 @@
     "currency": "CNY"
   },
   {
+    "id": "hannover-germany",
+    "name": "Hannover",
+    "country": "Germany",
+    "countryCode": "DE",
+    "coordinates": {
+      "lat": 52.4602,
+      "lng": 9.6835
+    },
+    "continent": "Europe",
+    "currency": "EUR"
+  },
+  {
     "id": "hanoi-vietnam",
     "name": "Hanoi",
     "country": "Vietnam",
@@ -5614,6 +5674,18 @@
     },
     "continent": "Asia",
     "currency": "PKR"
+  },
+  {
+    "id": "islay-united-kingdom",
+    "name": "Islay",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 55.6833,
+      "lng": -6.2492
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "isle-of-man-isle-of-man",
@@ -12708,6 +12780,18 @@
     "currency": "GBP"
   },
   {
+    "id": "southampton-united-kingdom",
+    "name": "Southampton",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 50.9503,
+      "lng": -1.3567
+    },
+    "continent": "Europe",
+    "currency": "GBP"
+  },
+  {
     "id": "split-croatia",
     "name": "Split",
     "country": "Croatia",
@@ -12898,6 +12982,18 @@
     },
     "continent": "Europe",
     "currency": "SEK"
+  },
+  {
+    "id": "stornoway-united-kingdom",
+    "name": "Stornoway",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 58.2156,
+      "lng": -6.3311
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "strasbourg-france",
@@ -13522,6 +13618,18 @@
     },
     "continent": "Europe",
     "currency": "ALL"
+  },
+  {
+    "id": "tiree-united-kingdom",
+    "name": "Tiree",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 56.5,
+      "lng": -6.88
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "tiruchirappalli-india",
@@ -14506,6 +14614,18 @@
     },
     "continent": "Americas",
     "currency": "USD"
+  },
+  {
+    "id": "wick-united-kingdom",
+    "name": "Wick",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "coordinates": {
+      "lat": 58.4589,
+      "lng": -3.0931
+    },
+    "continent": "Europe",
+    "currency": "GBP"
   },
   {
     "id": "wilmington-nc-united-states",
