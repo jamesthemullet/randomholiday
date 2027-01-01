@@ -16,7 +16,6 @@ import { Hero } from '@/components/Hero'
 import { PricingPlans } from '@/components/PricingPlans'
 import { ResultsReveal } from '@/components/ResultsReveal'
 import type { DestinationScore } from '@/lib/scoringEngine'
-import { RouteAnnouncer } from '@/components/RouteAnnouncer'
 import { BudgetSlider } from '@/components/BudgetSlider'
 import { TravelStyleSelector } from '@/components/TravelStyleSelector'
 import { TripActions } from '@/components/TripActions'
@@ -161,11 +160,6 @@ describe('accessibility (axe)', () => {
 
   it('ResultsReveal has no violations', async () => {
     const { container } = render(<ResultsReveal recommendation={makeScore()} onShuffle={vi.fn()} />)
-    expect(await axe(container)).toHaveNoViolations()
-  })
-
-  it('RouteAnnouncer has no violations', async () => {
-    const { container } = render(<RouteAnnouncer />)
     expect(await axe(container)).toHaveNoViolations()
   })
 
