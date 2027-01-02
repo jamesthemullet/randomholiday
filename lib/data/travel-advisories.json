@@ -88,11 +88,13 @@
     "fetchedAt": "2026-12-29"
   },
   "Bahrain": {
-    "status": "ok",
-    "alertStatus": [],
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_whole_country"
+    ],
     "countrySlug": "bahrain",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "Bangladesh": {
     "status": "warn",
@@ -618,14 +620,14 @@
     "fetchedAt": "2026-12-29"
   },
   "Israel": {
-    "status": "warn",
+    "status": "exclude",
     "alertStatus": [
       "avoid_all_travel_to_parts",
-      "avoid_all_but_essential_travel_to_parts"
+      "avoid_all_but_essential_travel_to_whole_country"
     ],
     "countrySlug": "israel",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "Italy": {
     "status": "ok",
@@ -649,13 +651,14 @@
     "fetchedAt": "2026-12-29"
   },
   "Jordan": {
-    "status": "warn",
+    "status": "exclude",
     "alertStatus": [
-      "avoid_all_travel_to_parts"
+      "avoid_all_travel_to_parts",
+      "avoid_all_but_essential_travel_to_whole_country"
     ],
     "countrySlug": "jordan",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "Kazakhstan": {
     "status": "ok",
@@ -682,11 +685,13 @@
     "fetchedAt": "2026-12-29"
   },
   "Kuwait": {
-    "status": "ok",
-    "alertStatus": [],
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_whole_country"
+    ],
     "countrySlug": "kuwait",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "Kyrgyzstan": {
     "status": "ok",
@@ -712,14 +717,14 @@
     "fetchedAt": "2026-12-29"
   },
   "Lebanon": {
-    "status": "warn",
+    "status": "exclude",
     "alertStatus": [
       "avoid_all_travel_to_parts",
-      "avoid_all_but_essential_travel_to_parts"
+      "avoid_all_but_essential_travel_to_whole_country"
     ],
     "countrySlug": "lebanon",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "Lesotho": {
     "status": "ok",
@@ -1028,11 +1033,13 @@
     "fetchedAt": "2026-12-29"
   },
   "Qatar": {
-    "status": "ok",
-    "alertStatus": [],
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_whole_country"
+    ],
     "countrySlug": "qatar",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "Romania": {
     "status": "ok",
@@ -1088,14 +1095,14 @@
     "fetchedAt": "2026-12-29"
   },
   "Saudi Arabia": {
-    "status": "warn",
+    "status": "exclude",
     "alertStatus": [
       "avoid_all_travel_to_parts",
-      "avoid_all_but_essential_travel_to_parts"
+      "avoid_all_but_essential_travel_to_whole_country"
     ],
     "countrySlug": "saudi-arabia",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "Senegal": {
     "status": "ok",
@@ -1341,11 +1348,13 @@
     "fetchedAt": "2026-12-29"
   },
   "United Arab Emirates": {
-    "status": "ok",
-    "alertStatus": [],
+    "status": "exclude",
+    "alertStatus": [
+      "avoid_all_but_essential_travel_to_whole_country"
+    ],
     "countrySlug": "united-arab-emirates",
     "source": "gov.uk",
-    "fetchedAt": "2026-12-29"
+    "fetchedAt": "2027-01-02"
   },
   "United States": {
     "status": "ok",
