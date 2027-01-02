@@ -271,7 +271,7 @@ like Newark vs New York), then add the id to `SUPPORTED_DEPARTURE_CITY_IDS`.
 
 - [ ] Manchester (MAN)
 - [ ] Birmingham (BHX)
-- [ ] Edinburgh (EDI)
+- [x] Edinburgh (EDI)
 - [ ] Glasgow (GLA, PIK)
 - [ ] Bristol (BRS)
 - [ ] Newcastle (NCL)
