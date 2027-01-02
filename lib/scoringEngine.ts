@@ -1,7 +1,6 @@
 import type { Coordinates, Destination, TravelStyle } from './types'
-import { calculateDistance } from './distanceCalculator'
 import { calculateBudget } from './budgetCalculator'
-import { flightHoursForDistance } from './flightTime'
+import { tripDistanceKm, tripFlightHours } from './flightTime'
 
 export interface ScoringWeights {
   /** Weight applied to how well the destination matches the requested travel styles */
@@ -122,7 +121,7 @@ export function scoreDestination(destination: Destination, params: ScoreParams):
   }
 
   const resolvedWeights: ScoringWeights = { ...DEFAULT_WEIGHTS, ...weights }
-  const distanceKm = calculateDistance(origin, destination.coordinates)
+  const distanceKm = tripDistanceKm(origin, destination)
 
   const styleScore = calculateStyleScore(destination, travelStyles)
   const seasonScore = calculateSeasonScore(destination, travelMonth)
@@ -134,7 +133,7 @@ export function scoreDestination(destination: Destination, params: ScoreParams):
     groupSize
   )
   const flightTimeScore = calculateFlightTimeScore(
-    flightHoursForDistance(distanceKm),
+    tripFlightHours(origin, destination),
     maxFlightHours
   )
 

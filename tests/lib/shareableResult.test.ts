@@ -45,6 +45,14 @@ describe('encodeShareableResult', () => {
     expect(params.has('styles')).toBe(false)
   })
 
+  it('only writes the direct flights setting when it is off', () => {
+    const encode = (directOnly?: boolean) =>
+      encodeShareableResult({ ...MINIMAL_RESULT, directOnly })
+    expect(encode(true)).toBe(encode(undefined))
+    expect(new URLSearchParams(encode(true)).has('direct')).toBe(false)
+    expect(new URLSearchParams(encode(false)).get('direct')).toBe('0')
+  })
+
   it('omits styles when an empty array is provided', () => {
     const query = encodeShareableResult({ ...MINIMAL_RESULT, travelStyles: [] })
     const params = new URLSearchParams(query)

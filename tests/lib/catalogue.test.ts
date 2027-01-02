@@ -232,6 +232,17 @@ describe('getPickableDestinations', () => {
     ).toEqual(pickableDestinations.map((d) => d.id).sort())
   })
 
+  it('keeps the hubs of a one-stop route, and nothing extra for a direct or gateway one', () => {
+    const gateway = { destinationId: 'naples-italy', transfer: '~1h 30m road' }
+    const entry = (id: string, r: Route) => ({ ...lisbon, id, routes: { [LONDON_ORIGIN]: r } })
+    const result = getPickableDestinations(LONDON_ORIGIN, [
+      entry('one-stop', { ...route, direct: false, via: ['DOH'] }),
+      entry('direct', route),
+      entry('gateway', { ...route, gateway }),
+    ])
+    expect(result.map((d) => d.via)).toEqual([['DOH'], undefined, undefined])
+  })
+
   it('returns nothing for an origin with no route data', () => {
     expect(getPickableDestinations('manchester-uk')).toEqual([])
   })

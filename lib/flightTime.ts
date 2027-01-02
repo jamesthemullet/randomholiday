@@ -1,4 +1,4 @@
-import type { Coordinates } from './types'
+import type { Coordinates, Destination } from './types'
 import { calculateDistance } from './distanceCalculator'
 import { getHub, type HubCode } from './hubs'
 
@@ -51,6 +51,29 @@ export function estimateFlightHours(
   return legsHours + viaHubs.length * LAYOVER_HOURS
 }
 
+/** Coordinates of each hub code, leaving out any with no entry in `lib/data/hubs.json`. */
+function getHubCoordinates(via: HubCode[] = []): Coordinates[] {
+  return via
+    .map((code) => getHub(code)?.coordinates)
+    .filter((coordinates): coordinates is Coordinates => coordinates !== undefined)
+}
+
+/** Distance flown to a destination, including the detour through its hub when it has one. */
+export function tripDistanceKm(
+  origin: Coordinates,
+  { coordinates, via }: Pick<Destination, 'coordinates' | 'via'>
+): number {
+  return totalLegDistanceKm(origin, coordinates, getHubCoordinates(via))
+}
+
+/** Estimated flight time to a destination, including the detour and layover when it has a stop. */
+export function tripFlightHours(
+  origin: Coordinates,
+  { coordinates, via }: Pick<Destination, 'coordinates' | 'via'>
+): number {
+  return estimateFlightHours(origin, coordinates, getHubCoordinates(via))
+}
+
 /** "~2h 10m", rounded to the nearest 5 minutes. */
 export function formatFlightTime(hours: number): string {
   const totalMinutes = Math.max(5, Math.round((hours * 60) / 5) * 5)
@@ -80,10 +103,7 @@ export function describeFlightTime(
   destination: Coordinates,
   via: HubCode[] = []
 ): string {
-  const viaCoordinates = via
-    .map((code) => getHub(code)?.coordinates)
-    .filter((coordinates): coordinates is Coordinates => coordinates !== undefined)
-  const time = formatFlightTime(estimateFlightHours(origin, destination, viaCoordinates))
+  const time = formatFlightTime(tripFlightHours(origin, { coordinates: destination, via }))
   if (via.length === 0) return time
 
   const hubNames = via.map((code) => getHub(code)?.name ?? code).join(', ')

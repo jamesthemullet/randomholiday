@@ -344,7 +344,11 @@ plus a short transfer is cheaper and more reliable. Decided gateways: Amalfi Coa
 
 The engine side builds on the flight-time filter (`estimateFlightHours` in `lib/flightTime.ts`).
 A connecting trip's time is the sum of its legs plus about 2.5h per stop, so "Up to 12h" leaves
-out Bali (~19h) and "Anywhere" includes it, with no separate "allow connections" setting.
+out Bali (~19h).
+
+**Direct flights only is a filter, and it's on by default.** One-stop places are only ever picked
+when someone turns it off; the flight-time limit then applies as well. Gateways count as direct,
+because there's no change of flight. Links without the setting mean direct only.
 
 - [x] **Route shape:** add `via?: string[]` (hub IATA codes) to `LondonRoute` and a small
       `lib/data/hubs.json` of hub coordinates. `estimateFlightHours` sums the legs plus a layover
@@ -392,6 +396,13 @@ out Bali (~19h) and "Anywhere" includes it, with no separate "allow connections"
       one `lib/data/routes/<hub>.json` per hub. The table parser moved to
       `scripts/parse-airport-routes.mjs`, tested in `tests/scripts/parse-airport-routes.test.ts`.
       Not read by the app yet.)
+- [x] **Direct flights only filter:** a switch beside the flight-time slider, on by default, saved
+      in the results link as `direct=0` when off. Must be in place before hub routes are combined
+      below. The flight-time and budget filters, scoring and the price shown now include the detour
+      and layover, instead of the straight line from London. (`directOnly` in `lib/filterEngine.ts`;
+      `via` on `Destination`, set by `getPickableDestinations`; `tripDistanceKm` and
+      `tripFlightHours` in `lib/flightTime.ts`. No London route has a stop yet, so the switch
+      doesn't change any results today.)
 - [ ] **Combine hub routes with London's:** a place is one stop away if London flies direct to a hub
       that flies direct to it; use the shortest route. Leave out UK places and spare airports for
       cities London already reaches (e.g. Paris Beauvais). Rename airport cities to the place people

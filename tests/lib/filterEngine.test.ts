@@ -403,3 +403,40 @@ describe('filterDestinations', () => {
     expect(longTrip.removedByBudget).toHaveLength(1)
   })
 })
+
+describe('direct flights only', () => {
+  // London → Doha → Kathmandu: ~9h 40m in a straight line, ~14h with the detour and layover.
+  const KATHMANDU = makeDestination({
+    id: 'kathmandu',
+    coordinates: { lat: 27.6966, lng: 85.3591 },
+    via: ['DOH'],
+  })
+  const PARAMS: FilterParams = {
+    origin: LONDON,
+    maxBudgetPerPerson: 100000,
+    maxFlightHours: 30,
+    nights: 7,
+    groupSize: 2,
+  }
+  const search = (overrides: Partial<FilterParams>) =>
+    filterDestinations([PARIS, KATHMANDU], { ...PARAMS, ...overrides })
+
+  it.each([undefined, true])('leaves out one-stop destinations when directOnly is %s', (value) => {
+    const result = search({ directOnly: value })
+    expect(result.passed).toEqual([PARIS])
+    expect(result.removedByConnection).toEqual([KATHMANDU])
+  })
+
+  it('includes one-stop destinations when turned off', () => {
+    const result = search({ directOnly: false })
+    expect(result.passed).toEqual([PARIS, KATHMANDU])
+    expect(result.removedByConnection).toEqual([])
+  })
+
+  it('counts the detour and layover towards the flight-time limit', () => {
+    expect(search({ directOnly: false, maxFlightHours: 12 }).removedByFlightTime).toEqual([
+      KATHMANDU,
+    ])
+    expect(search({ directOnly: false, maxFlightHours: 15 }).passed).toContain(KATHMANDU)
+  })
+})

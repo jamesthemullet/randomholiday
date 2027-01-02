@@ -258,6 +258,21 @@ describe('scoreDestination', () => {
     expect(result.totalScore).toBe(0)
   })
 
+  it('scores the detour and layover of a one-stop destination, not the straight line', () => {
+    const direct = makeDestination({ id: 'direct', coordinates: { lat: 27.6966, lng: 85.3591 } })
+    const params = {
+      origin: LONDON,
+      maxBudgetPerPerson: 5000,
+      maxFlightHours: 20,
+      nights: 7,
+      groupSize: 2,
+    }
+    const oneStop = scoreDestination({ ...direct, via: ['DOH'] }, params)
+    expect(oneStop.flightTimeScore).toBeLessThan(
+      scoreDestination(direct, params).flightTimeScore - 0.125
+    )
+  })
+
   it('includes the destination in the result', () => {
     const result = scoreDestination(PARIS, DEFAULT_PARAMS)
     expect(result.destination).toBe(PARIS)

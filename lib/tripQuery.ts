@@ -27,6 +27,8 @@ export interface TripQuery {
   nights: number
   travelStyles: TravelStyle[]
   maxFlightHours: number
+  /** Leaves out destinations that need a change of flight */
+  directOnly: boolean
   groupSize: number
 }
 
@@ -51,6 +53,7 @@ export function getDefaultTripQuery(now: Date = new Date()): TripQuery {
     nights: 7,
     travelStyles: [],
     maxFlightHours: DEFAULT_MAX_FLIGHT_HOURS,
+    directOnly: true,
     groupSize: 2,
   }
 }
@@ -67,6 +70,7 @@ export function buildResultsQuery(params: TripQuery): string {
   if (params.travelStyles.length > 0) {
     query.set('styles', params.travelStyles.join(','))
   }
+  if (!params.directOnly) query.set('direct', '0')
   return query.toString()
 }
 
@@ -84,6 +88,11 @@ export function parseMaxFlightHours(params: URLSearchParams): number | undefined
   if (hours !== undefined) return hours
   const distanceKm = parsePositiveParam(params.get('distance'))
   return distanceKm === undefined ? undefined : flightHoursForDistance(distanceKm)
+}
+
+/** Direct flights only unless the link says `direct=0`, so links without it get the default. */
+export function parseDirectOnly(params: URLSearchParams): boolean {
+  return params.get('direct') !== '0'
 }
 
 /** Splits a `styles` query param on commas and drops any entry that isn't a known TravelStyle. */
@@ -115,6 +124,8 @@ export function parseTripQuery(params: URLSearchParams): TripQueryInitialValues 
 
   const maxFlightHours = parseMaxFlightHours(params)
   if (maxFlightHours !== undefined) values.maxFlightHours = maxFlightHours
+
+  if (!parseDirectOnly(params)) values.directOnly = false
 
   const groupSize = parsePositiveParam(params.get('groupSize'))
   if (groupSize !== undefined) values.groupSize = groupSize

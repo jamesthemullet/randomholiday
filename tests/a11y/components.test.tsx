@@ -188,6 +188,8 @@ describe('accessibility (axe)', () => {
       <TripScopeStep
         maxFlightHours={5}
         onMaxFlightHoursChange={vi.fn()}
+        directOnly
+        onDirectOnlyChange={vi.fn()}
         groupSize={2}
         onGroupSizeChange={vi.fn()}
       />

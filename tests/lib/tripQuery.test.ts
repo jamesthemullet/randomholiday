@@ -4,6 +4,7 @@ import {
   getDefaultTripQuery,
   getMonthOptions,
   getNextMonth,
+  parseDirectOnly,
   parseTripQuery,
   type TripQuery,
 } from '@/lib/tripQuery'
@@ -23,6 +24,7 @@ const trip: TripQuery = {
   nights: 7,
   travelStyles: ['beach', 'city'],
   maxFlightHours: 12,
+  directOnly: false,
   groupSize: 2,
 }
 
@@ -54,6 +56,7 @@ describe('getDefaultTripQuery', () => {
       nights: 7,
       travelStyles: [],
       maxFlightHours: 12,
+      directOnly: true,
       groupSize: 2,
     })
   })
@@ -71,9 +74,27 @@ describe('buildResultsQuery', () => {
     expect(params.get('styles')).toBe('beach,city')
   })
 
+  it('only writes the direct flights setting when it is off', () => {
+    const query = (directOnly: boolean) =>
+      new URLSearchParams(buildResultsQuery({ ...trip, directOnly }))
+    expect(query(true).has('direct')).toBe(false)
+    expect(query(false).get('direct')).toBe('0')
+  })
+
   it('omits styles when no travel styles are selected', () => {
     const params = new URLSearchParams(buildResultsQuery({ ...trip, travelStyles: [] }))
     expect(params.has('styles')).toBe(false)
+  })
+})
+
+describe('parseDirectOnly', () => {
+  it.each([
+    ['', true],
+    ['direct=1', true],
+    ['direct=nonsense', true],
+    ['direct=0', false],
+  ])('reads "%s" as %s', (query, expected) => {
+    expect(parseDirectOnly(new URLSearchParams(query))).toBe(expected)
   })
 })
 

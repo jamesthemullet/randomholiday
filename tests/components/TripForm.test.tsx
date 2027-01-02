@@ -80,6 +80,7 @@ describe('TripForm', () => {
     expect(params.get('month')).toBe('11')
     expect(params.get('hours')).toBe('12')
     expect(params.get('groupSize')).toBe('2')
+    expect(params.has('direct')).toBe(false)
     expect(params.has('styles')).toBe(false)
   })
 
@@ -129,6 +130,23 @@ describe('TripForm', () => {
     expect(params.get('nights')).toBe('10')
     expect(params.get('styles')).toBe('beach')
     expect(params.get('groupSize')).toBe('3')
+  })
+
+  it('searches direct flights only unless the switch is turned off', () => {
+    render(<TripForm />)
+    fireEvent.click(getMoreToggle())
+    const toggle = screen.getByRole('switch', { name: 'Direct flights only' })
+    expect(toggle).toBeChecked()
+    fireEvent.click(toggle)
+    fireEvent.click(getMoreToggle())
+    expect(getMoreToggle()).toHaveTextContent('Nov · Stops OK')
+    fireEvent.click(getSubmit())
+    expect(submittedParams().get('direct')).toBe('0')
+  })
+
+  it('leaves the switch off when reopening a search that allowed stops', () => {
+    render(<TripForm initialValues={{ directOnly: false }} />)
+    expect(screen.getByRole('switch', { name: 'Direct flights only' })).not.toBeChecked()
   })
 
   it('does not submit when toggling styles, months or the group stepper', () => {

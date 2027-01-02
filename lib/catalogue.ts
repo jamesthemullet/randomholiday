@@ -33,7 +33,7 @@ type FactKey = 'id' | 'name' | 'country' | 'countryCode' | 'coordinates' | 'cont
 export type DestinationFacts = Pick<Destination, FactKey>
 
 /** Everything else about a destination, written in destination-details.json. */
-export type DestinationDetails = Omit<Destination, FactKey>
+export type DestinationDetails = Omit<Destination, FactKey | 'via'>
 
 /** A destination's routes, keyed by the departure city id that can reach it (`lib/departureCities.ts`). */
 export type RoutesByOrigin = Partial<Record<string, Route>>
@@ -131,8 +131,10 @@ export const catalogue = buildCatalogue(generatedDestinations, destinationDetail
  * Drops the `routes` field (per-origin airport/airline data) that every `CatalogueEntry`
  * carries but nothing outside this file reads once pickability's been decided — keeping it off
  * `Destination[]` stops it from being serialized into the client bundle for every destination.
+ * Only a one-stop route's hubs are kept, since the engine needs them for its direct-only filter
+ * and to work out the real flight time and cost.
  */
-function toDestination(entry: CatalogueEntry & Destination): Destination {
+function toDestination(entry: CatalogueEntry & Destination, via?: Airport[]): Destination {
   const {
     id,
     name,
@@ -162,11 +164,14 @@ function toDestination(entry: CatalogueEntry & Destination): Destination {
     estimatedCosts,
     activities,
     currency,
+    ...(via?.length ? { via } : {}),
   }
 }
 
 /** The destinations the engine may recommend, from at least one supported origin city. */
-export const pickableDestinations: Destination[] = catalogue.filter(isPickable).map(toDestination)
+export const pickableDestinations: Destination[] = catalogue
+  .filter(isPickable)
+  .map((entry) => toDestination(entry))
 
 /**
  * The route to a destination from a specific origin city, or `undefined` if there isn't one —
@@ -179,15 +184,19 @@ export function getRoute(destinationId: string, originId: string): Route | undef
 
 /**
  * The destinations the engine may recommend from this origin city specifically — pickable, and
- * reachable from it. "Reachable" is a direct route today; feature 10 adds one-stop connections.
+ * reachable from it, directly or with a stop. One-stop destinations carry their hubs in `via`, and
+ * the engine leaves them out unless the search allows them (`directOnly` in `lib/filterEngine.ts`).
  * Also keeps a city from recommending itself once it has its own catalogue entry, since a
  * destination's own route data never lists itself as an origin.
  */
-export function getPickableDestinations(originId: string): Destination[] {
-  return catalogue
+export function getPickableDestinations(
+  originId: string,
+  entries: CatalogueEntry[] = catalogue
+): Destination[] {
+  return entries
     .filter(
       (entry): entry is CatalogueEntry & Destination =>
         isPickable(entry) && entry.routes[originId] !== undefined
     )
-    .map(toDestination)
+    .map((entry) => toDestination(entry, entry.routes[originId]?.via))
 }
