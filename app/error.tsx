@@ -1,8 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
-import Link from 'next/link'
-import { Button } from '@/components/Button'
+import { Button, LinkButton } from '@/components/Button'
 import styles from './error.module.css'
 
 export default function Error({
@@ -27,9 +26,9 @@ export default function Error({
           <Button variant="primary" onClick={reset}>
             Try again
           </Button>
-          <Link href="/">
-            <Button variant="secondary">Back to home</Button>
-          </Link>
+          <LinkButton href="/" variant="secondary">
+            Back to home
+          </LinkButton>
         </div>
       </div>
     </main>
