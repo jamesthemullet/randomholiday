@@ -1344,6 +1344,18 @@
     "currency": "GEL"
   },
   {
+    "id": "beauvais-france",
+    "name": "Beauvais",
+    "country": "France",
+    "countryCode": "FR",
+    "coordinates": {
+      "lat": 49.4544,
+      "lng": 2.1128
+    },
+    "continent": "Europe",
+    "currency": "EUR"
+  },
+  {
     "id": "beijing-people-s-republic-of-china",
     "name": "Beijing",
     "country": "People's Republic of China",
@@ -14534,6 +14546,18 @@
   {
     "id": "wroc-aw-poland",
     "name": "Wrocław",
+    "country": "Poland",
+    "countryCode": "PL",
+    "coordinates": {
+      "lat": 51.1028,
+      "lng": 16.8858
+    },
+    "continent": "Europe",
+    "currency": "PLN"
+  },
+  {
+    "id": "wroclaw-poland",
+    "name": "Wroclaw",
     "country": "Poland",
     "countryCode": "PL",
     "coordinates": {

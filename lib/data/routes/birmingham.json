@@ -1,0 +1,989 @@
+[
+  {
+    "id": "aberdeen-united-kingdom",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Loganair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "agadir-morocco",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "alicante-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "almeria-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "amritsar-india",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Air India"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "amsterdam-netherlands",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "KLM"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "antalya-turkey",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Corendon Airlines", "EasyJet", "Jet2.com", "SunExpress", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "athens-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "banjul-the-gambia",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "barbados-barbados",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "barcelona-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "Vueling"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "beauvais-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "belfast-united-kingdom",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Aer Lingus", "EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bergamo-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bergen-norway",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "bergerac-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "berlin-germany",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "boa-vista-cape-verde",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "bodrum-turkey",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "bordeaux-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "bucharest-romania",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair", "Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "budapest-hungary",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "burgas-bulgaria",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "bydgoszcz-poland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cairo-egypt",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Egyptair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "cancun-mexico",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "catania-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "chambery-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "chania-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "cologne-bonn-germany",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "copenhagen-denmark",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "Scandinavian Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "corfu-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "craiova-romania",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dalaman-turkey",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "SunExpress", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "derry-united-kingdom",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "doha-qatar",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Qatar Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubai-united-arab-emirates",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Emirates"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dublin-ireland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Aer Lingus", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "dubrovnik-croatia",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "dusseldorf-germany",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Eurowings"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "edinburgh-united-kingdom",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "enfidha-tunisia",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "faro-portugal",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "frankfurt-germany",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Air Dolomiti", "Lufthansa"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "fuerteventura-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "funchal-portugal",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gdansk-poland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "geneva-switzerland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gibraltar-united-kingdom",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "girona-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "glasgow-united-kingdom",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "gran-canaria-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "grenoble-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "guernsey-guernsey",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Aurigny"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "heraklion-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "hurghada-egypt",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "ibiza-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "innsbruck-austria",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "inverness-united-kingdom",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "islamabad-pakistan",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Pakistan International Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "isle-of-man-isle-of-man",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Loganair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "istanbul-turkey",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Pegasus Airlines", "Turkish Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "izmir-turkey",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "SunExpress"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "jerez-de-la-frontera-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "jersey-jersey",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kalamata-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "kavala-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "kefalonia-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "kittila-finland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "knock-ireland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kos-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "krakow-poland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "kuusamo-finland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "la-romana-dominican-republic",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "lanzarote-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "larnaca-cyprus",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "lisbon-portugal",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "madrid-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malaga-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "malta-malta",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "marrakesh-morocco",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "menorca-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "milan-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "montego-bay-jamaica",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "munich-germany",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Lufthansa", "Lufthansa City Airlines"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "murcia-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "mytilene-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "naples-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "nice-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "odz-poland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "olbia-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "oslo-norway",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "palermo-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "palma-de-mallorca-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paphos-cyprus",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "paris-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Air France", "EasyJet"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "perpignan-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "pisa-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "plovdiv-bulgaria",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "porto-portugal",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "poznan-poland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "prague-czech-republic",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "preveza-lefkada-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "pula-croatia",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "punta-cana-dominican-republic",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "reus-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "reykjavik-iceland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "rhodes-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "rome-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "rovaniemi-finland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "sal-cape-verde",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "salzburg-austria",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "samos-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "santander-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "santorini-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "seville-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "shannon-ireland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "sharm-el-sheikh-egypt",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "skiathos-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "sofia-bulgaria",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "split-croatia",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "stockholm-sweden",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "suceava-romania",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Wizz Air"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tallinn-estonia",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tenerife-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "thessaloniki-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "tirana-albania",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "tivat-montenegro",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["EasyJet", "Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "toronto-canada",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Air Transat"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "toulouse-france",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "treviso-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "turin-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "valencia-spain",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "venice-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "verona-italy",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "Ryanair", "TUI Airways"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "vienna-austria",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "warsaw-poland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": false
+  },
+  {
+    "id": "wroclaw-poland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "zadar-croatia",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Ryanair"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "zakynthos-greece",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Jet2.com", "TUI Airways"],
+    "seasonalOnly": true
+  },
+  {
+    "id": "zurich-switzerland",
+    "direct": true,
+    "airports": ["BHX"],
+    "airlines": ["Swiss International Air Lines"],
+    "seasonalOnly": false
+  }
+]
