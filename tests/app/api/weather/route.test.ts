@@ -21,7 +21,7 @@ describe('GET /api/weather', () => {
   it('returns 400 when lat is missing or out of range', async () => {
     const missing = await GET(new Request(`${BASE_URL}?lng=2.17&climate=mediterranean&month=7`))
     expect(missing.status).toBe(400)
-    expect((await missing.json()).error).toMatch(/lat/)
+    expect(((await missing.json()) as { error: string }).error).toMatch(/lat/)
 
     const outOfRange = await GET(
       new Request(`${BASE_URL}?lat=200&lng=2.17&climate=mediterranean&month=7`)
@@ -32,7 +32,7 @@ describe('GET /api/weather', () => {
   it('returns 400 when lng is missing or out of range', async () => {
     const missing = await GET(new Request(`${BASE_URL}?lat=41.38&climate=mediterranean&month=7`))
     expect(missing.status).toBe(400)
-    expect((await missing.json()).error).toMatch(/lng/)
+    expect(((await missing.json()) as { error: string }).error).toMatch(/lng/)
 
     const outOfRange = await GET(
       new Request(`${BASE_URL}?lat=41.38&lng=-200&climate=mediterranean&month=7`)
@@ -43,13 +43,13 @@ describe('GET /api/weather', () => {
   it('returns 400 when climate is missing', async () => {
     const response = await GET(new Request(`${BASE_URL}?lat=41.38&lng=2.17&month=7`))
     expect(response.status).toBe(400)
-    expect((await response.json()).error).toMatch(/climate/)
+    expect(((await response.json()) as { error: string }).error).toMatch(/climate/)
   })
 
   it('returns 400 when month is missing or out of range', async () => {
     const missing = await GET(new Request(`${BASE_URL}?lat=41.38&lng=2.17&climate=mediterranean`))
     expect(missing.status).toBe(400)
-    expect((await missing.json()).error).toMatch(/month/)
+    expect(((await missing.json()) as { error: string }).error).toMatch(/month/)
 
     const outOfRange = await GET(
       new Request(`${BASE_URL}?lat=41.38&lng=2.17&climate=mediterranean&month=13`)
@@ -109,7 +109,7 @@ describe('GET /api/weather', () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false }))
 
     const response = await GET(new Request(`${BASE_URL}?${VALID_QUERY}`))
-    const body = await response.json()
+    const body = (await response.json()) as { source: string }
 
     expect(body.source).toBe('static')
   })
@@ -119,7 +119,7 @@ describe('GET /api/weather', () => {
     vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('network down')))
 
     const response = await GET(new Request(`${BASE_URL}?${VALID_QUERY}`))
-    const body = await response.json()
+    const body = (await response.json()) as { source: string }
 
     expect(body.source).toBe('static')
   })
@@ -129,7 +129,7 @@ describe('GET /api/weather', () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => ({}) }))
 
     const response = await GET(new Request(`${BASE_URL}?${VALID_QUERY}`))
-    const body = await response.json()
+    const body = (await response.json()) as { source: string }
 
     expect(body.source).toBe('static')
   })
@@ -156,7 +156,7 @@ describe('GET /api/weather', () => {
     )
 
     const response = await GET(new Request(`${BASE_URL}?${VALID_QUERY}`))
-    const body = await response.json()
+    const body = (await response.json()) as { source: string }
 
     expect(body.source).toBe('static')
   })
@@ -171,7 +171,7 @@ describe('GET /api/weather', () => {
     }
 
     const limited = await GET(new Request(`${BASE_URL}?${VALID_QUERY}`, { headers }))
-    const body = await limited.json()
+    const body = (await limited.json()) as { error: string }
 
     expect(limited.status).toBe(429)
     expect(body.error).toMatch(/Too many requests/)

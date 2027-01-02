@@ -24,6 +24,14 @@
   "images": {
     "binding": "IMAGES",
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "randomholiday",
+      "database_id": "e3cce2ef-7afb-47aa-bc53-fee8a1ffd7a3",
+      "migrations_dir": "migrations",
+    },
+  ],
   "previews": {
     "r2_buckets": [
       {
@@ -34,6 +42,14 @@
     "images": {
       "binding": "IMAGES",
     },
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "randomholiday-preview",
+        "database_id": "ad030a4b-4020-48f4-8767-2f7113b541f6",
+        "migrations_dir": "migrations",
+      },
+    ],
   },
   "observability": {
     "enabled": true,

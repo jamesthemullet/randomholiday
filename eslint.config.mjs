@@ -10,6 +10,7 @@ const config = [
       '.open-next/**',
       '.wrangler/**',
       '.yarn/**',
+      'cloudflare-env.d.ts',
     ],
   },
   ...nextCoreWebVitals,

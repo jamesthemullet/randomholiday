@@ -25,7 +25,7 @@ describe('POST /api/checkout', () => {
     mockedGetStripeClient.mockReturnValue(null)
 
     const response = await POST(createRequest())
-    const body = await response.json()
+    const body = (await response.json()) as { error: string }
 
     expect(response.status).toBe(503)
     expect(body.error).toMatch(/not configured/)
@@ -52,7 +52,7 @@ describe('POST /api/checkout', () => {
     } as any)
 
     const response = await POST(createRequest())
-    const body = await response.json()
+    const body = (await response.json()) as { url: string }
 
     expect(response.status).toBe(200)
     expect(body.url).toBe('https://checkout.stripe.com/pay/cs_test_123')
@@ -84,7 +84,7 @@ describe('POST /api/checkout', () => {
     } as any)
 
     const response = await POST(createRequest())
-    const body = await response.json()
+    const body = (await response.json()) as { error: string }
 
     expect(response.status).toBe(502)
     expect(body.error).toMatch(/Failed to create checkout session/)
@@ -100,7 +100,7 @@ describe('POST /api/checkout', () => {
     }
 
     const limited = await POST(createRequest(ip))
-    const body = await limited.json()
+    const body = (await limited.json()) as { error: string }
 
     expect(limited.status).toBe(429)
     expect(body.error).toMatch(/Too many requests/)

@@ -5,3 +5,4 @@ playwright-report
 .open-next
 .wrangler
 .yarn
+cloudflare-env.d.ts

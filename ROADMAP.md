@@ -221,8 +221,14 @@ needs D1. Until they are posted there, skip to the next feature.
       `PricingPlans`'s free-plan copy. Tested in `tests/components/TripActions.test.tsx`,
       `tests/lib/proTier.test.ts`, `tests/components/PricingPlans.test.tsx`,
       `tests/components/UpgradePrompt.test.tsx`.)
-- [ ] **D1 setup.** Add the D1 binding to `wrangler.jsonc`, with the separate preview database
+- [x] **D1 setup.** Add the D1 binding to `wrangler.jsonc`, with the separate preview database
       under `previews`, plus a migrations folder and a typed `lib/db.ts`. No user-facing change.
+      (`d1_databases` added to `wrangler.jsonc` top-level and `previews` with the IDs posted on
+      #348; `cloudflare-env.d.ts` regenerated via `yarn cf-typegen` for the `D1Database` type;
+      `getDb` in `lib/db.ts` returns the `DB` binding or null outside the Workers runtime, same
+      pattern as `getStripeClient`, tested in `tests/lib/db.test.ts`; empty `migrations/` folder
+      with a README — the first tables land with the "Accounts" and "Saved trips in D1" steps
+      below.)
 - [ ] **Accounts.** Add Better Auth with its D1 tables, Google sign-in and sign-out, and a header
       button. The site must keep working signed out, and when the auth secrets are missing.
 - [ ] **Saved trips in D1.** Add a `saved_trips` table (user id, destination id, encoded result,
