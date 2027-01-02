@@ -34,9 +34,9 @@ describe('DepartureAutocomplete', () => {
   })
 
   it('only offers cities with route data by default', () => {
-    render(<DepartureAutocomplete {...defaultProps} cities={undefined} value="Man" />)
+    render(<DepartureAutocomplete {...defaultProps} cities={undefined} value="Birmingham" />)
     fireEvent.focus(screen.getByRole('combobox'))
-    expect(screen.queryByText('Manchester')).not.toBeInTheDocument()
+    expect(screen.queryByText('Birmingham')).not.toBeInTheDocument()
   })
 
   it('shows a no-results message when nothing matches', () => {
