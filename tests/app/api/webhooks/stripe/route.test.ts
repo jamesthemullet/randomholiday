@@ -24,7 +24,7 @@ describe('POST /api/webhooks/stripe', () => {
     mockedGetStripeClient.mockReturnValue(null)
 
     const response = await POST(makeRequest('{}'))
-    const body = await response.json()
+    const body = (await response.json()) as { error: string }
 
     expect(response.status).toBe(503)
     expect(body.error).toMatch(/not configured/)
@@ -50,7 +50,7 @@ describe('POST /api/webhooks/stripe', () => {
     } as any)
 
     const response = await POST(makeRequest('{}'))
-    const body = await response.json()
+    const body = (await response.json()) as { error: string }
 
     expect(response.status).toBe(400)
     expect(body.error).toMatch(/signature/)
@@ -65,7 +65,7 @@ describe('POST /api/webhooks/stripe', () => {
     } as any)
 
     const response = await POST(makeRequest('{}', { 'stripe-signature': 'bad' }))
-    const body = await response.json()
+    const body = (await response.json()) as { error: string }
 
     expect(response.status).toBe(400)
     expect(body.error).toMatch(/Invalid webhook signature/)
